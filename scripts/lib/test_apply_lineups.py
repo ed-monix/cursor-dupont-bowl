@@ -223,3 +223,25 @@ def test_apply_window_writes_a_bench_that_matches_its_starters(tmp_path):
     assert (set(roster["starters"].values()) | set(roster["bench"])) == (
         set(new["starters"].values()) | set(new["bench"])
     )
+
+
+def test_frozen_out_starter_with_healthy_bench_does_not_crash_fallback():
+    """Week 12: a locked (kicked) Out starter must not make fallback raise."""
+    players = _players()
+    players["kelce"]["injury"] = "Out"
+    players["kelce"]["status"] = "Out"
+    roster = _roster()  # bench has a healthy TE (otherte)
+    projections = {pid: {} for pid in players}
+    games = [dict(GAMES[0], status="complete"), GAMES[1]]
+    bad = {"starters": {**_starters(), "QB": None}, "justification": "oops"}
+    out = apply_lineup_window(
+        {"t": roster}, players, projections, SIMPLE_SCORING,
+        {"t": bad}, "main", games, existing_lineups={},
+    )
+    assert out["lineups"]["t"]["starters"]["TE"] == "kelce"
+    legal = {"starters": _starters(), "justification": "ride it"}
+    out = apply_lineup_window(
+        {"t": roster}, players, projections, SIMPLE_SCORING,
+        {"t": legal}, "main", games, existing_lineups={},
+    )
+    assert out["lineups"]["t"]["fallback"] is False

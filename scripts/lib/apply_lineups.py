@@ -98,6 +98,24 @@ def frozen_starters_map(
     return frozen
 
 
+def _drop_frozen_injury_errors(errors: list, frozen: dict) -> list:
+    """A locked slot's Out starter is not the GM's to bench.
+
+    ``validate_lineup`` refuses an Out starter when a healthy bench player is
+    eligible, but a slot frozen by an earlier window or a kicked game cannot
+    move (week 12: an Out WR2 and FLEX locked by Thursday games crashed the
+    fallback). Those errors are dropped for frozen slots only.
+    """
+    return [
+        e for e in errors
+        if not (
+            "cannot start while a healthy eligible player" in e
+            and any(e.startswith(f"slot {slot}: player {pid} ")
+                    for slot, pid in frozen.items())
+        )
+    ]
+
+
 def apply_lineup_window(
     rosters: dict,
     players: dict,
@@ -144,6 +162,10 @@ def apply_lineup_window(
             candidate = copy.deepcopy(roster)
             candidate["starters"] = dict(proposed)
             ok, val_errors = validate_lineup(candidate, players)
+            val_errors = _drop_frozen_injury_errors(
+                val_errors,
+                frozen_starters_map(existing, roster, resolved, by_team))
+            ok = not val_errors
             freeze_errs = freeze_violations(existing, proposed, resolved, by_team)
             candidate_starters = dict(proposed)
             if ok:
@@ -156,6 +178,7 @@ def apply_lineup_window(
                 roster, players, projections, scoring, frozen_starters=frozen,
             )
             ok2, err2 = validate_lineup(candidate, players)
+            err2 = _drop_frozen_injury_errors(err2, frozen)
             # A slot nobody on the roster can fill (week 6: a team's only K
             # was cut and left the pool) plays empty and scores 0. Anything
             # else still illegal is a real bug.

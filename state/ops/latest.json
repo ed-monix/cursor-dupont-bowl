@@ -1,10 +1,91 @@
 {
-  "action": "idle",
-  "window": null,
-  "today": "2026-11-28",
+  "action": "lineups-main",
+  "window": "main",
+  "today": "2026-11-29",
   "first_kickoff": "2026-11-25",
-  "games_today": [],
-  "reason": "2026-11-28: no league op",
+  "games_today": [
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "ARI",
+      "away": "WAS",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "CIN",
+      "away": "NO",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "CLE",
+      "away": "LV",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "HOU",
+      "away": "BAL",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "IND",
+      "away": "NYG",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "JAX",
+      "away": "TEN",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "LAC",
+      "away": "NE",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "MIA",
+      "away": "NYJ",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "MIN",
+      "away": "ATL",
+      "week": 12,
+      "window": "main"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "pre_game",
+      "home": "SF",
+      "away": "SEA",
+      "week": 12,
+      "window": "main"
+    }
+  ],
+  "reason": "gameday 2026-11-29 window main; pending kickoffs",
   "week": 12,
   "season": "2026",
   "done": {
@@ -14,8 +95,22 @@
     "recap": false
   },
   "wake": {
-    "grok_bots": [],
-    "cursor": [],
+    "grok_bots": [
+      "coach-taylor",
+      "costanza",
+      "dumbledore",
+      "harry-caray",
+      "kardashian",
+      "leon-black",
+      "maura-higgins",
+      "meyer-walsh",
+      "patricia-moyer",
+      "rinna"
+    ],
+    "cursor": [
+      "your-team",
+      "wifes-team"
+    ],
     "also": []
   },
   "gate": {
