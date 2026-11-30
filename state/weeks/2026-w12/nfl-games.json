@@ -1,6 +1,6 @@
 [
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-11-29",
   "home": "ARI",
   "away": "WAS",
@@ -24,7 +24,7 @@
   "game_id": "202611207"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-11-29",
   "home": "CLE",
   "away": "LV",
@@ -96,7 +96,7 @@
   "game_id": "202611228"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-11-29",
   "home": "LAC",
   "away": "NE",
@@ -104,7 +104,7 @@
   "game_id": "202611229"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-11-29",
   "home": "SF",
   "away": "SEA",
