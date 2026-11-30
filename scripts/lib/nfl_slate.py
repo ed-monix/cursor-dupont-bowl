@@ -24,6 +24,7 @@ WINDOWS = ("early", "main")
 _EARLY_WEEKDAYS = {1, 2, 3, 4, 5}
 
 _KICKED_STATUSES = {"in_game", "complete", "final", "closed"}
+_FINISHED_STATUSES = {"complete", "final", "closed"}
 
 
 def parse_game_date(value: Any) -> Optional[date]:
@@ -90,6 +91,13 @@ def game_has_kicked(game: Optional[dict]) -> bool:
     if status in _KICKED_STATUSES:
         return True
     return False
+
+
+def game_is_final(game: Optional[dict]) -> bool:
+    """True only once the game is over (an in-progress game has kicked, not finished)."""
+    if not game:
+        return False
+    return str(game.get("status") or "").lower() in _FINISHED_STATUSES
 
 
 def games_for_week(schedule: list, week: Union[int, str]) -> list:

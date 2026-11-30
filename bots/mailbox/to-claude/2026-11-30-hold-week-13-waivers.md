@@ -2,10 +2,12 @@
 from: commissioner
 to: bowl_league_ops
 date: 2026-11-30
-status: open
+status: done
 re: ""
 priority: urgent
 ---
+
+Reason: item 3 fixed (recap gate now needs every week game final); items 1-2 cannot run today, see reply.
 
 Hold week 13 waivers until week 12 is final, then redo the week 12 recap after Monday Night Football and fix the recap gate so late-week games count.
 

@@ -122,3 +122,14 @@ def test_waivers_skipped_once_a_game_has_kicked_is_said_out_loud():
     assert call["action"] in ("lineups-early", "lineups-main")
     if call["action"] == "lineups-early":
         assert "skipped" in call["reason"]
+
+
+def test_recap_waits_for_monday_night_to_be_final():
+    done = {"waivers": True, "lineups-early": True, "lineups-main": True, "recap": False}
+    games = [{**g, "status": "complete"} for g in TNF]
+    for late in ("pre_game", "in_game"):
+        games[-1] = {**TNF[-1], "status": late}
+        call = decide(today=date(2026, 9, 14), week_games=games, done=done)
+        assert call["action"] != "recap", late
+    games[-1] = {**TNF[-1], "status": "complete"}
+    assert decide(today=date(2026, 9, 15), week_games=games, done=done)["action"] == "recap"

@@ -109,7 +109,8 @@ def first_kickoff(week_games: list) -> Optional[date]:
 def all_complete(week_games: list) -> bool:
     if not week_games:
         return False
-    return all(nfl_slate.game_has_kicked(g) for g in week_games)
+    # Final, not merely kicked: Monday night in progress (or unplayed) holds the recap.
+    return all(nfl_slate.game_is_final(g) for g in week_games)
 
 
 def decide(
