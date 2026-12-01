@@ -5,14 +5,14 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.07,
+  "proj_pts": 1.99,
   "proj": {
-   "rush_td": 0.0,
-   "rec": 0.03,
-   "rec_yd": 0.23,
-   "rush_yd": 0.3
+   "rush_yd": 7.08,
+   "rec_yd": 4.28,
+   "rec": 0.5,
+   "rush_td": 0.07
   },
-  "last_wk_pts": 3.3
+  "last_wk_pts": 7.7
  },
  "11649": {
   "name": "Kendall Milton",
@@ -30,13 +30,13 @@
   "team": "CLE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.35,
+  "proj_pts": 3.21,
   "proj": {
-   "rec": 1.48,
-   "rec_yd": 21.36,
-   "rec_td": 0.08
+   "rec_yd": 21.97,
+   "rec": 1.32,
+   "rec_td": 0.06
   },
-  "last_wk_pts": null
+  "last_wk_pts": 15.5
  },
  "13600": {
   "name": "Tyren Montgomery",
@@ -54,10 +54,10 @@
   "team": "SF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.01,
+  "proj_pts": 0.02,
   "proj": {
+   "rec_yd": 0.1,
    "rec": 0.01,
-   "rec_yd": 0.09,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -67,29 +67,24 @@
   "pos": "WR",
   "team": "HOU",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 4.03,
+  "injury": "Out",
+  "proj_pts": 3.87,
   "proj": {
-   "rec": 1.45,
-   "rec_yd": 24.08,
-   "rec_td": 0.15
+   "rec_yd": 23.19,
+   "rec": 1.43,
+   "rec_td": 0.14
   },
-  "last_wk_pts": 11.0
+  "last_wk_pts": null
  },
  "11439": {
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "team": "CLE",
+  "team": "LAC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.59,
-  "proj": {
-   "rush_td": 0.03,
-   "rec": 0.07,
-   "rec_yd": 0.45,
-   "rush_yd": 3.33
-  },
-  "last_wk_pts": null
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "13302": {
   "name": "Adam Randall",
@@ -97,13 +92,8 @@
   "team": "BAL",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.18,
-  "proj": {
-   "rush_td": 0.01,
-   "rec": 0.02,
-   "rec_yd": 0.19,
-   "rush_yd": 0.92
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": null
  },
  "11629": {
@@ -112,23 +102,19 @@
   "team": "BAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.29,
-  "proj": {
-   "rec": 0.78,
-   "rec_yd": 13.19,
-   "rec_td": 0.09
-  },
-  "last_wk_pts": 9.9
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 6.2
  },
  "13295": {
   "name": "Behren Morton",
   "pos": "QB",
   "team": "NE",
   "status": "Active",
-  "injury": "Out",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": -0.3
  },
  "12493": {
   "name": "Oronde Gadsden",
@@ -136,27 +122,23 @@
   "team": "LAC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.71,
+  "proj_pts": 3.66,
   "proj": {
-   "rec": 2.02,
-   "rec_yd": 19.84,
-   "rec_td": 0.12
+   "rec_yd": 18.7,
+   "rec": 1.89,
+   "rec_td": 0.14
   },
   "last_wk_pts": 0.0
  },
  "12699": {
   "name": "LaJohntay Wester",
   "pos": "WR",
-  "team": "BAL",
+  "team": "NYG",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.15,
-  "proj": {
-   "rec": 0.08,
-   "rec_yd": 0.88,
-   "rec_td": 0.0
-  },
-  "last_wk_pts": -2.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": null
  },
  "11304": {
   "name": "E.J. Jenkins",
@@ -166,7 +148,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "19": {
   "name": "Joe Flacco",
@@ -234,13 +216,13 @@
   "team": "CAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.25,
+  "proj_pts": 0.18,
   "proj": {
+   "rec_yd": 1.14,
    "rec": 0.11,
-   "rec_yd": 1.17,
-   "rec_td": 0.01
+   "rec_td": 0.0
   },
-  "last_wk_pts": 1.1
+  "last_wk_pts": 0.0
  },
  "8116": {
   "name": "Pierre Strong Jr.",
@@ -250,7 +232,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7585": {
   "name": "Davis Mills",
@@ -268,14 +250,14 @@
   "team": "JAX",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.55,
+  "proj_pts": 0.72,
   "proj": {
-   "rush_td": 0.02,
-   "rec": 0.15,
-   "rec_yd": 1.04,
-   "rush_yd": 1.95
+   "rush_yd": 3.76,
+   "rec_yd": 0.99,
+   "rec": 0.14,
+   "rush_td": 0.02
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 7.5
  },
  "5854": {
   "name": "Drew Lock",
@@ -285,7 +267,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7593": {
   "name": "Trey Sermon",
@@ -295,21 +277,17 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13301": {
   "name": "Antonio Williams",
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 6.76,
-  "proj": {
-   "rec": 2.84,
-   "rec_yd": 37.75,
-   "rec_td": 0.25
-  },
-  "last_wk_pts": 16.7
+  "injury": "Questionable",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 5.2
  },
  "11636": {
   "name": "Johnny Wilson",
@@ -326,14 +304,14 @@
   "pos": "TE",
   "team": "KC",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 2.89,
+  "injury": null,
+  "proj_pts": 2.92,
   "proj": {
-   "rec": 1.49,
-   "rec_yd": 16.03,
+   "rec_yd": 16.2,
+   "rec": 1.51,
    "rec_td": 0.09
   },
-  "last_wk_pts": 3.6
+  "last_wk_pts": 3.8
  },
  "NE": {
   "name": "New England Patriots",
@@ -341,13 +319,13 @@
   "team": "NE",
   "status": null,
   "injury": null,
-  "proj_pts": 7.14,
+  "proj_pts": 4.25,
   "proj": {
-   "sack": 2.44,
-   "pts_allow": 18.5,
-   "int": 0.72
+   "sack": 1.69,
+   "int": 0.5,
+   "pts_allow": 26.25
   },
-  "last_wk_pts": null
+  "last_wk_pts": 12.0
  },
  "11557": {
   "name": "Joe Milton",
@@ -355,14 +333,14 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 14.41,
+  "proj_pts": 15.32,
   "proj": {
-   "pass_yd": 226.06,
-   "pass_int": 0.44,
-   "pass_td": 1.06,
-   "rush_yd": 14.11
+   "pass_td": 1.38,
+   "rush_yd": 13.0,
+   "pass_yd": 218.27,
+   "pass_int": 0.43
   },
-  "last_wk_pts": 6.34
+  "last_wk_pts": 31.74
  },
  "5995": {
   "name": "Justice Hill",
@@ -370,14 +348,9 @@
   "team": "BAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.77,
-  "proj": {
-   "rush_td": 0.16,
-   "rec": 1.98,
-   "rec_yd": 11.19,
-   "rush_yd": 24.82
-  },
-  "last_wk_pts": 15.6
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 13.5
  },
  "12925": {
   "name": "Jamaal Pritchett",
@@ -404,12 +377,12 @@
   "pos": "WR",
   "team": "ATL",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 5.6,
+  "injury": "Out",
+  "proj_pts": 6.87,
   "proj": {
-   "rec": 1.85,
-   "rec_yd": 37.04,
-   "rec_td": 0.16
+   "rec_yd": 42.48,
+   "rec": 2.22,
+   "rec_td": 0.25
   },
   "last_wk_pts": null
  },
@@ -419,14 +392,14 @@
   "team": "DAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.54,
+  "proj_pts": 1.85,
   "proj": {
-   "rush_td": 0.1,
-   "rec": 0.26,
-   "rec_yd": 2.15,
-   "rush_yd": 14.77
+   "rush_yd": 10.75,
+   "rec_yd": 1.59,
+   "rec": 0.27,
+   "rush_td": 0.07
   },
-  "last_wk_pts": 4.2
+  "last_wk_pts": 2.1
  },
  "13418": {
   "name": "Robert Henry Jr.",
@@ -434,12 +407,12 @@
   "team": "WAS",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.93,
+  "proj_pts": 0.44,
   "proj": {
-   "rush_td": 0.03,
-   "rec": 0.14,
-   "rec_yd": 1.24,
-   "rush_yd": 4.99
+   "rush_yd": 1.15,
+   "rec_yd": 1.28,
+   "rec": 0.15,
+   "rush_td": 0.01
   },
   "last_wk_pts": null
  },
@@ -449,13 +422,13 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.66,
+  "proj_pts": 1.7,
   "proj": {
-   "rec": 1.32,
-   "rec_yd": 14.51,
-   "rec_td": 0.09
+   "rec_yd": 8.71,
+   "rec": 0.8,
+   "rec_td": 0.07
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7049": {
   "name": "Jauan Jennings",
@@ -463,13 +436,9 @@
   "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.76,
-  "proj": {
-   "rec": 1.82,
-   "rec_yd": 18.91,
-   "rec_td": 0.16
-  },
-  "last_wk_pts": 3.5
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 1.5
  },
  "10228": {
   "name": "Charlie Jones",
@@ -486,10 +455,10 @@
   "pos": "QB",
   "team": "ATL",
   "status": "Active",
-  "injury": "Out",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "10222": {
   "name": "Jayden Reed",
@@ -497,16 +466,6 @@
   "team": "GB",
   "status": "Inactive",
   "injury": "IR",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
- },
- "11311": {
-  "name": "Jason Brownlee",
-  "pos": "WR",
-  "team": "TEN",
-  "status": "Active",
-  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
@@ -517,14 +476,14 @@
   "team": "GB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.93,
+  "proj_pts": 1.04,
   "proj": {
-   "rush_td": 0.04,
-   "rec": 1.53,
-   "rec_yd": 9.82,
-   "rush_yd": 15.59
+   "rush_yd": 4.96,
+   "rec_yd": 1.93,
+   "rec": 0.27,
+   "rush_td": 0.03
   },
-  "last_wk_pts": null
+  "last_wk_pts": 4.6
  },
  "11574": {
   "name": "Dylan Laube",
@@ -532,13 +491,8 @@
   "team": "LV",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.36,
-  "proj": {
-   "rush_td": 0.02,
-   "rec": 0.1,
-   "rec_yd": 0.65,
-   "rush_yd": 1.21
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "6323": {
@@ -547,14 +501,9 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.04,
-  "proj": {
-   "rush_td": 0.0,
-   "rec": 0.02,
-   "rec_yd": 0.23,
-   "rush_yd": 0.09
-  },
-  "last_wk_pts": 0.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 6.3
  },
  "6927": {
   "name": "Quez Watkins",
@@ -562,13 +511,9 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.2,
-  "proj": {
-   "rec": 0.08,
-   "rec_yd": 0.96,
-   "rec_td": 0.01
-  },
-  "last_wk_pts": 3.1
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "8111": {
   "name": "Cade Otton",
@@ -576,13 +521,13 @@
   "team": "TB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.71,
+  "proj_pts": 5.35,
   "proj": {
-   "rec": 2.93,
-   "rec_yd": 27.04,
-   "rec_td": 0.09
+   "rec_yd": 31.26,
+   "rec": 3.0,
+   "rec_td": 0.12
   },
-  "last_wk_pts": 1.3
+  "last_wk_pts": 8.5
  },
  "13957": {
   "name": "Kenny Fletcher Jr.",
@@ -592,7 +537,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "3269": {
   "name": "Chris Moore",
@@ -619,10 +564,14 @@
   "pos": "WR",
   "team": "JAX",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "injury": null,
+  "proj_pts": 0.07,
+  "proj": {
+   "rec_yd": 0.52,
+   "rec": 0.04,
+   "rec_td": 0.0
+  },
+  "last_wk_pts": 1.6
  },
  "13270": {
   "name": "CJ Daniels",
@@ -630,28 +579,28 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.97,
+  "proj_pts": 5.13,
   "proj": {
-   "rec": 1.77,
-   "rec_yd": 21.81,
-   "rec_td": 0.15
+   "rec_yd": 29.57,
+   "rec": 2.3,
+   "rec_td": 0.17
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11647": {
   "name": "Kimani Vidal",
   "pos": "RB",
   "team": "LAC",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 5.64,
+  "injury": "Questionable",
+  "proj_pts": 4.84,
   "proj": {
-   "rush_td": 0.16,
-   "rec": 1.6,
-   "rec_yd": 10.78,
-   "rush_yd": 21.61
+   "rush_yd": 18.99,
+   "rec_yd": 9.7,
+   "rec": 1.54,
+   "rush_td": 0.07
   },
-  "last_wk_pts": 6.4
+  "last_wk_pts": 5.4
  },
  "13273": {
   "name": "Josh Cuevas",
@@ -659,13 +608,9 @@
   "team": "BAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.1,
-  "proj": {
-   "rec": 1.07,
-   "rec_yd": 12.03,
-   "rec_td": 0.06
-  },
-  "last_wk_pts": 1.3
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "13282": {
   "name": "Jack Endries",
@@ -673,13 +618,13 @@
   "team": "CIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.26,
+  "proj_pts": 1.14,
   "proj": {
-   "rec": 0.63,
-   "rec_yd": 5.82,
-   "rec_td": 0.06
+   "rec_yd": 5.32,
+   "rec": 0.61,
+   "rec_td": 0.05
   },
-  "last_wk_pts": 5.3
+  "last_wk_pts": 6.0
  },
  "7608": {
   "name": "Khalil Herbert",
@@ -687,14 +632,14 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.13,
+  "proj_pts": 4.56,
   "proj": {
-   "rush_td": 0.15,
-   "rec": 0.67,
-   "rec_yd": 3.98,
-   "rush_yd": 23.16
+   "rush_yd": 23.96,
+   "rec_yd": 4.67,
+   "rec": 0.76,
+   "rush_td": 0.17
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "4227": {
   "name": "Harrison Butker",
@@ -702,13 +647,9 @@
   "team": "KC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.66,
-  "proj": {
-   "fgm": 1.53,
-   "fga": 1.8,
-   "xpm": 2.12
-  },
-  "last_wk_pts": 12.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 3.0
  },
  "8484": {
   "name": "Ko Kieft",
@@ -718,8 +659,8 @@
   "injury": null,
   "proj_pts": 0.03,
   "proj": {
+   "rec_yd": 0.18,
    "rec": 0.02,
-   "rec_yd": 0.16,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -730,12 +671,12 @@
   "team": "PIT",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.06,
+  "proj_pts": 0.11,
   "proj": {
-   "rush_td": 0.0,
-   "rec": 0.01,
+   "rush_yd": 0.41,
    "rec_yd": 0.09,
-   "rush_yd": 0.44
+   "rec": 0.01,
+   "rush_td": 0.01
   },
   "last_wk_pts": 0.0
  },
@@ -745,13 +686,8 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.37,
-  "proj": {
-   "rush_td": 0.01,
-   "rec": 0.08,
-   "rec_yd": 0.78,
-   "rush_yd": 1.28
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "13079": {
@@ -760,10 +696,10 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.2,
+  "proj_pts": 0.19,
   "proj": {
-   "rec": 0.08,
-   "rec_yd": 1.04,
+   "rec_yd": 0.94,
+   "rec": 0.07,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -776,7 +712,7 @@
   "injury": "Out",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13318": {
   "name": "Noah Thomas",
@@ -794,11 +730,11 @@
   "team": "LAC",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.71,
+  "proj_pts": 0.72,
   "proj": {
-   "rec": 0.36,
-   "rec_yd": 4.11,
-   "rec_td": 0.02
+   "rec_yd": 3.83,
+   "rec": 0.32,
+   "rec_td": 0.03
   },
   "last_wk_pts": null
  },
@@ -818,6 +754,30 @@
   "team": "MIA",
   "status": "Active",
   "injury": "Out",
+  "proj_pts": 0.29,
+  "proj": {
+   "rec_yd": 1.42,
+   "rec": 0.18,
+   "rec_td": 0.01
+  },
+  "last_wk_pts": null
+ },
+ "2197": {
+  "name": "Brandin Cooks",
+  "pos": "WR",
+  "team": "SF",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
+ },
+ "5870": {
+  "name": "Daniel Jones",
+  "pos": "QB",
+  "team": "ATL",
+  "status": "Active",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": null
@@ -828,13 +788,13 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.18,
+  "proj_pts": 3.21,
   "proj": {
-   "rec": 2.05,
-   "rec_yd": 23.14,
-   "rec_td": 0.14
+   "rec_yd": 17.5,
+   "rec": 1.48,
+   "rec_td": 0.12
   },
-  "last_wk_pts": null
+  "last_wk_pts": 8.4
  },
  "12961": {
   "name": "Ryan Fitzgerald",
@@ -842,13 +802,13 @@
   "team": "CAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.23,
+  "proj_pts": 7.17,
   "proj": {
-   "fgm": 1.65,
-   "fga": 1.95,
-   "xpm": 2.19
+   "fgm": 1.63,
+   "fga": 1.93,
+   "xpm": 2.18
   },
-  "last_wk_pts": 9.0
+  "last_wk_pts": 8.0
  },
  "10955": {
   "name": "Chad Ryland",
@@ -856,13 +816,13 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.75,
+  "proj_pts": 6.83,
   "proj": {
    "fgm": 1.58,
-   "fga": 1.87,
-   "xpm": 1.99
+   "fga": 1.88,
+   "xpm": 2.0
   },
-  "last_wk_pts": 1.0
+  "last_wk_pts": 5.0
  },
  "7933": {
   "name": "Alex Kessman",
@@ -878,16 +838,6 @@
   "name": "Miles Kitselman",
   "pos": "TE",
   "team": "DET",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
- },
- "13310": {
-  "name": "Miller Moss",
-  "pos": "QB",
-  "team": "CHI",
   "status": "Active",
   "injury": null,
   "proj_pts": 0.0,
@@ -920,11 +870,11 @@
   "team": "DET",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.63,
+  "proj_pts": 3.34,
   "proj": {
-   "rec": 1.26,
-   "rec_yd": 24.33,
-   "rec_td": 0.09
+   "rec_yd": 20.75,
+   "rec": 1.28,
+   "rec_td": 0.1
   },
   "last_wk_pts": 0.0
  },
@@ -934,24 +884,14 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.59,
+  "proj_pts": 5.41,
   "proj": {
-   "rush_td": 0.18,
-   "rec": 1.04,
-   "rec_yd": 8.08,
-   "rush_yd": 38.8
+   "rush_yd": 34.07,
+   "rec_yd": 6.57,
+   "rec": 0.9,
+   "rush_td": 0.1
   },
-  "last_wk_pts": null
- },
- "6768": {
-  "name": "Tua Tagovailoa",
-  "pos": "QB",
-  "team": "ATL",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 2.8
  },
  "6130": {
   "name": "Devin Singletary",
@@ -959,14 +899,14 @@
   "team": "NYG",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.57,
+  "proj_pts": 2.65,
   "proj": {
-   "rush_td": 0.19,
-   "rec": 1.0,
-   "rec_yd": 7.87,
-   "rush_yd": 17.43
+   "rush_yd": 12.53,
+   "rec_yd": 3.09,
+   "rec": 0.53,
+   "rush_td": 0.11
   },
-  "last_wk_pts": 1.5
+  "last_wk_pts": 2.9
  },
  "5004": {
   "name": "Ito Smith",
@@ -984,6 +924,16 @@
   "team": "DET",
   "status": "Active",
   "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
+ },
+ "6904": {
+  "name": "Jalen Hurts",
+  "pos": "QB",
+  "team": "PHI",
+  "status": "Inactive",
+  "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
@@ -1036,7 +986,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "8154": {
   "name": "Brian Robinson Jr.",
@@ -1046,7 +996,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11806": {
   "name": "Casey Washington",
@@ -1072,15 +1022,10 @@
   "name": "Ben VanSumeren",
   "pos": "RB",
   "team": "KC",
-  "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 0.12,
-  "proj": {
-   "rush_td": 0.0,
-   "rec": 0.07,
-   "rec_yd": 0.7,
-   "rush_yd": 0.11
-  },
+  "status": "Inactive",
+  "injury": "IR",
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "7583": {
@@ -1149,13 +1094,9 @@
   "team": "IND",
   "status": null,
   "injury": null,
-  "proj_pts": 5.22,
-  "proj": {
-   "sack": 2.18,
-   "pts_allow": 24.0,
-   "int": 0.65
-  },
-  "last_wk_pts": 3.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 5.0
  },
  "8147": {
   "name": "John Metchie III",
@@ -1163,13 +1104,13 @@
   "team": "CAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.77,
+  "proj_pts": 0.76,
   "proj": {
+   "rec_yd": 4.42,
    "rec": 0.39,
-   "rec_yd": 4.5,
    "rec_td": 0.02
   },
-  "last_wk_pts": 2.4
+  "last_wk_pts": 1.0
  },
  "13342": {
   "name": "John Michael Gyllenborg",
@@ -1197,12 +1138,8 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.45,
-  "proj": {
-   "rec": 0.12,
-   "rec_yd": 2.73,
-   "rec_td": 0.02
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "3634": {
@@ -1211,13 +1148,13 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.15,
+  "proj_pts": 5.69,
   "proj": {
-   "rec": 3.0,
-   "rec_yd": 33.5,
-   "rec_td": 0.19
+   "rec_yd": 32.65,
+   "rec": 2.93,
+   "rec_td": 0.13
   },
-  "last_wk_pts": 1.9
+  "last_wk_pts": 3.5
  },
  "5773": {
   "name": "KhaDarel Hodge",
@@ -1245,23 +1182,13 @@
   "team": "NYG",
   "status": "Active",
   "injury": null,
-  "proj_pts": 8.85,
+  "proj_pts": 8.19,
   "proj": {
-   "fgm": 1.82,
-   "fga": 2.26,
-   "xpm": 2.62
+   "fgm": 1.69,
+   "fga": 2.09,
+   "xpm": 2.43
   },
-  "last_wk_pts": 15.0
- },
- "4574": {
-  "name": "Cooper Rush",
-  "pos": "QB",
-  "team": "TB",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
+  "last_wk_pts": 10.0
  },
  "9998": {
   "name": "Hendon Hooker",
@@ -1291,10 +1218,10 @@
   "injury": null,
   "proj_pts": 0.06,
   "proj": {
-   "rush_td": 0.0,
+   "rush_yd": 0.05,
+   "rec_yd": 0.37,
    "rec": 0.04,
-   "rec_yd": 0.39,
-   "rush_yd": 0.05
+   "rush_td": 0.0
   },
   "last_wk_pts": 0.0
  },
@@ -1304,13 +1231,13 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.53,
+  "proj_pts": 2.66,
   "proj": {
-   "rec": 1.35,
-   "rec_yd": 12.53,
+   "rec_yd": 13.64,
+   "rec": 1.39,
    "rec_td": 0.1
   },
-  "last_wk_pts": 4.1
+  "last_wk_pts": 0.0
  },
  "7812": {
   "name": "Simi Fehoko",
@@ -1318,13 +1245,13 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.18,
+  "proj_pts": 4.01,
   "proj": {
-   "rec": 1.98,
-   "rec_yd": 22.95,
+   "rec_yd": 22.28,
+   "rec": 1.76,
    "rec_td": 0.15
   },
-  "last_wk_pts": 7.4
+  "last_wk_pts": 6.9
  },
  "12908": {
   "name": "Chandler Brayboy",
@@ -1334,7 +1261,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7066": {
   "name": "K.J. Osborn",
@@ -1364,7 +1291,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 10.7
+  "last_wk_pts": 1.84
  },
  "13557": {
   "name": "Athan Kaliakmanis",
@@ -1382,13 +1309,13 @@
   "team": "LAC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.88,
+  "proj_pts": 6.64,
   "proj": {
-   "fgm": 1.67,
-   "fga": 1.93,
-   "xpm": 1.82
+   "fgm": 1.61,
+   "fga": 1.86,
+   "xpm": 1.76
   },
-  "last_wk_pts": 8.0
+  "last_wk_pts": 4.0
  },
  "10220": {
   "name": "Will Mallory",
@@ -1426,8 +1353,12 @@
   "team": "DAL",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
+  "proj_pts": 5.99,
+  "proj": {
+   "rec_yd": 23.38,
+   "rec": 3.43,
+   "rec_td": 0.32
+  },
   "last_wk_pts": null
  },
  "7842": {
@@ -1436,13 +1367,13 @@
   "team": "SF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.16,
+  "proj_pts": 1.31,
   "proj": {
+   "rec_yd": 6.97,
    "rec": 0.75,
-   "rec_yd": 6.07,
-   "rec_td": 0.03
+   "rec_td": 0.04
   },
-  "last_wk_pts": 1.2
+  "last_wk_pts": 1.0
  },
  "7048": {
   "name": "Benny LeMay",
@@ -1470,11 +1401,11 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.24,
+  "proj_pts": 2.17,
   "proj": {
-   "rec": 1.14,
-   "rec_yd": 11.87,
-   "rec_td": 0.08
+   "rec_yd": 11.2,
+   "rec": 1.03,
+   "rec_td": 0.09
   },
   "last_wk_pts": 0.0
  },
@@ -1484,12 +1415,12 @@
   "team": "SEA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.09,
+  "proj_pts": 0.16,
   "proj": {
-   "rec": 0.06,
-   "rec_yd": 0.57
+   "rec_yd": 0.74,
+   "rec": 0.06
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11589": {
   "name": "Trey Benson",
@@ -1519,7 +1450,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "ARI": {
   "name": "Arizona Cardinals",
@@ -1527,37 +1458,37 @@
   "team": "ARI",
   "status": null,
   "injury": null,
-  "proj_pts": 4.58,
+  "proj_pts": 5.59,
   "proj": {
-   "sack": 2.18,
-   "pts_allow": 25.0,
-   "int": 0.51
+   "sack": 2.63,
+   "int": 0.62,
+   "pts_allow": 21.25
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 5.0
  },
  "3286": {
   "name": "Demarcus Robinson",
   "pos": "WR",
   "team": "SF",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "injury": null,
+  "proj_pts": 0.9,
+  "proj": {
+   "rec_yd": 5.26,
+   "rec": 0.39,
+   "rec_td": 0.03
+  },
+  "last_wk_pts": 0.0
  },
  "11608": {
   "name": "Isaiah Williams",
   "pos": "WR",
   "team": "NYJ",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.57,
-  "proj": {
-   "rec": 0.24,
-   "rec_yd": 2.84,
-   "rec_td": 0.02
-  },
-  "last_wk_pts": null
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.7
  },
  "12524": {
   "name": "Shedeur Sanders",
@@ -1565,9 +1496,14 @@
   "team": "CLE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "proj_pts": 13.79,
+  "proj": {
+   "pass_td": 0.97,
+   "rush_yd": 14.45,
+   "pass_yd": 221.21,
+   "pass_int": 0.72
+  },
+  "last_wk_pts": 0.0
  },
  "SEA": {
   "name": "Seattle Seahawks",
@@ -1575,13 +1511,13 @@
   "team": "SEA",
   "status": null,
   "injury": null,
-  "proj_pts": 5.4,
+  "proj_pts": 6.14,
   "proj": {
-   "sack": 1.88,
-   "pts_allow": 24.0,
-   "int": 0.64
+   "sack": 2.12,
+   "int": 0.72,
+   "pts_allow": 22.5
   },
-  "last_wk_pts": null
+  "last_wk_pts": 4.0
  },
  "13658": {
   "name": "Brady Boyd",
@@ -1598,14 +1534,14 @@
   "pos": "TE",
   "team": "PHI",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 0.98,
+  "injury": "Out",
+  "proj_pts": 0.93,
   "proj": {
-   "rec": 0.48,
-   "rec_yd": 5.02,
+   "rec_yd": 4.74,
+   "rec": 0.44,
    "rec_td": 0.04
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": null
  },
  "8125": {
   "name": "Calvin Austin III",
@@ -1653,13 +1589,13 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.78,
+  "proj_pts": 1.43,
   "proj": {
-   "rec": 0.31,
-   "rec_yd": 4.4,
-   "rec_td": 0.03
+   "rec_yd": 8.19,
+   "rec": 0.74,
+   "rec_td": 0.04
   },
-  "last_wk_pts": 2.2
+  "last_wk_pts": 0.0
  },
  "12792": {
   "name": "Garrett Greene",
@@ -1699,6 +1635,16 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
+  "last_wk_pts": 0.0
+ },
+ "13744": {
+  "name": "Cameron Ross",
+  "pos": "WR",
+  "team": "KC",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": null
  },
  "6386": {
@@ -1709,7 +1655,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "4443": {
   "name": "Pharaoh Brown",
@@ -1717,12 +1663,8 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.46,
-  "proj": {
-   "rec": 0.3,
-   "rec_yd": 2.53,
-   "rec_td": 0.01
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "11237": {
@@ -1733,10 +1675,10 @@
   "injury": null,
   "proj_pts": 0.26,
   "proj": {
-   "rush_td": 0.01,
+   "rush_yd": 1.24,
+   "rec_yd": 0.46,
    "rec": 0.05,
-   "rec_yd": 0.54,
-   "rush_yd": 1.17
+   "rush_td": 0.01
   },
   "last_wk_pts": 0.0
  },
@@ -1746,10 +1688,10 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.1,
+  "proj_pts": 0.09,
   "proj": {
-   "rec": 0.06,
-   "rec_yd": 0.66,
+   "rec_yd": 0.63,
+   "rec": 0.05,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -1760,13 +1702,13 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.12,
+  "proj_pts": 0.2,
   "proj": {
-   "rec": 0.08,
-   "rec_yd": 0.78,
-   "rec_td": 0.0
+   "rec_yd": 0.9,
+   "rec": 0.09,
+   "rec_td": 0.01
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "9501": {
   "name": "DeMario Douglas",
@@ -1774,13 +1716,13 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.21,
+  "proj_pts": 5.49,
   "proj": {
-   "rec": 2.7,
-   "rec_yd": 35.25,
-   "rec_td": 0.2
+   "rec_yd": 29.86,
+   "rec": 2.22,
+   "rec_td": 0.21
   },
-  "last_wk_pts": null
+  "last_wk_pts": 3.0
  },
  "8180": {
   "name": "Jalen Nailor",
@@ -1788,13 +1730,9 @@
   "team": "LV",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.63,
-  "proj": {
-   "rec": 1.02,
-   "rec_yd": 13.36,
-   "rec_td": 0.1
-  },
-  "last_wk_pts": 2.1
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "1737": {
   "name": "Case Keenum",
@@ -1822,13 +1760,9 @@
   "team": "NYJ",
   "status": null,
   "injury": null,
-  "proj_pts": 7.21,
-  "proj": {
-   "sack": 3.01,
-   "pts_allow": 18.75,
-   "int": 0.62
-  },
-  "last_wk_pts": 6.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 13.0
  },
  "13199": {
   "name": "Montorie Foster Jr.",
@@ -1838,7 +1772,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12455": {
   "name": "Brashard Smith",
@@ -1866,23 +1800,23 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.26,
+  "proj_pts": 7.52,
   "proj": {
-   "fgm": 1.44,
-   "fga": 1.8,
-   "xpm": 1.92
+   "fgm": 1.73,
+   "fga": 2.17,
+   "xpm": 2.31
   },
-  "last_wk_pts": null
+  "last_wk_pts": 2.0
  },
  "13428": {
   "name": "Joey Aguilar",
   "pos": "QB",
   "team": "ARI",
   "status": "Active",
-  "injury": null,
+  "injury": "Out",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 0.0
+  "last_wk_pts": null
  },
  "13349": {
   "name": "Eli Stowers",
@@ -1890,11 +1824,11 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.28,
+  "proj_pts": 2.23,
   "proj": {
-   "rec": 1.07,
-   "rec_yd": 13.13,
-   "rec_td": 0.07
+   "rec_yd": 12.52,
+   "rec": 0.97,
+   "rec_td": 0.08
   },
   "last_wk_pts": 0.0
  },
@@ -1936,7 +1870,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "827": {
   "name": "Tyrod Taylor",
@@ -1946,7 +1880,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "6650": {
   "name": "Chase McLaughlin",
@@ -1957,10 +1891,10 @@
   "proj_pts": 8.85,
   "proj": {
    "fgm": 2.06,
-   "fga": 2.41,
+   "fga": 2.4,
    "xpm": 2.75
   },
-  "last_wk_pts": 3.0
+  "last_wk_pts": 0.0
  },
  "4137": {
   "name": "James Conner",
@@ -1988,12 +1922,8 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.49,
-  "proj": {
-   "rec": 0.28,
-   "rec_yd": 2.32,
-   "rec_td": 0.02
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "11261": {
@@ -2002,13 +1932,13 @@
   "team": "CLE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.64,
+  "proj_pts": 6.65,
   "proj": {
-   "fgm": 1.73,
-   "fga": 2.07,
-   "xpm": 2.35
+   "fgm": 1.52,
+   "fga": 1.82,
+   "xpm": 2.06
   },
-  "last_wk_pts": null
+  "last_wk_pts": 8.0
  },
  "13264": {
   "name": "Dohnte Meyers",
@@ -2016,13 +1946,13 @@
   "team": "CIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.96,
+  "proj_pts": 1.74,
   "proj": {
-   "rec": 0.91,
-   "rec_yd": 10.6,
-   "rec_td": 0.07
+   "rec_yd": 9.3,
+   "rec": 0.84,
+   "rec_td": 0.06
   },
-  "last_wk_pts": 0.7
+  "last_wk_pts": 1.8
  },
  "13330": {
   "name": "Kenyon Sadiq",
@@ -2030,13 +1960,9 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.9,
-  "proj": {
-   "rec": 2.32,
-   "rec_yd": 24.98,
-   "rec_td": 0.19
-  },
-  "last_wk_pts": 4.5
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 1.9
  },
  "9506": {
   "name": "Sean Tucker",
@@ -2044,14 +1970,14 @@
   "team": "TB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.62,
+  "proj_pts": 1.52,
   "proj": {
-   "rush_td": 0.11,
-   "rec": 0.09,
-   "rec_yd": 0.79,
-   "rush_yd": 7.93
+   "rush_yd": 7.34,
+   "rec_yd": 0.94,
+   "rec": 0.1,
+   "rush_td": 0.1
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 1.4
  },
  "7607": {
   "name": "Michael Carter",
@@ -2059,14 +1985,14 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.97,
+  "proj_pts": 2.22,
   "proj": {
-   "rush_td": 0.04,
-   "rec": 0.78,
-   "rec_yd": 5.27,
-   "rush_yd": 6.54
+   "rush_yd": 4.84,
+   "rec_yd": 6.82,
+   "rec": 1.06,
+   "rush_td": 0.03
   },
-  "last_wk_pts": 1.6
+  "last_wk_pts": 0.0
  },
  "12897": {
   "name": "Nate Carter",
@@ -2076,7 +2002,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 0.3
+  "last_wk_pts": 0.0
  },
  "5223": {
   "name": "Caleb Scott",
@@ -2104,13 +2030,13 @@
   "team": "LAC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.02,
+  "proj_pts": 3.93,
   "proj": {
-   "rec": 2.06,
-   "rec_yd": 26.52,
-   "rec_td": 0.05
+   "rec_yd": 25.58,
+   "rec": 1.97,
+   "rec_td": 0.06
   },
-  "last_wk_pts": 3.8
+  "last_wk_pts": 8.7
  },
  "12946": {
   "name": "Dontae Fleming",
@@ -2128,14 +2054,14 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.92,
+  "proj_pts": 0.61,
   "proj": {
-   "rush_td": 0.0,
-   "rec": 0.45,
-   "rec_yd": 4.34,
-   "rush_yd": 0.24
+   "rush_yd": 0.17,
+   "rec_yd": 3.15,
+   "rec": 0.43,
+   "rush_td": 0.0
   },
-  "last_wk_pts": 1.2
+  "last_wk_pts": 2.8
  },
  "11651": {
   "name": "Isaac Guerendo",
@@ -2163,12 +2089,12 @@
   "team": "ARI",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 13.84,
+  "proj_pts": 13.68,
   "proj": {
-   "pass_yd": 220.3,
-   "pass_int": 1.01,
-   "pass_td": 1.16,
-   "rush_yd": 10.97
+   "pass_td": 1.13,
+   "rush_yd": 11.52,
+   "pass_yd": 214.32,
+   "pass_int": 1.08
   },
   "last_wk_pts": null
  },
@@ -2178,13 +2104,13 @@
   "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.52,
+  "proj_pts": 1.47,
   "proj": {
-   "rec": 0.8,
-   "rec_yd": 7.64,
+   "rec_yd": 7.29,
+   "rec": 0.77,
    "rec_td": 0.06
   },
-  "last_wk_pts": 1.0
+  "last_wk_pts": 0.0
  },
  "12761": {
   "name": "Jordan Moore",
@@ -2236,16 +2162,6 @@
   "proj": {},
   "last_wk_pts": 0.0
  },
- "6659": {
-  "name": "Craig Reynolds",
-  "pos": "RB",
-  "team": "WAS",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
- },
  "12487": {
   "name": "Terrance Ferguson",
   "pos": "TE",
@@ -2254,7 +2170,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "DAL": {
   "name": "Dallas Cowboys",
@@ -2262,13 +2178,13 @@
   "team": "DAL",
   "status": null,
   "injury": null,
-  "proj_pts": 7.25,
+  "proj_pts": 3.63,
   "proj": {
-   "sack": 2.71,
-   "pts_allow": 19.75,
-   "int": 0.77
+   "sack": 1.97,
+   "int": 0.56,
+   "pts_allow": 29.0
   },
-  "last_wk_pts": 6.0
+  "last_wk_pts": 3.0
  },
  "10221": {
   "name": "Ronnie Bell",
@@ -2298,34 +2214,34 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13603": {
   "name": "Gregory Desrosiers Jr.",
   "pos": "RB",
   "team": "NYG",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.4,
+  "injury": null,
+  "proj_pts": 0.01,
   "proj": {
-   "rush_td": 0.01,
-   "rec": 0.09,
-   "rec_yd": 0.9,
-   "rush_yd": 1.4
+   "rush_yd": 0.05,
+   "rec_yd": 0.02,
+   "rec": 0.0,
+   "rush_td": 0.0
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11650": {
   "name": "Luke McCaffrey",
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 0.41,
+  "injury": "Out",
+  "proj_pts": 0.36,
   "proj": {
-   "rec": 0.15,
-   "rec_yd": 2.12,
-   "rec_td": 0.02
+   "rec_yd": 2.16,
+   "rec": 0.17,
+   "rec_td": 0.01
   },
   "last_wk_pts": 0.0
  },
@@ -2335,13 +2251,13 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.94,
+  "proj_pts": 7.18,
   "proj": {
-   "fgm": 1.54,
-   "fga": 1.78,
-   "xpm": 2.31
+   "fgm": 1.6,
+   "fga": 1.84,
+   "xpm": 2.4
   },
-  "last_wk_pts": 18.0
+  "last_wk_pts": 12.0
  },
  "13296": {
   "name": "Caleb Douglas",
@@ -2349,13 +2265,13 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 8.22,
+  "proj_pts": 6.18,
   "proj": {
-   "rec": 3.14,
-   "rec_yd": 48.26,
-   "rec_td": 0.3
+   "rec_yd": 38.46,
+   "rec": 3.07,
+   "rec_td": 0.13
   },
-  "last_wk_pts": 4.0
+  "last_wk_pts": 6.4
  },
  "11895": {
   "name": "Mason Tipton",
@@ -2373,13 +2289,13 @@
   "team": "PIT",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.12,
+  "proj_pts": 1.34,
   "proj": {
-   "rec": 1.59,
-   "rec_yd": 21.7,
-   "rec_td": 0.19
+   "rec_yd": 7.39,
+   "rec": 0.47,
+   "rec_td": 0.06
   },
-  "last_wk_pts": 5.8
+  "last_wk_pts": 4.2
  },
  "7083": {
   "name": "Tyler Huntley",
@@ -2406,14 +2322,14 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 6.07,
+  "injury": "Questionable",
+  "proj_pts": 7.48,
   "proj": {
-   "rec": 1.92,
-   "rec_yd": 33.91,
+   "rec_yd": 43.78,
+   "rec": 2.76,
    "rec_td": 0.26
   },
-  "last_wk_pts": 4.0
+  "last_wk_pts": 2.3
  },
  "7694": {
   "name": "Tommy Tremble",
@@ -2421,13 +2337,13 @@
   "team": "CAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.25,
+  "proj_pts": 3.97,
   "proj": {
-   "rec": 2.23,
-   "rec_yd": 20.56,
-   "rec_td": 0.18
+   "rec_yd": 20.27,
+   "rec": 2.2,
+   "rec_td": 0.14
   },
-  "last_wk_pts": 2.3
+  "last_wk_pts": 1.0
  },
  "10215": {
   "name": "Jake Haener",
@@ -2444,14 +2360,14 @@
   "pos": "TE",
   "team": "NYG",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 2.6,
+  "injury": "Out",
+  "proj_pts": 1.07,
   "proj": {
-   "rec": 0.99,
-   "rec_yd": 14.87,
-   "rec_td": 0.1
+   "rec_yd": 5.76,
+   "rec": 0.5,
+   "rec_td": 0.04
   },
-  "last_wk_pts": 2.0
+  "last_wk_pts": null
  },
  "13325": {
   "name": "Jordan Hudson",
@@ -2471,11 +2387,11 @@
   "injury": null,
   "proj_pts": 1.11,
   "proj": {
-   "rec": 0.58,
-   "rec_yd": 6.13,
-   "rec_td": 0.03
+   "rec_yd": 5.91,
+   "rec": 0.51,
+   "rec_td": 0.04
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 7.2
  },
  "8799": {
   "name": "Zaire Mitchell-Paden",
@@ -2485,7 +2401,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "4663": {
   "name": "Austin Ekeler",
@@ -2493,43 +2409,43 @@
   "team": "WAS",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.99,
+  "proj_pts": 6.43,
   "proj": {
-   "rush_td": 0.1,
-   "rec": 1.01,
-   "rec_yd": 9.0,
-   "rush_yd": 15.83
+   "rush_yd": 25.89,
+   "rec_yd": 13.28,
+   "rec": 1.63,
+   "rush_td": 0.22
   },
-  "last_wk_pts": 5.4
+  "last_wk_pts": 4.9
  },
  "9511": {
   "name": "Keaton Mitchell",
   "pos": "RB",
   "team": "LAC",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 4.96,
+  "injury": "Out",
+  "proj_pts": 4.27,
   "proj": {
-   "rush_td": 0.09,
-   "rec": 1.64,
-   "rec_yd": 10.57,
-   "rush_yd": 20.2
+   "rush_yd": 17.66,
+   "rec_yd": 9.64,
+   "rec": 1.55,
+   "rush_td": 0.02
   },
-  "last_wk_pts": 1.1
+  "last_wk_pts": null
  },
  "13311": {
   "name": "Chris Bell",
   "pos": "WR",
   "team": "MIA",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 3.63,
+  "injury": null,
+  "proj_pts": 3.5,
   "proj": {
-   "rec": 1.58,
-   "rec_yd": 19.79,
-   "rec_td": 0.14
+   "rec_yd": 20.71,
+   "rec": 2.1,
+   "rec_td": 0.06
   },
-  "last_wk_pts": 1.3
+  "last_wk_pts": 3.9
  },
  "7521": {
   "name": "Chris Blair",
@@ -2537,13 +2453,13 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.86,
+  "proj_pts": 1.02,
   "proj": {
-   "rec": 0.41,
-   "rec_yd": 4.72,
-   "rec_td": 0.03
+   "rec_yd": 5.42,
+   "rec": 0.48,
+   "rec_td": 0.04
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12543": {
   "name": "Tahj Brooks",
@@ -2551,12 +2467,12 @@
   "team": "CIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.69,
+  "proj_pts": 0.56,
   "proj": {
-   "rush_td": 0.03,
+   "rush_yd": 3.37,
+   "rec_yd": 0.61,
    "rec": 0.08,
-   "rec_yd": 0.71,
-   "rush_yd": 3.39
+   "rush_td": 0.02
   },
   "last_wk_pts": 0.0
  },
@@ -2566,28 +2482,28 @@
   "team": "JAX",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.42,
+  "proj_pts": 2.14,
   "proj": {
-   "rec": 1.17,
-   "rec_yd": 13.38,
-   "rec_td": 0.08
+   "rec_yd": 12.55,
+   "rec": 1.05,
+   "rec_td": 0.06
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 0.8
  },
  "8208": {
   "name": "Tyler Badie",
   "pos": "RB",
   "team": "DEN",
-  "status": "Inactive",
-  "injury": "IR",
-  "proj_pts": 2.3,
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 2.35,
   "proj": {
-   "rush_td": 0.02,
-   "rec": 1.08,
-   "rec_yd": 9.1,
-   "rush_yd": 4.5
+   "rush_yd": 5.24,
+   "rec_yd": 8.99,
+   "rec": 0.94,
+   "rush_td": 0.02
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 1.1
  },
  "1604": {
   "name": "Nick Williams",
@@ -2605,13 +2521,13 @@
   "team": "WAS",
   "status": null,
   "injury": null,
-  "proj_pts": 7.62,
+  "proj_pts": 6.13,
   "proj": {
-   "sack": 3.2,
-   "pts_allow": 17.5,
-   "int": 0.82
+   "sack": 2.93,
+   "int": 0.75,
+   "pts_allow": 21.0
   },
-  "last_wk_pts": 4.0
+  "last_wk_pts": 18.0
  },
  "8225": {
   "name": "Daniel Bellinger",
@@ -2619,13 +2535,13 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.46,
+  "proj_pts": 1.54,
   "proj": {
-   "rec": 0.88,
-   "rec_yd": 7.83,
-   "rec_td": 0.04
+   "rec_yd": 7.42,
+   "rec": 0.87,
+   "rec_td": 0.06
   },
-  "last_wk_pts": 1.0
+  "last_wk_pts": 0.4
  },
  "5938": {
   "name": "Lil'Jordan Humphrey",
@@ -2633,11 +2549,11 @@
   "team": "DEN",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.86,
+  "proj_pts": 0.99,
   "proj": {
-   "rec": 0.4,
-   "rec_yd": 4.81,
-   "rec_td": 0.03
+   "rec_yd": 5.41,
+   "rec": 0.41,
+   "rec_td": 0.04
   },
   "last_wk_pts": null
  },
@@ -2647,14 +2563,14 @@
   "team": "GB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.99,
+  "proj_pts": 0.66,
   "proj": {
-   "rush_td": 0.14,
-   "rec": 0.57,
-   "rec_yd": 5.06,
-   "rush_yd": 41.83
+   "rush_yd": 4.22,
+   "rec_yd": 0.41,
+   "rec": 0.04,
+   "rush_td": 0.03
   },
-  "last_wk_pts": null
+  "last_wk_pts": 3.7
  },
  "12079": {
   "name": "Treyton Welch",
@@ -2665,16 +2581,6 @@
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
- },
- "11644": {
-  "name": "Cody Schrader",
-  "pos": "RB",
-  "team": "DEN",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.3
  },
  "6465": {
   "name": "Thomas Ives",
@@ -2724,7 +2630,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13415": {
   "name": "Haynes King",
@@ -2752,13 +2658,13 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.82,
+  "proj_pts": 4.46,
   "proj": {
-   "rec": 1.52,
-   "rec_yd": 24.0,
-   "rec_td": 0.11
+   "rec_yd": 29.56,
+   "rec": 1.81,
+   "rec_td": 0.1
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7149": {
   "name": "Tommy Stevens",
@@ -2778,7 +2684,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13401": {
   "name": "Michael Trigg",
@@ -2796,12 +2702,12 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.27,
+  "proj_pts": 0.29,
   "proj": {
-   "rush_td": 0.01,
+   "rush_yd": 1.74,
+   "rec_yd": 0.35,
    "rec": 0.04,
-   "rec_yd": 0.36,
-   "rush_yd": 1.54
+   "rush_td": 0.01
   },
   "last_wk_pts": 0.0
  },
@@ -2833,7 +2739,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7535": {
   "name": "Hunter Long",
@@ -2841,13 +2747,13 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.23,
+  "proj_pts": 0.22,
   "proj": {
-   "rec": 0.11,
-   "rec_yd": 1.11,
+   "rec_yd": 1.07,
+   "rec": 0.1,
    "rec_td": 0.01
   },
-  "last_wk_pts": 1.6
+  "last_wk_pts": 0.0
  },
  "12482": {
   "name": "Savion Williams",
@@ -2855,13 +2761,13 @@
   "team": "GB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.17,
+  "proj_pts": 3.53,
   "proj": {
-   "rec": 1.56,
-   "rec_yd": 15.06,
-   "rec_td": 0.1
+   "rec_yd": 16.58,
+   "rec": 1.61,
+   "rec_td": 0.11
   },
-  "last_wk_pts": null
+  "last_wk_pts": 2.6
  },
  "8088": {
   "name": "Kalif Jackson",
@@ -2889,12 +2795,12 @@
   "team": "PIT",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.08,
+  "proj_pts": 0.09,
   "proj": {
-   "rush_td": 0.0,
+   "rush_yd": 0.26,
+   "rec_yd": 0.39,
    "rec": 0.04,
-   "rec_yd": 0.35,
-   "rush_yd": 0.28
+   "rush_td": 0.0
   },
   "last_wk_pts": null
  },
@@ -2916,7 +2822,7 @@
   "injury": "Out",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 1.3
+  "last_wk_pts": null
  },
  "8253": {
   "name": "Deven Thompkins",
@@ -2934,13 +2840,13 @@
   "team": "SEA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.06,
+  "proj_pts": 0.07,
   "proj": {
+   "rec_yd": 0.54,
    "rec": 0.04,
-   "rec_yd": 0.43,
    "rec_td": 0.0
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "4351": {
   "name": "Tim Patrick",
@@ -2948,13 +2854,9 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.08,
-  "proj": {
-   "rec": 0.04,
-   "rec_yd": 0.55,
-   "rec_td": 0.0
-  },
-  "last_wk_pts": 1.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "13335": {
   "name": "Cole Payton",
@@ -2972,14 +2874,14 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.7,
+  "proj_pts": 1.44,
   "proj": {
-   "rush_td": 0.01,
-   "rec": 0.26,
-   "rec_yd": 2.11,
-   "rush_yd": 1.83
+   "rush_yd": 3.71,
+   "rec_yd": 4.09,
+   "rec": 0.47,
+   "rush_td": 0.04
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 0.3
  },
  "11596": {
   "name": "Ben Sinnott",
@@ -2987,10 +2889,10 @@
   "team": "WAS",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.98,
+  "proj_pts": 1.02,
   "proj": {
-   "rec": 0.49,
-   "rec_yd": 4.92,
+   "rec_yd": 5.13,
+   "rec": 0.54,
    "rec_td": 0.04
   },
   "last_wk_pts": 0.0
@@ -3031,13 +2933,13 @@
   "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.93,
+  "proj_pts": 1.08,
   "proj": {
-   "rec": 2.82,
-   "rec_yd": 31.96,
-   "rec_td": 0.22
+   "rec_yd": 5.8,
+   "rec": 0.52,
+   "rec_td": 0.04
   },
-  "last_wk_pts": 7.2
+  "last_wk_pts": 1.1
  },
  "12656": {
   "name": "Robbie Ouzts",
@@ -3047,7 +2949,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "6847": {
   "name": "Devin Duvernay",
@@ -3055,13 +2957,13 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.94,
+  "proj_pts": 2.77,
   "proj": {
-   "rec": 1.64,
-   "rec_yd": 15.83,
-   "rec_td": 0.09
+   "rec_yd": 15.54,
+   "rec": 1.48,
+   "rec_td": 0.08
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": -2.0
  },
  "2750": {
   "name": "DeAndre Carter",
@@ -3069,10 +2971,10 @@
   "team": "DET",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.39,
+  "proj_pts": 0.36,
   "proj": {
+   "rec_yd": 1.9,
    "rec": 0.14,
-   "rec_yd": 2.19,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -3085,35 +2987,21 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
- },
- "13968": {
-  "name": "Drew Stevens",
-  "pos": "K",
-  "team": "WAS",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 8.9,
-  "proj": {
-   "fgm": 1.81,
-   "fga": 2.22,
-   "xpm": 2.71
-  },
-  "last_wk_pts": 18.0
+  "last_wk_pts": 0.0
  },
  "10226": {
   "name": "Andrei Iosivas",
   "pos": "WR",
   "team": "CIN",
-  "status": "Inactive",
-  "injury": "IR",
-  "proj_pts": 4.03,
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 3.61,
   "proj": {
-   "rec": 1.64,
-   "rec_yd": 21.44,
-   "rec_td": 0.15
+   "rec_yd": 19.62,
+   "rec": 1.53,
+   "rec_td": 0.12
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 6.1
  },
  "13116": {
   "name": "Tre Watson",
@@ -3131,27 +3019,27 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.48,
+  "proj_pts": 0.51,
   "proj": {
-   "rec": 0.27,
-   "rec_yd": 2.85,
+   "rec_yd": 3.06,
+   "rec": 0.29,
    "rec_td": 0.01
   },
-  "last_wk_pts": 3.5
+  "last_wk_pts": 0.0
  },
  "11617": {
   "name": "Malachi Corley",
   "pos": "WR",
   "team": "CLE",
   "status": "Active",
-  "injury": null,
+  "injury": "Questionable",
   "proj_pts": 0.17,
   "proj": {
+   "rec_yd": 0.49,
    "rec": 0.04,
-   "rec_yd": 0.48,
    "rec_td": 0.0
   },
-  "last_wk_pts": null
+  "last_wk_pts": -2.0
  },
  "TB": {
   "name": "Tampa Bay Buccaneers",
@@ -3159,13 +3047,13 @@
   "team": "TB",
   "status": null,
   "injury": null,
-  "proj_pts": 6.08,
+  "proj_pts": 7.95,
   "proj": {
-   "sack": 2.68,
-   "pts_allow": 20.25,
-   "int": 0.72
+   "sack": 3.07,
+   "int": 0.82,
+   "pts_allow": 16.75
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": -2.0
  },
  "4981": {
   "name": "Calvin Ridley",
@@ -3173,23 +3061,27 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.59,
+  "proj_pts": 3.7,
   "proj": {
-   "rec": 1.14,
-   "rec_yd": 15.38,
-   "rec_td": 0.08
+   "rec_yd": 20.24,
+   "rec": 1.54,
+   "rec_td": 0.15
   },
-  "last_wk_pts": 15.3
+  "last_wk_pts": 1.4
  },
  "7946": {
   "name": "Jack Stoll",
   "pos": "TE",
-  "team": "SF",
+  "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
+  "proj_pts": 0.06,
+  "proj": {
+   "rec_yd": 0.42,
+   "rec": 0.04,
+   "rec_td": 0.0
+  },
+  "last_wk_pts": null
  },
  "13417": {
   "name": "De'Zhaun Stribling",
@@ -3209,8 +3101,8 @@
   "injury": null,
   "proj_pts": 0.06,
   "proj": {
+   "rec_yd": 0.43,
    "rec": 0.04,
-   "rec_yd": 0.37,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -3231,28 +3123,28 @@
   "team": "PIT",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.26,
+  "proj_pts": 4.43,
   "proj": {
-   "rec": 2.42,
-   "rec_yd": 27.34,
-   "rec_td": 0.22
+   "rec_yd": 22.86,
+   "rec": 1.89,
+   "rec_td": 0.2
   },
-  "last_wk_pts": 3.7
+  "last_wk_pts": 0.0
  },
  "11577": {
   "name": "Will Shipley",
   "pos": "RB",
   "team": "PHI",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 5.09,
+  "injury": null,
+  "proj_pts": 5.72,
   "proj": {
-   "rush_td": 0.18,
-   "rec": 1.17,
-   "rec_yd": 9.21,
-   "rush_yd": 21.67
+   "rush_yd": 24.83,
+   "rec_yd": 10.29,
+   "rec": 1.25,
+   "rush_td": 0.19
   },
-  "last_wk_pts": 0.9
+  "last_wk_pts": 4.6
  },
  "12540": {
   "name": "Chimere Dike",
@@ -3260,13 +3152,13 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.92,
+  "proj_pts": 7.07,
   "proj": {
-   "rec": 3.44,
-   "rec_yd": 37.23,
-   "rec_td": 0.24
+   "rec_yd": 35.6,
+   "rec": 3.45,
+   "rec_td": 0.29
   },
-  "last_wk_pts": 10.3
+  "last_wk_pts": 5.9
  },
  "CLE": {
   "name": "Cleveland Browns",
@@ -3274,13 +3166,13 @@
   "team": "CLE",
   "status": null,
   "injury": null,
-  "proj_pts": 7.36,
+  "proj_pts": 4.64,
   "proj": {
-   "sack": 2.66,
-   "pts_allow": 18.5,
-   "int": 0.74
+   "sack": 1.94,
+   "int": 0.54,
+   "pts_allow": 25.0
   },
-  "last_wk_pts": null
+  "last_wk_pts": 7.0
  },
  "13307": {
   "name": "Marlin Klein",
@@ -3288,13 +3180,13 @@
   "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.79,
+  "proj_pts": 0.77,
   "proj": {
+   "rec_yd": 3.91,
    "rec": 0.4,
-   "rec_yd": 4.06,
    "rec_td": 0.03
   },
-  "last_wk_pts": 10.4
+  "last_wk_pts": 3.4
  },
  "6699": {
   "name": "Gunner Olszewski",
@@ -3324,7 +3216,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": -0.2
+  "last_wk_pts": 0.0
  },
  "8170": {
   "name": "James Mitchell",
@@ -3332,13 +3224,23 @@
   "team": "DAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.26,
+  "proj_pts": 0.23,
   "proj": {
+   "rec_yd": 1.04,
    "rec": 0.13,
-   "rec_yd": 1.33,
    "rec_td": 0.01
   },
-  "last_wk_pts": 5.0
+  "last_wk_pts": 0.0
+ },
+ "12036": {
+  "name": "Ian Wheeler",
+  "pos": "RB",
+  "team": "LAC",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "5119": {
   "name": "Jason Sanders",
@@ -3346,12 +3248,8 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.46,
-  "proj": {
-   "fgm": 1.71,
-   "fga": 2.04,
-   "xpm": 2.36
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 11.0
  },
  "8076": {
@@ -3378,8 +3276,18 @@
   "name": "George Holani",
   "pos": "RB",
   "team": "SEA",
-  "status": "Active",
+  "status": "Inactive",
   "injury": "IR",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
+ },
+ "10217": {
+  "name": "Clayton Tune",
+  "pos": "QB",
+  "team": "BUF",
+  "status": "Active",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": null
@@ -3414,6 +3322,16 @@
   "proj": {},
   "last_wk_pts": 0.0
  },
+ "10213": {
+  "name": "Tre Tucker",
+  "pos": "WR",
+  "team": "LV",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 2.9
+ },
  "13696": {
   "name": "Ja'Mori Maclin",
   "pos": "WR",
@@ -3430,11 +3348,11 @@
   "team": "JAX",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.45,
+  "proj_pts": 0.36,
   "proj": {
-   "rec": 0.21,
-   "rec_yd": 2.2,
-   "rec_td": 0.02
+   "rec_yd": 2.06,
+   "rec": 0.19,
+   "rec_td": 0.01
   },
   "last_wk_pts": 0.0
  },
@@ -3446,7 +3364,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 0.0
+  "last_wk_pts": 1.2
  },
  "8142": {
   "name": "Alec Pierce",
@@ -3458,15 +3376,25 @@
   "proj": {},
   "last_wk_pts": 0.0
  },
+ "6964": {
+  "name": "Sean McKeon",
+  "pos": "TE",
+  "team": "IND",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
+ },
  "11648": {
   "name": "Kedon Slovis",
   "pos": "QB",
-  "team": "BAL",
+  "team": "ARI",
   "status": "Active",
-  "injury": "Out",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 7.82
  },
  "3976": {
   "name": "Mitchell Trubisky",
@@ -3514,27 +3442,27 @@
   "team": "DEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.42,
+  "proj_pts": 5.04,
   "proj": {
-   "rec": 2.31,
-   "rec_yd": 24.25,
-   "rec_td": 0.14
+   "rec_yd": 27.39,
+   "rec": 2.32,
+   "rec_td": 0.19
   },
-  "last_wk_pts": 10.4
+  "last_wk_pts": 0.0
  },
  "13670": {
   "name": "Harrison Wallace III",
   "pos": "WR",
   "team": "ARI",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 1.71,
+  "injury": "Questionable",
+  "proj_pts": 1.64,
   "proj": {
-   "rec": 0.81,
-   "rec_yd": 9.45,
+   "rec_yd": 9.18,
+   "rec": 0.72,
    "rec_td": 0.06
   },
-  "last_wk_pts": 7.7
+  "last_wk_pts": 4.4
  },
  "12533": {
   "name": "Jacory Croskey-Merritt",
@@ -3542,12 +3470,12 @@
   "team": "WAS",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.5,
+  "proj_pts": 9.14,
   "proj": {
-   "rush_td": 0.21,
-   "rec": 0.94,
-   "rec_yd": 8.21,
-   "rush_yd": 36.24
+   "rush_yd": 42.23,
+   "rec_yd": 8.15,
+   "rec": 1.0,
+   "rush_td": 0.57
   },
   "last_wk_pts": 14.7
  },
@@ -3559,11 +3487,11 @@
   "injury": null,
   "proj_pts": 0.06,
   "proj": {
-   "rec": 0.03,
-   "rec_yd": 0.49,
+   "rec_yd": 0.42,
+   "rec": 0.04,
    "rec_td": 0.0
   },
-  "last_wk_pts": 1.9
+  "last_wk_pts": 0.0
  },
  "12787": {
   "name": "Josh Williams",
@@ -3581,10 +3509,10 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.06,
+  "proj_pts": 1.02,
   "proj": {
-   "rec": 0.54,
-   "rec_yd": 5.52,
+   "rec_yd": 5.35,
+   "rec": 0.48,
    "rec_td": 0.04
   },
   "last_wk_pts": 0.0
@@ -3605,13 +3533,13 @@
   "team": "NYG",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.31,
+  "proj_pts": 5.08,
   "proj": {
-   "rec": 1.86,
-   "rec_yd": 34.68,
-   "rec_td": 0.15
+   "rec_yd": 32.1,
+   "rec": 2.04,
+   "rec_td": 0.14
   },
-  "last_wk_pts": 3.5
+  "last_wk_pts": 22.0
  },
  "6271": {
   "name": "Olamide Zaccheaus",
@@ -3619,13 +3547,13 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.43,
+  "proj_pts": 1.78,
   "proj": {
-   "rec": 0.64,
-   "rec_yd": 7.18,
-   "rec_td": 0.04
+   "rec_yd": 8.25,
+   "rec": 0.75,
+   "rec_td": 0.07
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13392": {
   "name": "Jeff Caldwell",
@@ -3647,14 +3575,28 @@
   "proj": {},
   "last_wk_pts": null
  },
+ "6920": {
+  "name": "Isaiah Hodgins",
+  "pos": "WR",
+  "team": "PIT",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": null
+ },
  "10225": {
   "name": "Jonathan Mingo",
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
+  "proj_pts": 0.56,
+  "proj": {
+   "rec_yd": 2.86,
+   "rec": 0.3,
+   "rec_td": 0.02
+  },
   "last_wk_pts": null
  },
  "12470": {
@@ -3662,10 +3604,10 @@
   "pos": "QB",
   "team": "IND",
   "status": "Active",
-  "injury": "Out",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12473": {
   "name": "Mitchell Evans",
@@ -3673,13 +3615,13 @@
   "team": "CAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.53,
+  "proj_pts": 2.38,
   "proj": {
-   "rec": 1.41,
-   "rec_yd": 14.84,
-   "rec_td": 0.06
+   "rec_yd": 14.58,
+   "rec": 1.4,
+   "rec_td": 0.04
   },
-  "last_wk_pts": 12.9
+  "last_wk_pts": 9.4
  },
  "ATL": {
   "name": "Atlanta Falcons",
@@ -3687,28 +3629,28 @@
   "team": "ATL",
   "status": null,
   "injury": null,
-  "proj_pts": 4.91,
+  "proj_pts": 4.19,
   "proj": {
-   "sack": 2.13,
-   "pts_allow": 24.75,
-   "int": 0.57
+   "sack": 2.25,
+   "int": 0.6,
+   "pts_allow": 29.0
   },
-  "last_wk_pts": null
+  "last_wk_pts": 2.0
  },
  "13277": {
   "name": "CJ Donaldson",
   "pos": "RB",
   "team": "NO",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 2.96,
+  "injury": "Out",
+  "proj_pts": 1.96,
   "proj": {
-   "rush_td": 0.06,
-   "rec": 1.07,
-   "rec_yd": 7.05,
-   "rush_yd": 9.95
+   "rush_yd": 8.42,
+   "rec_yd": 3.45,
+   "rec": 0.7,
+   "rush_td": 0.04
   },
-  "last_wk_pts": 1.7
+  "last_wk_pts": null
  },
  "5917": {
   "name": "Mecole Hardman Jr.",
@@ -3728,7 +3670,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "CAR": {
   "name": "Carolina Panthers",
@@ -3736,13 +3678,13 @@
   "team": "CAR",
   "status": null,
   "injury": null,
-  "proj_pts": 5.23,
+  "proj_pts": 4.66,
   "proj": {
-   "sack": 2.17,
-   "pts_allow": 23.25,
-   "int": 0.61
+   "sack": 1.96,
+   "int": 0.55,
+   "pts_allow": 24.75
   },
-  "last_wk_pts": 5.0
+  "last_wk_pts": 11.0
  },
  "13042": {
   "name": "Xavier Guillory",
@@ -3752,7 +3694,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13414": {
   "name": "Kaelon Black",
@@ -3760,14 +3702,14 @@
   "team": "SF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.02,
+  "proj_pts": 4.95,
   "proj": {
-   "rush_td": 0.12,
-   "rec": 0.64,
-   "rec_yd": 3.62,
-   "rush_yd": 24.81
+   "rush_yd": 32.58,
+   "rec_yd": 4.41,
+   "rec": 0.67,
+   "rush_td": 0.12
   },
-  "last_wk_pts": 2.0
+  "last_wk_pts": 0.6
  },
  "11082": {
   "name": "Ben Sims",
@@ -3777,7 +3719,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "8755": {
   "name": "Kaden Davis",
@@ -3795,10 +3737,10 @@
   "team": "PIT",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.04,
+  "proj_pts": 0.05,
   "proj": {
+   "rec_yd": 0.32,
    "rec": 0.03,
-   "rec_yd": 0.3,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -3809,13 +3751,13 @@
   "team": "SEA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.21,
+  "proj_pts": 1.52,
   "proj": {
-   "rec": 0.62,
-   "rec_yd": 4.77,
-   "rec_td": 0.07
+   "rec_yd": 6.46,
+   "rec": 0.67,
+   "rec_td": 0.09
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12863": {
   "name": "Andrew Armstrong",
@@ -3825,8 +3767,8 @@
   "injury": null,
   "proj_pts": 0.24,
   "proj": {
+   "rec_yd": 1.3,
    "rec": 0.1,
-   "rec_yd": 1.27,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -3837,13 +3779,13 @@
   "team": "DET",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.09,
+  "proj_pts": 0.08,
   "proj": {
+   "rec_yd": 0.53,
    "rec": 0.05,
-   "rec_yd": 0.61,
    "rec_td": 0.0
   },
-  "last_wk_pts": 2.3
+  "last_wk_pts": 1.4
  },
  "8917": {
   "name": "KaVontae Turpin",
@@ -3851,13 +3793,13 @@
   "team": "DAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.04,
+  "proj_pts": 1.68,
   "proj": {
+   "rec_yd": 6.85,
    "rec": 0.61,
-   "rec_yd": 8.63,
-   "rec_td": 0.05
+   "rec_td": 0.04
   },
-  "last_wk_pts": 10.1
+  "last_wk_pts": 10.6
  },
  "11655": {
   "name": "Tyrone Tracy Jr.",
@@ -3865,8 +3807,13 @@
   "team": "NYG",
   "status": "Inactive",
   "injury": "IR",
-  "proj_pts": 0.0,
-  "proj": {},
+  "proj_pts": 6.31,
+  "proj": {
+   "rush_yd": 20.43,
+   "rec_yd": 9.41,
+   "rec": 1.25,
+   "rush_td": 0.35
+  },
   "last_wk_pts": 0.0
  },
  "12775": {
@@ -3889,6 +3836,16 @@
   "proj": {},
   "last_wk_pts": 0.0
  },
+ "6268": {
+  "name": "Matthew Wright",
+  "pos": "K",
+  "team": "TEN",
+  "status": "Active",
+  "injury": "Out",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": null
+ },
  "9226": {
   "name": "De'Von Achane",
   "pos": "RB",
@@ -3905,13 +3862,13 @@
   "team": "DEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.14,
+  "proj_pts": 3.61,
   "proj": {
+   "rec_yd": 19.86,
    "rec": 1.47,
-   "rec_yd": 17.43,
-   "rec_td": 0.07
+   "rec_td": 0.1
   },
-  "last_wk_pts": 5.2
+  "last_wk_pts": -0.2
  },
  "12928": {
   "name": "Amar Johnson",
@@ -3931,7 +3888,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11627": {
   "name": "Troy Franklin",
@@ -3939,13 +3896,13 @@
   "team": "DEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.93,
+  "proj_pts": 2.24,
   "proj": {
-   "rec": 0.93,
-   "rec_yd": 11.25,
-   "rec_td": 0.05
+   "rec_yd": 12.38,
+   "rec": 0.94,
+   "rec_td": 0.08
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 0.6
  },
  "13403": {
   "name": "Jam Miller",
@@ -3953,9 +3910,14 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "proj_pts": 0.14,
+  "proj": {
+   "rush_yd": 0.68,
+   "rec_yd": 0.09,
+   "rec": 0.01,
+   "rush_td": 0.01
+  },
+  "last_wk_pts": 1.8
  },
  "1592": {
   "name": "Darren Fells",
@@ -3983,13 +3945,13 @@
   "team": "SEA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.21,
+  "proj_pts": 0.24,
   "proj": {
-   "rec": 0.1,
-   "rec_yd": 1.0,
+   "rec_yd": 1.29,
+   "rec": 0.11,
    "rec_td": 0.01
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13287": {
   "name": "Jeremiyah Love",
@@ -4007,13 +3969,13 @@
   "team": "DEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.16,
+  "proj_pts": 2.57,
   "proj": {
-   "rec": 1.14,
-   "rec_yd": 12.32,
-   "rec_td": 0.06
+   "rec_yd": 13.93,
+   "rec": 1.16,
+   "rec_td": 0.1
   },
-  "last_wk_pts": 6.6
+  "last_wk_pts": 2.7
  },
  "13830": {
   "name": "Kyle Dixon",
@@ -4023,7 +3985,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13923": {
   "name": "Joshua Pitsenberger",
@@ -4041,14 +4003,14 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 13.27,
+  "proj_pts": 12.71,
   "proj": {
-   "pass_yd": 211.23,
-   "pass_int": 1.04,
-   "pass_td": 1.12,
-   "rush_yd": 10.19
+   "pass_td": 0.99,
+   "rush_yd": 13.66,
+   "pass_yd": 188.84,
+   "pass_int": 0.71
   },
-  "last_wk_pts": null
+  "last_wk_pts": 15.72
  },
  "12476": {
   "name": "Devin Neal",
@@ -4065,20 +4027,20 @@
   "pos": "QB",
   "team": "PIT",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
- },
- "8002": {
-  "name": "Shane Buechele",
-  "pos": "QB",
-  "team": "BUF",
-  "status": "Active",
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
+ },
+ "8002": {
+  "name": "Shane Buechele",
+  "pos": "QB",
+  "team": "IND",
+  "status": "Active",
+  "injury": "Out",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": null
  },
  "8207": {
   "name": "Tyler Goodson",
@@ -4096,42 +4058,38 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.41,
+  "proj_pts": 2.12,
   "proj": {
-   "rush_td": 0.02,
-   "rec": 0.05,
-   "rec_yd": 0.42,
-   "rush_yd": 2.2
+   "rush_yd": 7.4,
+   "rec_yd": 4.77,
+   "rec": 0.52,
+   "rush_td": 0.07
   },
-  "last_wk_pts": -2.0
+  "last_wk_pts": 0.0
  },
  "7039": {
   "name": "Cody White",
   "pos": "WR",
-  "team": "LV",
+  "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.43,
-  "proj": {
-   "rec": 0.41,
-   "rec_yd": 6.85,
-   "rec_td": 0.09
-  },
-  "last_wk_pts": 0.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": null
  },
  "4177": {
   "name": "Mack Hollins",
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 3.29,
+  "injury": "Questionable",
+  "proj_pts": 3.2,
   "proj": {
-   "rec": 1.61,
-   "rec_yd": 20.65,
-   "rec_td": 0.07
+   "rec_yd": 19.09,
+   "rec": 1.45,
+   "rec_td": 0.09
   },
-  "last_wk_pts": null
+  "last_wk_pts": 10.7
  },
  "13825": {
   "name": "Malik McClain",
@@ -4140,11 +4098,7 @@
   "status": "Active",
   "injury": null,
   "proj_pts": 0.0,
-  "proj": {
-   "rec": 0.0,
-   "rec_yd": 0.03,
-   "rec_td": 0.0
-  },
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "11371": {
@@ -4155,7 +4109,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "8250": {
   "name": "Tay Martin",
@@ -4163,10 +4117,10 @@
   "team": "DET",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.28,
+  "proj_pts": 0.26,
   "proj": {
-   "rec": 0.11,
-   "rec_yd": 1.61,
+   "rec_yd": 1.41,
+   "rec": 0.12,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -4186,10 +4140,14 @@
   "pos": "TE",
   "team": "NYG",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "injury": null,
+  "proj_pts": 0.76,
+  "proj": {
+   "rec_yd": 3.82,
+   "rec": 0.39,
+   "rec_td": 0.03
+  },
+  "last_wk_pts": 1.3
  },
  "10857": {
   "name": "Stetson Bennett IV",
@@ -4199,7 +4157,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "9229": {
   "name": "Anthony Richardson Sr.",
@@ -4207,14 +4165,23 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 12.0,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 17.92
+ },
+ "11624": {
+  "name": "Xavier Worthy",
+  "pos": "WR",
+  "team": "KC",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 4.5,
   "proj": {
-   "pass_yd": 178.84,
-   "pass_int": 1.07,
-   "pass_td": 1.0,
-   "rush_yd": 15.12
+   "rec_yd": 24.95,
+   "rec": 2.32,
+   "rec_td": 0.13
   },
-  "last_wk_pts": 0.2
+  "last_wk_pts": 0.0
  },
  "11994": {
   "name": "Kameron Johnson",
@@ -4222,10 +4189,10 @@
   "team": "TB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.33,
+  "proj_pts": 0.36,
   "proj": {
-   "rec": 0.15,
-   "rec_yd": 1.69,
+   "rec_yd": 1.96,
+   "rec": 0.16,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -4236,10 +4203,10 @@
   "team": "TB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.17,
+  "proj_pts": 0.18,
   "proj": {
+   "rec_yd": 0.83,
    "rec": 0.08,
-   "rec_yd": 0.71,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -4248,15 +4215,11 @@
   "name": "Davis Allen",
   "pos": "TE",
   "team": "LAR",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 2.76,
-  "proj": {
-   "rec": 1.42,
-   "rec_yd": 12.69,
-   "rec_td": 0.13
-  },
-  "last_wk_pts": null
+  "status": "Inactive",
+  "injury": "IR",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 2.4
  },
  "4179": {
   "name": "Joshua Dobbs",
@@ -4294,13 +4257,13 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.21,
+  "proj_pts": 6.57,
   "proj": {
-   "rec": 2.46,
-   "rec_yd": 37.67,
-   "rec_td": 0.2
+   "rec_yd": 37.03,
+   "rec": 2.47,
+   "rec_td": 0.27
   },
-  "last_wk_pts": 4.2
+  "last_wk_pts": 9.8
  },
  "13013": {
   "name": "Mark Redman",
@@ -4308,13 +4271,13 @@
   "team": "GB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.38,
+  "proj_pts": 0.48,
   "proj": {
-   "rec": 0.22,
-   "rec_yd": 2.14,
-   "rec_td": 0.01
+   "rec_yd": 2.45,
+   "rec": 0.24,
+   "rec_td": 0.02
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11201": {
   "name": "Blake Whiteheart",
@@ -4322,13 +4285,13 @@
   "team": "CLE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.9,
+  "proj_pts": 1.7,
   "proj": {
-   "rec": 0.83,
-   "rec_yd": 8.67,
-   "rec_td": 0.1
+   "rec_yd": 8.63,
+   "rec": 0.72,
+   "rec_td": 0.08
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11299": {
   "name": "Zavier Scott",
@@ -4366,13 +4329,9 @@
   "team": "LV",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.82,
-  "proj": {
-   "rec": 1.2,
-   "rec_yd": 13.94,
-   "rec_td": 0.13
-  },
-  "last_wk_pts": 18.8
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.8
  },
  "NO": {
   "name": "New Orleans Saints",
@@ -4380,13 +4339,13 @@
   "team": "NO",
   "status": null,
   "injury": null,
-  "proj_pts": 3.22,
+  "proj_pts": 4.89,
   "proj": {
-   "sack": 1.98,
-   "pts_allow": 30.0,
-   "int": 0.51
+   "sack": 2.29,
+   "int": 0.59,
+   "pts_allow": 25.5
   },
-  "last_wk_pts": 7.0
+  "last_wk_pts": 3.0
  },
  "13313": {
   "name": "Emmanuel Henderson Jr.",
@@ -4396,7 +4355,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7568": {
   "name": "Brevin Jordan",
@@ -4404,8 +4363,12 @@
   "team": "HOU",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
+  "proj_pts": 0.2,
+  "proj": {
+   "rec_yd": 0.9,
+   "rec": 0.09,
+   "rec_td": 0.01
+  },
   "last_wk_pts": null
  },
  "5985": {
@@ -4414,13 +4377,13 @@
   "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.03,
+  "proj_pts": 1.9,
   "proj": {
-   "rec": 0.85,
-   "rec_yd": 8.62,
-   "rec_td": 0.12
+   "rec_yd": 7.99,
+   "rec": 0.84,
+   "rec_td": 0.11
   },
-  "last_wk_pts": 1.3
+  "last_wk_pts": 0.0
  },
  "13429": {
   "name": "Seydou Traore",
@@ -4428,12 +4391,22 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.06,
+  "proj_pts": 0.04,
   "proj": {
-   "rec": 0.04,
-   "rec_yd": 0.36,
+   "rec_yd": 0.26,
+   "rec": 0.03,
    "rec_td": 0.0
   },
+  "last_wk_pts": 0.0
+ },
+ "13904": {
+  "name": "Jacob De Jesus",
+  "pos": "WR",
+  "team": "SEA",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "10234": {
@@ -4441,14 +4414,14 @@
   "pos": "WR",
   "team": "LAC",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 0.48,
+  "injury": "Out",
+  "proj_pts": 0.45,
   "proj": {
-   "rec": 0.2,
-   "rec_yd": 1.97,
+   "rec_yd": 1.82,
+   "rec": 0.19,
    "rec_td": 0.02
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": -0.3
  },
  "7531": {
   "name": "Feleipe Franks",
@@ -4458,8 +4431,8 @@
   "injury": null,
   "proj_pts": 0.05,
   "proj": {
+   "rec_yd": 0.19,
    "rec": 0.02,
-   "rec_yd": 0.2,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -4480,13 +4453,13 @@
   "team": "NYG",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.49,
+  "proj_pts": 2.11,
   "proj": {
-   "rec": 0.94,
-   "rec_yd": 17.11,
-   "rec_td": 0.05
+   "rec_yd": 14.03,
+   "rec": 1.04,
+   "rec_td": 0.03
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 0.7
  },
  "7612": {
   "name": "Dee Eskridge",
@@ -4514,13 +4487,13 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.54,
+  "proj_pts": 0.29,
   "proj": {
-   "rec": 0.28,
-   "rec_yd": 2.78,
-   "rec_td": 0.02
+   "rec_yd": 1.5,
+   "rec": 0.16,
+   "rec_td": 0.01
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "2306": {
   "name": "Jameis Winston",
@@ -4530,7 +4503,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 6.5
+  "last_wk_pts": 6.2
  },
  "4924": {
   "name": "Zach Terrell",
@@ -4577,10 +4550,10 @@
   "pos": "QB",
   "team": "SF",
   "status": "Active",
-  "injury": "Out",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7204": {
   "name": "Reggie Gilliam",
@@ -4588,14 +4561,9 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.1,
-  "proj": {
-   "rush_td": 0.0,
-   "rec": 0.06,
-   "rec_yd": 0.6,
-   "rush_yd": 0.05
-  },
-  "last_wk_pts": null
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "13394": {
   "name": "Josh Cameron",
@@ -4603,13 +4571,13 @@
   "team": "JAX",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.7,
+  "proj_pts": 4.67,
   "proj": {
-   "rec": 1.27,
-   "rec_yd": 19.21,
+   "rec_yd": 27.35,
+   "rec": 1.7,
    "rec_td": 0.17
   },
-  "last_wk_pts": 5.9
+  "last_wk_pts": 8.3
  },
  "6167": {
   "name": "Jordan Scarlett",
@@ -4637,14 +4605,14 @@
   "team": "CAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.34,
+  "proj_pts": 0.35,
   "proj": {
-   "rush_td": 0.01,
+   "rush_yd": 1.58,
+   "rec_yd": 0.77,
    "rec": 0.11,
-   "rec_yd": 0.8,
-   "rush_yd": 1.47
+   "rush_td": 0.01
   },
-  "last_wk_pts": 4.1
+  "last_wk_pts": -2.3
  },
  "13705": {
   "name": "Ty Pezza",
@@ -4692,14 +4660,14 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.93,
+  "proj_pts": 0.73,
   "proj": {
-   "rush_td": 0.05,
-   "rec": 0.65,
-   "rec_yd": 5.26,
-   "rush_yd": 6.17
+   "rush_yd": 3.39,
+   "rec_yd": 1.27,
+   "rec": 0.17,
+   "rush_td": 0.02
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.4
  },
  "8423": {
   "name": "Brittain Brown",
@@ -4717,13 +4685,13 @@
   "team": "NO",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.77,
+  "proj_pts": 7.08,
   "proj": {
-   "fgm": 1.51,
-   "fga": 1.89,
-   "xpm": 2.21
+   "fgm": 1.58,
+   "fga": 1.98,
+   "xpm": 2.31
   },
-  "last_wk_pts": 10.0
+  "last_wk_pts": 3.0
  },
  "13320": {
   "name": "Zachariah Branch",
@@ -4731,11 +4699,11 @@
   "team": "ATL",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 2.05,
+  "proj_pts": 2.46,
   "proj": {
-   "rec": 1.21,
-   "rec_yd": 10.82,
-   "rec_td": 0.05
+   "rec_yd": 12.46,
+   "rec": 1.39,
+   "rec_td": 0.08
   },
   "last_wk_pts": null
  },
@@ -4765,13 +4733,13 @@
   "team": "DET",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.52,
+  "proj_pts": 1.43,
   "proj": {
-   "rec": 0.8,
-   "rec_yd": 8.23,
+   "rec_yd": 7.21,
+   "rec": 0.81,
    "rec_td": 0.05
   },
-  "last_wk_pts": 5.2
+  "last_wk_pts": 0.0
  },
  "13269": {
   "name": "Fernando Mendoza",
@@ -4779,14 +4747,9 @@
   "team": "LV",
   "status": "Active",
   "injury": null,
-  "proj_pts": 14.2,
-  "proj": {
-   "pass_yd": 210.59,
-   "pass_int": 0.76,
-   "pass_td": 1.06,
-   "rush_yd": 14.95
-  },
-  "last_wk_pts": 23.88
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 11.96
  },
  "13420": {
   "name": "Bryce Lance",
@@ -4794,10 +4757,10 @@
   "team": "NO",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.17,
+  "proj_pts": 0.15,
   "proj": {
+   "rec_yd": 0.57,
    "rec": 0.06,
-   "rec_yd": 0.75,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -4808,27 +4771,27 @@
   "team": "DAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.95,
+  "proj_pts": 0.79,
   "proj": {
-   "rec": 0.51,
-   "rec_yd": 5.18,
-   "rec_td": 0.03
+   "rec_yd": 4.02,
+   "rec": 0.53,
+   "rec_td": 0.02
   },
-  "last_wk_pts": 7.5
+  "last_wk_pts": 2.0
  },
  "12634": {
   "name": "Jordan Watkins",
   "pos": "WR",
   "team": "SF",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 1.44,
+  "injury": "Out",
+  "proj_pts": 2.49,
   "proj": {
-   "rec": 0.59,
-   "rec_yd": 9.62,
-   "rec_td": 0.03
+   "rec_yd": 16.18,
+   "rec": 0.91,
+   "rec_td": 0.07
   },
-  "last_wk_pts": 2.4
+  "last_wk_pts": null
  },
  "11257": {
   "name": "Shedrick Jackson",
@@ -4866,12 +4829,12 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.32,
+  "proj_pts": 1.58,
   "proj": {
-   "rush_td": 0.05,
-   "rec": 0.43,
-   "rec_yd": 4.1,
-   "rush_yd": 12.34
+   "rush_yd": 8.5,
+   "rec_yd": 3.04,
+   "rec": 0.41,
+   "rush_td": 0.03
   },
   "last_wk_pts": 0.0
  },
@@ -4881,14 +4844,9 @@
   "team": "LV",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.54,
-  "proj": {
-   "rush_td": 0.01,
-   "rec": 0.19,
-   "rec_yd": 1.7,
-   "rush_yd": 1.51
-  },
-  "last_wk_pts": 0.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 1.5
  },
  "2078": {
   "name": "Odell Beckham Jr.",
@@ -4905,10 +4863,14 @@
   "pos": "TE",
   "team": "CIN",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "injury": null,
+  "proj_pts": 0.48,
+  "proj": {
+   "rec_yd": 2.28,
+   "rec": 0.26,
+   "rec_td": 0.02
+  },
+  "last_wk_pts": 0.0
  },
  "11474": {
   "name": "Dylan Drummond",
@@ -4918,7 +4880,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13413": {
   "name": "Cyrus Allen",
@@ -4926,13 +4888,13 @@
   "team": "KC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.22,
+  "proj_pts": 2.19,
   "proj": {
-   "rec": 0.49,
-   "rec_yd": 7.29,
-   "rec_td": 0.04
+   "rec_yd": 12.85,
+   "rec": 0.84,
+   "rec_td": 0.08
   },
-  "last_wk_pts": 5.1
+  "last_wk_pts": 2.4
  },
  "12829": {
   "name": "Coleman Owen",
@@ -4942,7 +4904,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12773": {
   "name": "DJ Uiagalelei",
@@ -4952,7 +4914,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 0.0
+  "last_wk_pts": 4.7
  },
  "12718": {
   "name": "Konata Mumpfield",
@@ -4960,13 +4922,13 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.75,
+  "proj_pts": 7.09,
   "proj": {
-   "rec": 2.52,
-   "rec_yd": 37.86,
-   "rec_td": 0.28
+   "rec_yd": 43.91,
+   "rec": 2.71,
+   "rec_td": 0.22
   },
-  "last_wk_pts": null
+  "last_wk_pts": 8.9
  },
  "9481": {
   "name": "Luke Musgrave",
@@ -4976,7 +4938,7 @@
   "injury": "PUP",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13419": {
   "name": "Jaydn Ott",
@@ -4984,14 +4946,14 @@
   "team": "KC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.54,
+  "proj_pts": 0.51,
   "proj": {
-   "rush_td": 0.02,
+   "rush_yd": 3.18,
+   "rec_yd": 0.43,
    "rec": 0.05,
-   "rec_yd": 0.42,
-   "rush_yd": 3.54
+   "rush_td": 0.02
   },
-  "last_wk_pts": 1.2
+  "last_wk_pts": 0.0
  },
  "12939": {
   "name": "Anthony Tyus III",
@@ -5001,12 +4963,22 @@
   "injury": null,
   "proj_pts": 0.12,
   "proj": {
-   "rush_td": 0.0,
+   "rush_yd": 0.61,
+   "rec_yd": 0.38,
    "rec": 0.05,
-   "rec_yd": 0.4,
-   "rush_yd": 0.58
+   "rush_td": 0.0
   },
   "last_wk_pts": 0.0
+ },
+ "8129": {
+  "name": "Dameon Pierce",
+  "pos": "RB",
+  "team": "CHI",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": null
  },
  "11581": {
   "name": "MarShawn Lloyd",
@@ -5014,14 +4986,14 @@
   "team": "GB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.51,
+  "proj_pts": 2.95,
   "proj": {
-   "rush_td": 0.14,
-   "rec": 1.68,
-   "rec_yd": 12.75,
-   "rush_yd": 20.38
+   "rush_yd": 10.85,
+   "rec_yd": 6.41,
+   "rec": 0.76,
+   "rush_td": 0.1
   },
-  "last_wk_pts": null
+  "last_wk_pts": 2.1
  },
  "13303": {
   "name": "Cade Klubnik",
@@ -5039,13 +5011,13 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.76,
+  "proj_pts": 1.62,
   "proj": {
-   "rec": 0.77,
-   "rec_yd": 10.14,
-   "rec_td": 0.06
+   "rec_yd": 9.79,
+   "rec": 0.68,
+   "rec_td": 0.05
   },
-  "last_wk_pts": 2.3
+  "last_wk_pts": 1.1
  },
  "4147": {
   "name": "Samaje Perine",
@@ -5053,14 +5025,14 @@
   "team": "CIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.3,
+  "proj_pts": 7.94,
   "proj": {
-   "rush_td": 0.3,
-   "rec": 1.66,
-   "rec_yd": 13.07,
-   "rush_yd": 27.05
+   "rush_yd": 35.18,
+   "rec_yd": 13.06,
+   "rec": 1.71,
+   "rush_td": 0.28
   },
-  "last_wk_pts": 11.7
+  "last_wk_pts": 6.4
  },
  "12538": {
   "name": "Brady Cook",
@@ -5080,7 +5052,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7720": {
   "name": "Kene Nwangwu",
@@ -5088,13 +5060,8 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.08,
-  "proj": {
-   "rush_td": 0.0,
-   "rec": 0.01,
-   "rec_yd": 0.1,
-   "rush_yd": 0.62
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "13726": {
@@ -5103,13 +5070,13 @@
   "team": "DAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.21,
+  "proj_pts": 0.19,
   "proj": {
+   "rec_yd": 0.86,
    "rec": 0.09,
-   "rec_yd": 1.09,
    "rec_td": 0.01
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 2.4
  },
  "12536": {
   "name": "Jaylin Noel",
@@ -5129,7 +5096,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7597": {
   "name": "Kenny Yeboah",
@@ -5147,13 +5114,13 @@
   "team": "DEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.8,
+  "proj_pts": 7.6,
   "proj": {
-   "rec": 2.85,
-   "rec_yd": 38.69,
-   "rec_td": 0.24
+   "rec_yd": 42.46,
+   "rec": 2.83,
+   "rec_td": 0.31
   },
-  "last_wk_pts": 4.7
+  "last_wk_pts": 6.2
  },
  "6826": {
   "name": "Cole Kmet",
@@ -5171,16 +5138,6 @@
   "team": "LAR",
   "status": "Inactive",
   "injury": "IR",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
- },
- "11210": {
-  "name": "Malik Heath",
-  "pos": "WR",
-  "team": "WAS",
-  "status": "Active",
-  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
@@ -5201,13 +5158,13 @@
   "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.5,
+  "proj_pts": 0.49,
   "proj": {
-   "rec": 0.27,
-   "rec_yd": 2.47,
+   "rec_yd": 2.36,
+   "rec": 0.26,
    "rec_td": 0.02
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 1.7
  },
  "3678": {
   "name": "Wil Lutz",
@@ -5215,13 +5172,13 @@
   "team": "DEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.06,
+  "proj_pts": 7.87,
   "proj": {
-   "fgm": 1.61,
-   "fga": 1.89,
-   "xpm": 2.22
+   "fgm": 1.81,
+   "fga": 2.12,
+   "xpm": 2.49
   },
-  "last_wk_pts": 8.0
+  "last_wk_pts": 3.0
  },
  "1984": {
   "name": "Allen Hurns",
@@ -5258,15 +5215,15 @@
   "pos": "RB",
   "team": "TB",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 5.36,
+  "injury": "Questionable",
+  "proj_pts": 5.28,
   "proj": {
-   "rush_td": 0.1,
-   "rec": 1.58,
-   "rec_yd": 11.29,
-   "rush_yd": 24.24
+   "rush_yd": 22.06,
+   "rec_yd": 13.54,
+   "rec": 1.63,
+   "rush_td": 0.07
   },
-  "last_wk_pts": 7.9
+  "last_wk_pts": 4.3
  },
  "6540": {
   "name": "DeAndre Thompkins",
@@ -5304,26 +5261,22 @@
   "team": "CIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.39,
+  "proj_pts": 3.06,
   "proj": {
-   "rec": 1.94,
-   "rec_yd": 15.2,
-   "rec_td": 0.15
+   "rec_yd": 13.0,
+   "rec": 1.84,
+   "rec_td": 0.14
   },
-  "last_wk_pts": 1.4
+  "last_wk_pts": 0.7
  },
  "7757": {
   "name": "Ben Skowronek",
   "pos": "WR",
   "team": "PIT",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.19,
-  "proj": {
-   "rec": 0.08,
-   "rec_yd": 0.86,
-   "rec_td": 0.01
-  },
+  "status": "Inactive",
+  "injury": "IR",
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "8583": {
@@ -5344,7 +5297,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12984": {
   "name": "CJ Dippre",
@@ -5372,13 +5325,8 @@
   "team": "BAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.21,
-  "proj": {
-   "rush_td": 0.0,
-   "rec": 0.1,
-   "rec_yd": 0.69,
-   "rush_yd": 0.32
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "12534": {
@@ -5387,14 +5335,14 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.69,
+  "proj_pts": 6.82,
   "proj": {
-   "rush_td": 0.32,
-   "rec": 0.95,
-   "rec_yd": 8.18,
-   "rush_yd": 31.37
+   "rush_yd": 30.76,
+   "rec_yd": 7.51,
+   "rec": 0.86,
+   "rush_td": 0.39
   },
-  "last_wk_pts": 1.8
+  "last_wk_pts": 15.4
  },
  "8195": {
   "name": "Ronnie Rivers",
@@ -5402,14 +5350,14 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.05,
+  "proj_pts": 0.32,
   "proj": {
-   "rush_td": 0.0,
-   "rec": 0.01,
-   "rec_yd": 0.1,
-   "rush_yd": 0.35
+   "rush_yd": 1.56,
+   "rec_yd": 0.59,
+   "rec": 0.09,
+   "rush_td": 0.01
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13890": {
   "name": "Michael Briscoe",
@@ -5439,7 +5387,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "8849": {
   "name": "Tanner Conner",
@@ -5449,7 +5397,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13533": {
   "name": "Barion Brown",
@@ -5457,13 +5405,13 @@
   "team": "NO",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.62,
+  "proj_pts": 0.52,
   "proj": {
-   "rec": 0.25,
-   "rec_yd": 3.76,
-   "rec_td": 0.02
+   "rec_yd": 3.44,
+   "rec": 0.24,
+   "rec_td": 0.01
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 0.2
  },
  "13101": {
   "name": "Gage Larvadain",
@@ -5474,21 +5422,6 @@
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
- },
- "5892": {
-  "name": "David Montgomery",
-  "pos": "RB",
-  "team": "HOU",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 9.32,
-  "proj": {
-   "rush_td": 0.44,
-   "rec": 2.11,
-   "rec_yd": 16.0,
-   "rush_yd": 30.41
-  },
-  "last_wk_pts": 13.9
  },
  "2118": {
   "name": "Eric Ebron",
@@ -5516,13 +5449,13 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.53,
+  "proj_pts": 2.42,
   "proj": {
-   "rec": 0.79,
-   "rec_yd": 12.77,
+   "rec_yd": 12.11,
+   "rec": 0.7,
    "rec_td": 0.14
   },
-  "last_wk_pts": 7.9
+  "last_wk_pts": 1.9
  },
  "11186": {
   "name": "Carlos Washington Jr.",
@@ -5540,12 +5473,12 @@
   "team": "CAR",
   "status": "Inactive",
   "injury": "IR",
-  "proj_pts": 4.32,
+  "proj_pts": 4.38,
   "proj": {
-   "rush_td": 0.09,
-   "rec": 1.22,
-   "rec_yd": 10.36,
-   "rush_yd": 17.94
+   "rush_yd": 18.89,
+   "rec_yd": 10.08,
+   "rec": 1.2,
+   "rush_td": 0.11
   },
   "last_wk_pts": 0.0
  },
@@ -5557,7 +5490,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": -0.1
+  "last_wk_pts": 0.0
  },
  "12497": {
   "name": "Tory Horton",
@@ -5565,28 +5498,13 @@
   "team": "SEA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.13,
+  "proj_pts": 2.69,
   "proj": {
-   "rec": 0.91,
-   "rec_yd": 9.71,
-   "rec_td": 0.11
+   "rec_yd": 12.53,
+   "rec": 0.97,
+   "rec_td": 0.15
   },
-  "last_wk_pts": null
- },
- "12469": {
-  "name": "Dylan Sampson",
-  "pos": "RB",
-  "team": "CLE",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 8.05,
-  "proj": {
-   "rush_td": 0.21,
-   "rec": 2.45,
-   "rec_yd": 20.78,
-   "rush_yd": 26.09
-  },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13336": {
   "name": "Dane Key",
@@ -5644,12 +5562,8 @@
   "team": "NYJ",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.5,
-  "proj": {
-   "rec": 0.25,
-   "rec_yd": 2.55,
-   "rec_td": 0.02
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": null
  },
  "MIA": {
@@ -5658,13 +5572,13 @@
   "team": "MIA",
   "status": null,
   "injury": null,
-  "proj_pts": 4.76,
+  "proj_pts": 3.32,
   "proj": {
-   "sack": 2.38,
-   "pts_allow": 22.25,
-   "int": 0.49
+   "sack": 1.66,
+   "int": 0.34,
+   "pts_allow": 25.5
   },
-  "last_wk_pts": 7.0
+  "last_wk_pts": 4.0
  },
  "13297": {
   "name": "Reggie Virgil",
@@ -5672,11 +5586,11 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.27,
+  "proj_pts": 4.15,
   "proj": {
-   "rec": 2.02,
-   "rec_yd": 23.63,
-   "rec_td": 0.15
+   "rec_yd": 22.95,
+   "rec": 1.79,
+   "rec_td": 0.16
   },
   "last_wk_pts": 0.0
  },
@@ -5686,13 +5600,13 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.49,
+  "proj_pts": 0.61,
   "proj": {
-   "rec": 0.27,
-   "rec_yd": 2.36,
-   "rec_td": 0.02
+   "rec_yd": 2.71,
+   "rec": 0.31,
+   "rec_td": 0.03
   },
-  "last_wk_pts": null
+  "last_wk_pts": 3.1
  },
  "12502": {
   "name": "Gunnar Helm",
@@ -5700,27 +5614,23 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.83,
+  "proj_pts": 4.14,
   "proj": {
+   "rec_yd": 21.73,
    "rec": 2.54,
-   "rec_yd": 22.24,
-   "rec_td": 0.06
+   "rec_td": 0.12
   },
-  "last_wk_pts": 2.4
+  "last_wk_pts": 4.0
  },
  "7571": {
   "name": "Rashod Bateman",
   "pos": "WR",
   "team": "BAL",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 4.78,
-  "proj": {
-   "rec": 2.02,
-   "rec_yd": 30.86,
-   "rec_td": 0.11
-  },
-  "last_wk_pts": 13.7
+  "injury": "Questionable",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "13577": {
   "name": "Dallen Bentley",
@@ -5728,8 +5638,12 @@
   "team": "DEN",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.0,
-  "proj": {},
+  "proj_pts": 0.21,
+  "proj": {
+   "rec_yd": 1.06,
+   "rec": 0.09,
+   "rec_td": 0.01
+  },
   "last_wk_pts": null
  },
  "8924": {
@@ -5748,13 +5662,13 @@
   "team": "NYG",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.42,
+  "proj_pts": 0.38,
   "proj": {
-   "rec": 0.11,
-   "rec_yd": 1.36,
+   "rec_yd": 1.12,
+   "rec": 0.12,
    "rec_td": 0.01
   },
-  "last_wk_pts": 1.1
+  "last_wk_pts": 16.9
  },
  "5927": {
   "name": "Terry McLaurin",
@@ -5780,16 +5694,11 @@
   "name": "Raheim Sanders",
   "pos": "RB",
   "team": "CLE",
-  "status": "Inactive",
-  "injury": "IR",
-  "proj_pts": 1.06,
-  "proj": {
-   "rush_td": 0.01,
-   "rec": 0.49,
-   "rec_yd": 3.65,
-   "rush_yd": 2.1
-  },
-  "last_wk_pts": null
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "12865": {
   "name": "AJ Henning",
@@ -5827,13 +5736,9 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.61,
-  "proj": {
-   "rec": 2.95,
-   "rec_yd": 26.33,
-   "rec_td": 0.25
-  },
-  "last_wk_pts": 3.5
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 6.5
  },
  "10218": {
   "name": "Xavier Hutchinson",
@@ -5841,13 +5746,13 @@
   "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.71,
+  "proj_pts": 5.43,
   "proj": {
-   "rec": 2.69,
-   "rec_yd": 39.54,
-   "rec_td": 0.23
+   "rec_yd": 31.59,
+   "rec": 2.31,
+   "rec_td": 0.18
   },
-  "last_wk_pts": 2.3
+  "last_wk_pts": 1.6
  },
  "6154": {
   "name": "David Sills V",
@@ -5865,14 +5770,14 @@
   "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.23,
+  "proj_pts": 1.22,
   "proj": {
-   "rush_td": 0.02,
-   "rec": 0.6,
-   "rec_yd": 3.8,
-   "rush_yd": 2.55
+   "rush_yd": 2.62,
+   "rec_yd": 3.61,
+   "rec": 0.59,
+   "rush_td": 0.02
   },
-  "last_wk_pts": 1.5
+  "last_wk_pts": 0.0
  },
  "11623": {
   "name": "Jordan Whittington",
@@ -5882,21 +5787,17 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "4995": {
   "name": "Ian Thomas",
   "pos": "TE",
   "team": "LV",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 0.49,
-  "proj": {
-   "rec": 0.25,
-   "rec_yd": 2.43,
-   "rec_td": 0.02
-  },
-  "last_wk_pts": 8.4
+  "injury": "Questionable",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "9225": {
   "name": "Tank Bigsby",
@@ -5914,13 +5815,13 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.78,
+  "proj_pts": 2.56,
   "proj": {
-   "rec": 1.13,
-   "rec_yd": 12.26,
-   "rec_td": 0.09
+   "rec_yd": 11.73,
+   "rec": 1.03,
+   "rec_td": 0.06
   },
-  "last_wk_pts": 9.6
+  "last_wk_pts": 0.0
  },
  "13407": {
   "name": "Carson Towt",
@@ -5962,34 +5863,19 @@
   "proj": {},
   "last_wk_pts": 0.0
  },
- "7611": {
-  "name": "Rhamondre Stevenson",
-  "pos": "RB",
-  "team": "NE",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 12.2,
-  "proj": {
-   "rush_td": 0.33,
-   "rec": 3.7,
-   "rec_yd": 25.86,
-   "rush_yd": 50.06
-  },
-  "last_wk_pts": null
- },
  "12547": {
   "name": "Kyle Williams",
   "pos": "WR",
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.45,
+  "proj_pts": 1.7,
   "proj": {
-   "rec": 0.77,
-   "rec_yd": 14.91,
-   "rec_td": 0.09
+   "rec_yd": 9.82,
+   "rec": 0.45,
+   "rec_td": 0.08
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "3333": {
   "name": "Temarrick Hemingway",
@@ -6007,9 +5893,13 @@
   "team": "NE",
   "status": "Inactive",
   "injury": "IR",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "proj_pts": 5.52,
+  "proj": {
+   "rec_yd": 30.7,
+   "rec": 2.01,
+   "rec_td": 0.24
+  },
+  "last_wk_pts": 0.0
  },
  "8123": {
   "name": "Hassan Haskins",
@@ -6019,17 +5909,17 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "3161": {
   "name": "Carson Wentz",
   "pos": "QB",
   "team": "MIN",
   "status": "Active",
-  "injury": null,
+  "injury": "Out",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 1.16
+  "last_wk_pts": null
  },
  "12705": {
   "name": "Graham Mertz",
@@ -6046,13 +5936,9 @@
   "pos": "WR",
   "team": "LV",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 0.39,
-  "proj": {
-   "rec": 0.18,
-   "rec_yd": 2.42,
-   "rec_td": 0.01
-  },
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "11199": {
@@ -6061,14 +5947,14 @@
   "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.37,
+  "proj_pts": 1.19,
   "proj": {
-   "rush_td": 0.02,
-   "rec": 0.63,
-   "rec_yd": 4.44,
-   "rush_yd": 2.69
+   "rush_yd": 2.66,
+   "rec_yd": 3.97,
+   "rec": 0.62,
+   "rush_td": 0.01
   },
-  "last_wk_pts": 3.9
+  "last_wk_pts": 0.0
  },
  "12860": {
   "name": "Theo Wease Jr.",
@@ -6076,12 +5962,8 @@
   "team": "LAC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.24,
-  "proj": {
-   "rec": 0.1,
-   "rec_yd": 1.33,
-   "rec_td": 0.01
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "12688": {
@@ -6092,7 +5974,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "4922": {
   "name": "Garrett Scantling",
@@ -6122,7 +6004,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11381": {
   "name": "Travis Vokolek",
@@ -6150,14 +6032,14 @@
   "team": "DET",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.06,
+  "proj_pts": 3.83,
   "proj": {
-   "rush_td": 0.1,
-   "rec": 1.03,
-   "rec_yd": 10.36,
-   "rush_yd": 16.88
+   "rush_yd": 17.7,
+   "rec_yd": 8.52,
+   "rec": 1.05,
+   "rush_td": 0.08
   },
-  "last_wk_pts": 1.1
+  "last_wk_pts": 2.5
  },
  "11562": {
   "name": "Spencer Rattler",
@@ -6195,13 +6077,13 @@
   "team": "SF",
   "status": null,
   "injury": null,
-  "proj_pts": 6.08,
+  "proj_pts": 7.65,
   "proj": {
-   "sack": 2.52,
-   "pts_allow": 21.0,
-   "int": 0.76
+   "sack": 2.77,
+   "int": 0.83,
+   "pts_allow": 19.75
   },
-  "last_wk_pts": 15.0
+  "last_wk_pts": 14.0
  },
  "6136": {
   "name": "Jarrett Stidham",
@@ -6219,14 +6101,14 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 13.65,
+  "proj_pts": 7.91,
   "proj": {
-   "pass_yd": 184.76,
-   "pass_int": 0.4,
-   "pass_td": 1.32,
-   "rush_yd": 9.61
+   "pass_td": 0.59,
+   "rush_yd": 6.78,
+   "pass_yd": 133.42,
+   "pass_int": 0.7
   },
-  "last_wk_pts": 3.98
+  "last_wk_pts": 11.82
  },
  "11626": {
   "name": "Xavier Legette",
@@ -6234,11 +6116,11 @@
   "team": "CAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.89,
+  "proj_pts": 1.74,
   "proj": {
-   "rec": 0.74,
-   "rec_yd": 12.04,
-   "rec_td": 0.05
+   "rec_yd": 11.77,
+   "rec": 0.72,
+   "rec_td": 0.03
   },
   "last_wk_pts": 0.0
  },
@@ -6248,13 +6130,13 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.4,
+  "proj_pts": 6.65,
   "proj": {
-   "rec": 2.6,
-   "rec_yd": 38.59,
-   "rec_td": 0.2
+   "rec_yd": 40.06,
+   "rec": 2.7,
+   "rec_td": 0.21
   },
-  "last_wk_pts": 2.7
+  "last_wk_pts": 0.0
  },
  "11573": {
   "name": "Frank Gore Jr.",
@@ -6272,11 +6154,11 @@
   "team": "JAX",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.14,
+  "proj_pts": 1.02,
   "proj": {
-   "rec": 0.6,
-   "rec_yd": 6.04,
-   "rec_td": 0.04
+   "rec_yd": 5.66,
+   "rec": 0.55,
+   "rec_td": 0.03
   },
   "last_wk_pts": 0.0
  },
@@ -6286,10 +6168,10 @@
   "team": "KC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.58,
+  "proj_pts": 0.59,
   "proj": {
-   "rec": 0.29,
-   "rec_yd": 3.15,
+   "rec_yd": 3.22,
+   "rec": 0.3,
    "rec_td": 0.02
   },
   "last_wk_pts": 0.0
@@ -6300,13 +6182,13 @@
   "team": "NO",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.12,
+  "proj_pts": 2.93,
   "proj": {
-   "rec": 2.25,
-   "rec_yd": 22.3,
-   "rec_td": 0.29
+   "rec_yd": 12.4,
+   "rec": 1.45,
+   "rec_td": 0.16
   },
-  "last_wk_pts": 2.9
+  "last_wk_pts": 1.4
  },
  "12500": {
   "name": "Quinn Ewers",
@@ -6334,27 +6216,27 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.18,
+  "proj_pts": 2.28,
   "proj": {
-   "rec": 1.11,
-   "rec_yd": 12.04,
-   "rec_td": 0.07
+   "rec_yd": 11.71,
+   "rec": 1.13,
+   "rec_td": 0.09
   },
-  "last_wk_pts": 1.0
+  "last_wk_pts": 1.2
  },
  "8204": {
   "name": "Bo Melton",
   "pos": "WR",
   "team": "GB",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 0.22,
+  "injury": null,
+  "proj_pts": 0.24,
   "proj": {
-   "rec": 0.08,
-   "rec_yd": 0.94,
+   "rec_yd": 1.09,
+   "rec": 0.09,
    "rec_td": 0.01
   },
-  "last_wk_pts": null
+  "last_wk_pts": 3.3
  },
  "13477": {
   "name": "Colbie Young",
@@ -6362,13 +6244,13 @@
   "team": "CIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.08,
+  "proj_pts": 0.07,
   "proj": {
-   "rec": 0.06,
-   "rec_yd": 0.53,
+   "rec_yd": 0.44,
+   "rec": 0.05,
    "rec_td": 0.0
   },
-  "last_wk_pts": 6.9
+  "last_wk_pts": 6.6
  },
  "12521": {
   "name": "Elijah Arroyo",
@@ -6378,7 +6260,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12484": {
   "name": "Jayden Higgins",
@@ -6396,13 +6278,13 @@
   "team": "CLE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.66,
+  "proj_pts": 0.63,
   "proj": {
-   "rec": 0.34,
-   "rec_yd": 3.67,
+   "rec_yd": 3.64,
+   "rec": 0.3,
    "rec_td": 0.02
   },
-  "last_wk_pts": null
+  "last_wk_pts": 5.7
  },
  "13645": {
   "name": "Michael Wortham",
@@ -6430,11 +6312,11 @@
   "team": "WAS",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.66,
+  "proj_pts": 0.62,
   "proj": {
-   "rec": 0.3,
-   "rec_yd": 3.27,
-   "rec_td": 0.03
+   "rec_yd": 3.36,
+   "rec": 0.33,
+   "rec_td": 0.02
   },
   "last_wk_pts": 0.0
  },
@@ -6454,13 +6336,13 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.25,
+  "proj_pts": 2.66,
   "proj": {
-   "rec": 1.2,
-   "rec_yd": 10.95,
-   "rec_td": 0.09
+   "rec_yd": 12.55,
+   "rec": 1.37,
+   "rec_td": 0.12
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "11377": {
   "name": "Tyrell Shavers",
@@ -6468,11 +6350,11 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.55,
+  "proj_pts": 0.93,
   "proj": {
-   "rec": 0.59,
-   "rec_yd": 10.18,
-   "rec_td": 0.04
+   "rec_yd": 5.84,
+   "rec": 0.34,
+   "rec_td": 0.03
   },
   "last_wk_pts": 0.0
  },
@@ -6481,14 +6363,14 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.24,
+  "injury": null,
+  "proj_pts": 0.23,
   "proj": {
+   "rec_yd": 1.09,
    "rec": 0.13,
-   "rec_yd": 1.11,
    "rec_td": 0.01
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12713": {
   "name": "Andy Borregales",
@@ -6496,20 +6378,20 @@
   "team": "NE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.82,
+  "proj_pts": 6.19,
   "proj": {
-   "fgm": 1.57,
-   "fga": 1.91,
-   "xpm": 2.3
+   "fgm": 1.42,
+   "fga": 1.73,
+   "xpm": 2.09
   },
-  "last_wk_pts": null
+  "last_wk_pts": 5.0
  },
  "9230": {
   "name": "Tanner McKee",
   "pos": "QB",
   "team": "PHI",
   "status": "Active",
-  "injury": "Questionable",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
@@ -6530,13 +6412,13 @@
   "team": "LAC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.18,
+  "proj_pts": 6.11,
   "proj": {
-   "rec": 2.4,
-   "rec_yd": 38.35,
-   "rec_td": 0.17
+   "rec_yd": 37.07,
+   "rec": 2.18,
+   "rec_td": 0.21
   },
-  "last_wk_pts": 1.5
+  "last_wk_pts": 2.7
  },
  "NYG": {
   "name": "New York Giants",
@@ -6544,28 +6426,28 @@
   "team": "NYG",
   "status": null,
   "injury": null,
-  "proj_pts": 7.3,
+  "proj_pts": 4.48,
   "proj": {
-   "sack": 2.7,
-   "pts_allow": 17.5,
-   "int": 0.77
+   "sack": 1.92,
+   "int": 0.55,
+   "pts_allow": 26.25
   },
-  "last_wk_pts": 8.0
+  "last_wk_pts": 1.0
  },
  "13288": {
   "name": "Nicholas Singleton",
   "pos": "RB",
   "team": "TEN",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.42,
+  "injury": null,
+  "proj_pts": 1.57,
   "proj": {
-   "rush_td": 0.02,
-   "rec": 0.05,
-   "rec_yd": 0.38,
-   "rush_yd": 2.37
+   "rush_yd": 4.95,
+   "rec_yd": 3.68,
+   "rec": 0.5,
+   "rush_td": 0.04
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.3
  },
  "6453": {
   "name": "D.J. Montgomery",
@@ -6583,13 +6465,13 @@
   "team": "CLE",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.95,
+  "proj_pts": 0.93,
   "proj": {
-   "rec": 0.34,
-   "rec_yd": 5.06,
+   "rec_yd": 5.09,
+   "rec": 0.3,
    "rec_td": 0.02
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "13433": {
   "name": "Riley Nowakowski",
@@ -6597,12 +6479,12 @@
   "team": "PIT",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.06,
+  "proj_pts": 0.07,
   "proj": {
-   "rush_td": 0.0,
+   "rush_yd": 0.05,
+   "rec_yd": 0.42,
    "rec": 0.04,
-   "rec_yd": 0.39,
-   "rush_yd": 0.05
+   "rush_td": 0.0
   },
   "last_wk_pts": 0.0
  },
@@ -6614,7 +6496,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7618": {
   "name": "Micah Simon",
@@ -6652,14 +6534,9 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.82,
-  "proj": {
-   "rush_td": 0.05,
-   "rec": 0.55,
-   "rec_yd": 4.71,
-   "rush_yd": 15.56
-  },
-  "last_wk_pts": 2.1
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.2
  },
  "12467": {
   "name": "Jordan James",
@@ -6667,14 +6544,14 @@
   "team": "SF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.33,
+  "proj_pts": 0.4,
   "proj": {
-   "rush_td": 0.01,
-   "rec": 0.04,
-   "rec_yd": 0.34,
-   "rush_yd": 2.12
+   "rush_yd": 2.79,
+   "rec_yd": 0.4,
+   "rec": 0.05,
+   "rush_td": 0.01
   },
-  "last_wk_pts": 0.7
+  "last_wk_pts": 0.0
  },
  "8114": {
   "name": "Erik Ezukanma",
@@ -6692,14 +6569,9 @@
   "team": "LV",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.39,
-  "proj": {
-   "rush_td": 0.18,
-   "rec": 0.81,
-   "rec_yd": 5.9,
-   "rush_yd": 30.57
-  },
-  "last_wk_pts": 4.2
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 1.9
  },
  "12938": {
   "name": "Jackson Meeks",
@@ -6737,13 +6609,9 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.0,
-  "proj": {
-   "rec": 1.8,
-   "rec_yd": 23.15,
-   "rec_td": 0.13
-  },
-  "last_wk_pts": 5.8
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 6.6
  },
  "7602": {
   "name": "Kylen Granson",
@@ -6751,10 +6619,10 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.11,
+  "proj_pts": 0.1,
   "proj": {
+   "rec_yd": 0.7,
    "rec": 0.07,
-   "rec_yd": 0.72,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -6777,8 +6645,8 @@
   "injury": null,
   "proj_pts": 0.07,
   "proj": {
+   "rec_yd": 0.42,
    "rec": 0.05,
-   "rec_yd": 0.43,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -6801,7 +6669,7 @@
   "injury": "IR",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "6039": {
   "name": "Ty Johnson",
@@ -6809,21 +6677,21 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.26,
+  "proj_pts": 4.35,
   "proj": {
-   "rush_td": 0.04,
-   "rec": 1.96,
-   "rec_yd": 18.64,
-   "rush_yd": 8.33
+   "rush_yd": 6.93,
+   "rec_yd": 19.87,
+   "rec": 2.05,
+   "rush_td": 0.04
   },
-  "last_wk_pts": 9.2
+  "last_wk_pts": 2.2
  },
  "6803": {
   "name": "Brandon Aiyuk",
   "pos": "WR",
-  "team": "SF",
+  "team": "WAS",
   "status": "Active",
-  "injury": "DNR",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
@@ -6834,14 +6702,14 @@
   "team": "JAX",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.48,
+  "proj_pts": 1.26,
   "proj": {
-   "rush_td": 0.03,
-   "rec": 0.58,
-   "rec_yd": 4.59,
-   "rush_yd": 3.95
+   "rush_yd": 3.65,
+   "rec_yd": 4.18,
+   "rec": 0.52,
+   "rush_td": 0.02
   },
-  "last_wk_pts": 0.4
+  "last_wk_pts": 2.1
  },
  "8172": {
   "name": "Greg Dulcich",
@@ -6849,13 +6717,13 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.49,
+  "proj_pts": 3.89,
   "proj": {
-   "rec": 2.94,
-   "rec_yd": 31.15,
-   "rec_td": 0.15
+   "rec_yd": 22.23,
+   "rec": 2.78,
+   "rec_td": 0.05
   },
-  "last_wk_pts": 2.2
+  "last_wk_pts": 14.3
  },
  "13870": {
   "name": "Quentin Moore",
@@ -6875,17 +6743,17 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "7050": {
   "name": "Josiah Deguara",
   "pos": "TE",
-  "team": "LAC",
+  "team": "SF",
   "status": "Active",
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 0.0
+  "last_wk_pts": null
  },
  "4144": {
   "name": "Jonnu Smith",
@@ -6893,13 +6761,13 @@
   "team": "GB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.66,
+  "proj_pts": 1.8,
   "proj": {
-   "rec": 0.86,
-   "rec_yd": 9.33,
+   "rec_yd": 10.45,
+   "rec": 0.91,
    "rec_td": 0.05
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "8249": {
   "name": "Lucas Krull",
@@ -6927,13 +6795,13 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.16,
+  "proj_pts": 5.65,
   "proj": {
-   "rec": 1.48,
-   "rec_yd": 17.62,
-   "rec_td": 0.11
+   "rec_yd": 32.78,
+   "rec": 2.7,
+   "rec_td": 0.17
   },
-  "last_wk_pts": null
+  "last_wk_pts": 2.0
  },
  "6853": {
   "name": "Van Jefferson",
@@ -6941,11 +6809,11 @@
   "team": "WAS",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.23,
+  "proj_pts": 4.36,
   "proj": {
-   "rec": 0.85,
-   "rec_yd": 12.07,
-   "rec_td": 0.1
+   "rec_yd": 24.54,
+   "rec": 1.9,
+   "rec_td": 0.16
   },
   "last_wk_pts": 0.0
  },
@@ -6955,12 +6823,8 @@
   "team": "BAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.13,
-  "proj": {
-   "rec": 2.73,
-   "rec_yd": 30.92,
-   "rec_td": 0.11
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "8489": {
@@ -6969,12 +6833,8 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.44,
-  "proj": {
-   "rec": 0.22,
-   "rec_yd": 2.1,
-   "rec_td": 0.02
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "6528": {
@@ -6983,13 +6843,13 @@
   "team": "TEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.24,
+  "proj_pts": 7.39,
   "proj": {
-   "fgm": 1.46,
-   "fga": 1.74,
-   "xpm": 1.8
+   "fgm": 1.73,
+   "fga": 2.07,
+   "xpm": 2.13
   },
-  "last_wk_pts": 13.0
+  "last_wk_pts": 8.0
  },
  "8235": {
   "name": "Samori Toure",
@@ -7016,26 +6876,12 @@
   "pos": "WR",
   "team": "GB",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 0.78,
-  "proj": {
-   "rec": 0.43,
-   "rec_yd": 4.24,
-   "rec_td": 0.01
-  },
-  "last_wk_pts": null
- },
- "5045": {
-  "name": "Courtland Sutton",
-  "pos": "WR",
-  "team": "DEN",
-  "status": "Active",
   "injury": null,
-  "proj_pts": 6.28,
+  "proj_pts": 0.43,
   "proj": {
-   "rec": 2.68,
-   "rec_yd": 37.36,
-   "rec_td": 0.2
+   "rec_yd": 2.01,
+   "rec": 0.19,
+   "rec_td": 0.01
   },
   "last_wk_pts": 0.0
  },
@@ -7045,28 +6891,23 @@
   "team": "NYG",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.35,
+  "proj_pts": 0.31,
   "proj": {
-   "rec": 0.12,
-   "rec_yd": 2.32,
+   "rec_yd": 1.84,
+   "rec": 0.14,
    "rec_td": 0.01
   },
-  "last_wk_pts": 0.9
+  "last_wk_pts": 0.0
  },
  "8122": {
   "name": "Zonovan Knight",
   "pos": "RB",
   "team": "ARI",
   "status": "Active",
-  "injury": null,
-  "proj_pts": 7.7,
-  "proj": {
-   "rush_td": 0.21,
-   "rec": 1.89,
-   "rec_yd": 15.98,
-   "rush_yd": 32.73
-  },
-  "last_wk_pts": 5.0
+  "injury": "Out",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 5.4
  },
  "11508": {
   "name": "Princeton Fant",
@@ -7086,7 +6927,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "6850": {
   "name": "Harrison Bryant",
@@ -7114,13 +6955,13 @@
   "team": "LAC",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.86,
+  "proj_pts": 2.74,
   "proj": {
-   "rec": 1.59,
-   "rec_yd": 16.03,
-   "rec_td": 0.08
+   "rec_yd": 14.84,
+   "rec": 1.48,
+   "rec_td": 0.09
   },
-  "last_wk_pts": 1.3
+  "last_wk_pts": 0.0
  },
  "12883": {
   "name": "Joshua Simon",
@@ -7138,13 +6979,9 @@
   "team": "NYJ",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.69,
-  "proj": {
-   "rec": 0.33,
-   "rec_yd": 3.42,
-   "rec_td": 0.03
-  },
-  "last_wk_pts": 15.4
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "6175": {
   "name": "Kerrith Whyte",
@@ -7155,21 +6992,6 @@
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": null
- },
- "4718": {
-  "name": "Dare Ogunbowale",
-  "pos": "RB",
-  "team": "HOU",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.43,
-  "proj": {
-   "rush_td": 0.0,
-   "rec": 0.25,
-   "rec_yd": 1.95,
-   "rush_yd": 0.55
-  },
-  "last_wk_pts": 0.0
  },
  "11748": {
   "name": "Bub Means",
@@ -7199,7 +7021,17 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
+ },
+ "8200": {
+  "name": "Kevin Austin Jr.",
+  "pos": "WR",
+  "team": "NO",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "CIN": {
   "name": "Cincinnati Bengals",
@@ -7207,13 +7039,23 @@
   "team": "CIN",
   "status": null,
   "injury": null,
-  "proj_pts": 6.67,
+  "proj_pts": 7.61,
   "proj": {
-   "sack": 3.05,
-   "pts_allow": 20.5,
-   "int": 0.86
+   "sack": 3.03,
+   "int": 0.85,
+   "pts_allow": 18.0
   },
-  "last_wk_pts": 3.0
+  "last_wk_pts": 8.0
+ },
+ "12711": {
+  "name": "Tyler Loop",
+  "pos": "K",
+  "team": "BAL",
+  "status": "Inactive",
+  "injury": "IR",
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "9482": {
   "name": "Michael Mayer",
@@ -7221,13 +7063,9 @@
   "team": "LV",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.51,
-  "proj": {
-   "rec": 3.39,
-   "rec_yd": 32.71,
-   "rec_td": 0.09
-  },
-  "last_wk_pts": 0.9
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 15.8
  },
  "138": {
   "name": "Ben Roethlisberger",
@@ -7245,13 +7083,13 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 8.5,
+  "proj_pts": 7.84,
   "proj": {
-   "fgm": 1.95,
-   "fga": 2.29,
-   "xpm": 2.69
+   "fgm": 1.79,
+   "fga": 2.09,
+   "xpm": 2.46
   },
-  "last_wk_pts": 7.0
+  "last_wk_pts": 8.0
  },
  "8800": {
   "name": "Malik Davis",
@@ -7269,13 +7107,13 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.47,
+  "proj_pts": 0.07,
   "proj": {
-   "rec": 0.23,
-   "rec_yd": 2.31,
-   "rec_td": 0.02
+   "rec_yd": 0.46,
+   "rec": 0.04,
+   "rec_td": 0.0
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12803": {
   "name": "Luke Grimm",
@@ -7303,14 +7141,9 @@
   "team": "CHI",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.45,
-  "proj": {
-   "rush_td": 0.01,
-   "rec": 0.15,
-   "rec_yd": 1.19,
-   "rush_yd": 1.36
-  },
-  "last_wk_pts": 0.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": null
  },
  "3155": {
   "name": "Laquon Treadwell",
@@ -7318,13 +7151,9 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.12,
-  "proj": {
-   "rec": 2.24,
-   "rec_yd": 31.62,
-   "rec_td": 0.14
-  },
-  "last_wk_pts": 0.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 1.7
  },
  "8162": {
   "name": "Sam Howell",
@@ -7342,13 +7171,13 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.94,
+  "proj_pts": 0.69,
   "proj": {
-   "rec": 0.52,
-   "rec_yd": 4.43,
-   "rec_td": 0.04
+   "rec_yd": 3.28,
+   "rec": 0.49,
+   "rec_td": 0.02
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 2.2
  },
  "6012": {
   "name": "Travis Homer",
@@ -7358,10 +7187,10 @@
   "injury": null,
   "proj_pts": 0.02,
   "proj": {
-   "rush_td": 0.0,
+   "rush_yd": 0.09,
+   "rec_yd": 0.1,
    "rec": 0.01,
-   "rec_yd": 0.09,
-   "rush_yd": 0.1
+   "rush_td": 0.0
   },
   "last_wk_pts": 0.0
  },
@@ -7373,7 +7202,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "4349": {
   "name": "Taquan Mizzell",
@@ -7411,13 +7240,13 @@
   "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.17,
+  "proj_pts": 0.11,
   "proj": {
+   "rec_yd": 0.77,
    "rec": 0.06,
-   "rec_yd": 0.85,
-   "rec_td": 0.01
+   "rec_td": 0.0
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 0.7
  },
  "13308": {
   "name": "Bauer Sharp",
@@ -7425,13 +7254,13 @@
   "team": "TB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.06,
+  "proj_pts": 0.07,
   "proj": {
+   "rec_yd": 0.48,
    "rec": 0.04,
-   "rec_yd": 0.42,
    "rec_td": 0.0
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 5.1
  },
  "11716": {
   "name": "Tip Reiman",
@@ -7449,13 +7278,13 @@
   "team": "NO",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.66,
+  "proj_pts": 1.48,
   "proj": {
-   "rec": 1.04,
-   "rec_yd": 8.41,
+   "rec_yd": 6.85,
+   "rec": 0.98,
    "rec_td": 0.05
   },
-  "last_wk_pts": 1.1
+  "last_wk_pts": 0.0
  },
  "11783": {
   "name": "Ryan Flournoy",
@@ -7463,13 +7292,13 @@
   "team": "DAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.75,
+  "proj_pts": 5.74,
   "proj": {
-   "rec": 3.24,
-   "rec_yd": 44.88,
-   "rec_td": 0.27
+   "rec_yd": 31.89,
+   "rec": 2.9,
+   "rec_td": 0.18
   },
-  "last_wk_pts": 1.6
+  "last_wk_pts": 0.0
  },
  "4683": {
   "name": "Aaron Bailey",
@@ -7487,13 +7316,13 @@
   "team": "DAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.0,
+  "proj_pts": 0.83,
   "proj": {
-   "rec": 0.54,
-   "rec_yd": 5.49,
-   "rec_td": 0.03
+   "rec_yd": 4.29,
+   "rec": 0.56,
+   "rec_td": 0.02
   },
-  "last_wk_pts": 1.1
+  "last_wk_pts": 0.0
  },
  "12746": {
   "name": "JP Richardson",
@@ -7511,13 +7340,13 @@
   "team": "SEA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.92,
+  "proj_pts": 8.35,
   "proj": {
-   "fgm": 1.84,
-   "fga": 2.14,
-   "xpm": 2.49
+   "fgm": 1.94,
+   "fga": 2.25,
+   "xpm": 2.62
   },
-  "last_wk_pts": null
+  "last_wk_pts": 6.0
  },
  "10231": {
   "name": "Elijah Higgins",
@@ -7525,13 +7354,13 @@
   "team": "ARI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.68,
+  "proj_pts": 5.39,
   "proj": {
-   "rec": 3.09,
-   "rec_yd": 30.5,
-   "rec_td": 0.18
+   "rec_yd": 28.66,
+   "rec": 2.76,
+   "rec_td": 0.19
   },
-  "last_wk_pts": 0.9
+  "last_wk_pts": 0.0
  },
  "4972": {
   "name": "Mason Rudolph",
@@ -7539,9 +7368,14 @@
   "team": "PIT",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
+  "proj_pts": 13.08,
+  "proj": {
+   "pass_td": 1.15,
+   "rush_yd": 4.04,
+   "pass_yd": 216.66,
+   "pass_int": 0.67
+  },
+  "last_wk_pts": 9.68
  },
  "9227": {
   "name": "Israel Abanikanda",
@@ -7569,12 +7403,8 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.43,
-  "proj": {
-   "rec": 0.18,
-   "rec_yd": 2.29,
-   "rec_td": 0.01
-  },
+  "proj_pts": 0.0,
+  "proj": {},
   "last_wk_pts": 0.0
  },
  "13075": {
@@ -7583,13 +7413,13 @@
   "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.25,
+  "proj_pts": 0.07,
   "proj": {
-   "rec": 1.06,
-   "rec_yd": 11.79,
-   "rec_td": 0.09
+   "rec_yd": 0.45,
+   "rec": 0.04,
+   "rec_td": 0.0
   },
-  "last_wk_pts": 3.6
+  "last_wk_pts": 6.0
  },
  "11433": {
   "name": "Nate Adkins",
@@ -7597,13 +7427,13 @@
   "team": "DEN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.14,
+  "proj_pts": 1.31,
   "proj": {
+   "rec_yd": 5.21,
    "rec": 0.5,
-   "rec_yd": 4.73,
-   "rec_td": 0.07
+   "rec_td": 0.09
   },
-  "last_wk_pts": 0.8
+  "last_wk_pts": 1.1
  },
  "9502": {
   "name": "Tank Dell",
@@ -7611,13 +7441,13 @@
   "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.51,
+  "proj_pts": 5.12,
   "proj": {
-   "rec": 2.34,
-   "rec_yd": 29.42,
-   "rec_td": 0.23
+   "rec_yd": 27.45,
+   "rec": 2.3,
+   "rec_td": 0.2
   },
-  "last_wk_pts": 4.2
+  "last_wk_pts": 8.4
  },
  "2307": {
   "name": "Marcus Mariota",
@@ -7627,7 +7457,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 0.0
+  "last_wk_pts": -0.3
  },
  "11056": {
   "name": "Jared Wayne",
@@ -7635,11 +7465,11 @@
   "team": "MIA",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.91,
+  "proj_pts": 0.65,
   "proj": {
-   "rec": 0.42,
-   "rec_yd": 4.57,
-   "rec_td": 0.04
+   "rec_yd": 3.33,
+   "rec": 0.4,
+   "rec_td": 0.02
   },
   "last_wk_pts": null
  },
@@ -7669,19 +7499,23 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
+  "proj_pts": 0.07,
+  "proj": {
+   "rec_yd": 0.48,
+   "rec": 0.04,
+   "rec_td": 0.0
+  },
+  "last_wk_pts": 0.0
  },
  "13329": {
   "name": "Malik Benson",
   "pos": "WR",
   "team": "LV",
   "status": "Active",
-  "injury": "Out",
+  "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "8139": {
   "name": "Zamir White",
@@ -7709,43 +7543,23 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.72,
+  "proj_pts": 5.94,
   "proj": {
-   "fgm": 1.77,
-   "fga": 2.07,
-   "xpm": 2.38
+   "fgm": 1.35,
+   "fga": 1.58,
+   "xpm": 1.82
   },
-  "last_wk_pts": 13.0
- },
- "13778": {
-  "name": "EJ Smith",
-  "pos": "RB",
-  "team": "KC",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
+  "last_wk_pts": 6.0
  },
  "12510": {
   "name": "Jalen Milroe",
   "pos": "QB",
   "team": "SEA",
   "status": "Active",
-  "injury": null,
+  "injury": "Out",
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": null
- },
- "11963": {
-  "name": "Chris Collier",
-  "pos": "RB",
-  "team": "LV",
-  "status": "Inactive",
-  "injury": "Questionable",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
  },
  "11034": {
   "name": "Jalen Brooks",
@@ -7773,27 +7587,27 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.18,
+  "proj_pts": 1.69,
   "proj": {
-   "rec": 0.08,
-   "rec_yd": 0.78,
-   "rec_td": 0.01
+   "rec_yd": 9.78,
+   "rec": 0.82,
+   "rec_td": 0.05
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 4.0
  },
  "12670": {
   "name": "KeAndre Lambert-Smith",
   "pos": "WR",
   "team": "LAC",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 1.4,
+  "injury": null,
+  "proj_pts": 1.33,
   "proj": {
-   "rec": 0.68,
-   "rec_yd": 7.64,
+   "rec_yd": 7.18,
+   "rec": 0.62,
    "rec_td": 0.05
   },
-  "last_wk_pts": null
+  "last_wk_pts": 2.9
  },
  "13306": {
   "name": "Taylen Green",
@@ -7821,18 +7635,12 @@
   "team": "GB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": null
- },
- "5086": {
-  "name": "Marquez Valdes-Scantling",
-  "pos": "WR",
-  "team": "PIT",
-  "status": "Active",
-  "injury": null,
-  "proj_pts": 0.0,
-  "proj": {},
+  "proj_pts": 1.0,
+  "proj": {
+   "rec_yd": 5.18,
+   "rec": 0.43,
+   "rec_td": 0.04
+  },
   "last_wk_pts": 0.0
  },
  "11911": {
@@ -7841,13 +7649,13 @@
   "team": "MIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.32,
+  "proj_pts": 0.19,
   "proj": {
-   "rec": 0.63,
-   "rec_yd": 7.08,
-   "rec_td": 0.05
+   "rec_yd": 0.9,
+   "rec": 0.08,
+   "rec_td": 0.01
   },
-  "last_wk_pts": 1.3
+  "last_wk_pts": 0.0
  },
  "1433": {
   "name": "Brandon McManus",
@@ -7855,13 +7663,13 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.23,
+  "proj_pts": 7.05,
   "proj": {
-   "fgm": 1.54,
-   "fga": 1.85,
-   "xpm": 2.84
+   "fgm": 1.5,
+   "fga": 1.8,
+   "xpm": 2.76
   },
-  "last_wk_pts": null
+  "last_wk_pts": 17.0
  },
  "4490": {
   "name": "Wyatt Houston",
@@ -7879,13 +7687,13 @@
   "team": "TB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.82,
+  "proj_pts": 5.16,
   "proj": {
-   "rec": 0.69,
-   "rec_yd": 10.12,
-   "rec_td": 0.07
+   "rec_yd": 28.85,
+   "rec": 1.82,
+   "rec_td": 0.22
   },
-  "last_wk_pts": 20.1
+  "last_wk_pts": 6.1
  },
  "13435": {
   "name": "Joe Royer",
@@ -7895,7 +7703,17 @@
   "injury": "PUP",
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
+ },
+ "7865": {
+  "name": "Brandon Smith",
+  "pos": "WR",
+  "team": "PIT",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "13580": {
   "name": "Carsen Ryan",
@@ -7905,12 +7723,22 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12267": {
   "name": "Qadir Ismail",
   "pos": "WR",
   "team": "CHI",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
+ },
+ "11065": {
+  "name": "Adrian Martinez",
+  "pos": "QB",
+  "team": "SEA",
   "status": "Active",
   "injury": null,
   "proj_pts": 0.0,
@@ -7923,10 +7751,10 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.8,
+  "proj_pts": 0.75,
   "proj": {
-   "rec": 0.42,
-   "rec_yd": 4.07,
+   "rec_yd": 3.84,
+   "rec": 0.38,
    "rec_td": 0.03
   },
   "last_wk_pts": 0.0
@@ -7939,7 +7767,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": 0.1
+  "last_wk_pts": 17.8
  },
  "13806": {
   "name": "Matt Lauter",
@@ -7967,10 +7795,10 @@
   "team": "PIT",
   "status": "Active",
   "injury": "Out",
-  "proj_pts": 0.08,
+  "proj_pts": 0.09,
   "proj": {
+   "rec_yd": 0.45,
    "rec": 0.04,
-   "rec_yd": 0.42,
    "rec_td": 0.0
   },
   "last_wk_pts": null
@@ -8001,13 +7829,13 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.0,
+  "proj_pts": 2.69,
   "proj": {
-   "rec": 0.75,
-   "rec_yd": 8.27,
-   "rec_td": 0.13
+   "rec_yd": 12.55,
+   "rec": 1.43,
+   "rec_td": 0.12
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 0.6
  },
  "13322": {
   "name": "Sam Roush",
@@ -8015,13 +7843,13 @@
   "team": "CHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.42,
+  "proj_pts": 6.15,
   "proj": {
-   "rec": 1.25,
-   "rec_yd": 13.33,
-   "rec_td": 0.08
+   "rec_yd": 35.73,
+   "rec": 3.47,
+   "rec_td": 0.14
   },
-  "last_wk_pts": 2.4
+  "last_wk_pts": 5.6
  },
  "13314": {
   "name": "Luke Altmyer",
@@ -8039,13 +7867,13 @@
   "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.75,
+  "proj_pts": 6.32,
   "proj": {
-   "rec": 3.61,
-   "rec_yd": 40.45,
-   "rec_td": 0.15
+   "rec_yd": 37.23,
+   "rec": 3.51,
+   "rec_td": 0.14
   },
-  "last_wk_pts": 1.6
+  "last_wk_pts": 10.1
  },
  "11643": {
   "name": "Jaylen Wright",
@@ -8053,14 +7881,14 @@
   "team": "MIA",
   "status": "Active",
   "injury": null,
-  "proj_pts": 2.28,
+  "proj_pts": 1.5,
   "proj": {
-   "rush_td": 0.06,
-   "rec": 0.55,
-   "rec_yd": 4.15,
-   "rush_yd": 10.14
+   "rush_yd": 6.61,
+   "rec_yd": 2.93,
+   "rec": 0.53,
+   "rush_td": 0.04
   },
-  "last_wk_pts": 1.0
+  "last_wk_pts": 0.6
  },
  "13827": {
   "name": "Tanner Arkin",
@@ -8070,7 +7898,7 @@
   "injury": null,
   "proj_pts": 0.0,
   "proj": {},
-  "last_wk_pts": null
+  "last_wk_pts": 0.0
  },
  "12658": {
   "name": "Jackson Hawes",
@@ -8078,10 +7906,10 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.66,
+  "proj_pts": 0.7,
   "proj": {
-   "rec": 0.35,
-   "rec_yd": 3.64,
+   "rec_yd": 3.91,
+   "rec": 0.37,
    "rec_td": 0.02
   },
   "last_wk_pts": 0.0
@@ -8136,19 +7964,33 @@
   "proj": {},
   "last_wk_pts": 0.0
  },
+ "9756": {
+  "name": "Jordan Addison",
+  "pos": "WR",
+  "team": "MIN",
+  "status": "Active",
+  "injury": "Out",
+  "proj_pts": 7.58,
+  "proj": {
+   "rec_yd": 44.62,
+   "rec": 2.82,
+   "rec_td": 0.23
+  },
+  "last_wk_pts": null
+ },
  "4033": {
   "name": "David Njoku",
   "pos": "TE",
   "team": "LAC",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 3.28,
+  "injury": null,
+  "proj_pts": 3.17,
   "proj": {
-   "rec": 1.83,
-   "rec_yd": 18.27,
-   "rec_td": 0.09
+   "rec_yd": 16.77,
+   "rec": 1.67,
+   "rec_td": 0.11
   },
-  "last_wk_pts": 3.1
+  "last_wk_pts": 0.0
  },
  "13621": {
   "name": "Dillon Bell",
@@ -8166,27 +8008,19 @@
   "team": "BAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.87,
-  "proj": {
-   "rec": 0.96,
-   "rec_yd": 9.72,
-   "rec_td": 0.07
-  },
-  "last_wk_pts": 2.2
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 4.7
  },
- "13298": {
-  "name": "KC Concepcion Jr.",
+ "13861": {
+  "name": "Daniel Sobkowicz",
   "pos": "WR",
-  "team": "CLE",
+  "team": "HOU",
   "status": "Active",
   "injury": null,
-  "proj_pts": 9.28,
-  "proj": {
-   "rec": 4.08,
-   "rec_yd": 51.07,
-   "rec_td": 0.2
-  },
-  "last_wk_pts": null
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "5409": {
   "name": "Tanner Hudson",
@@ -8214,13 +8048,13 @@
   "team": "ATL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.22,
+  "proj_pts": 0.24,
   "proj": {
-   "rec": 0.1,
-   "rec_yd": 1.12,
+   "rec_yd": 1.29,
+   "rec": 0.11,
    "rec_td": 0.01
   },
-  "last_wk_pts": null
+  "last_wk_pts": 1.1
  },
  "11068": {
   "name": "Mitch Tinsley",
@@ -8228,10 +8062,10 @@
   "team": "CIN",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.23,
+  "proj_pts": 0.21,
   "proj": {
-   "rec": 0.11,
-   "rec_yd": 1.2,
+   "rec_yd": 1.03,
+   "rec": 0.1,
    "rec_td": 0.01
   },
   "last_wk_pts": 0.0
@@ -8240,11 +8074,15 @@
   "name": "Michael Pittman Jr.",
   "pos": "WR",
   "team": "PIT",
-  "status": "Inactive",
-  "injury": "IR",
-  "proj_pts": 0.0,
-  "proj": {},
-  "last_wk_pts": 0.0
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 4.73,
+  "proj": {
+   "rec_yd": 27.18,
+   "rec": 2.22,
+   "rec_td": 0.15
+  },
+  "last_wk_pts": 1.2
  },
  "11575": {
   "name": "Ray Davis",
@@ -8252,28 +8090,38 @@
   "team": "BUF",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.17,
+  "proj_pts": 0.94,
   "proj": {
-   "rush_td": 0.04,
+   "rush_yd": 5.37,
+   "rec_yd": 1.2,
    "rec": 0.13,
-   "rec_yd": 1.15,
-   "rush_yd": 7.08
+   "rush_td": 0.03
   },
-  "last_wk_pts": 1.4
+  "last_wk_pts": 0.6
+ },
+ "11245": {
+  "name": "Patrick Murtagh",
+  "pos": "TE",
+  "team": "NO",
+  "status": "Active",
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "7002": {
   "name": "Juwan Johnson",
   "pos": "TE",
   "team": "NO",
   "status": "Active",
-  "injury": "Questionable",
-  "proj_pts": 5.2,
+  "injury": "Out",
+  "proj_pts": 6.85,
   "proj": {
-   "rec": 2.27,
-   "rec_yd": 25.08,
-   "rec_td": 0.26
+   "rec_yd": 32.06,
+   "rec": 3.29,
+   "rec_td": 0.33
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": null
  },
  "12485": {
   "name": "Tez Johnson",
@@ -8281,13 +8129,13 @@
   "team": "TB",
   "status": "Active",
   "injury": null,
-  "proj_pts": 4.83,
+  "proj_pts": 2.45,
   "proj": {
-   "rec": 1.73,
-   "rec_yd": 30.18,
-   "rec_td": 0.15
+   "rec_yd": 15.09,
+   "rec": 0.83,
+   "rec_td": 0.08
   },
-  "last_wk_pts": 2.7
+  "last_wk_pts": 2.8
  },
  "13981": {
   "name": "Kolbe Katsis",
@@ -8355,13 +8203,13 @@
   "team": "PIT",
   "status": "Active",
   "injury": null,
-  "proj_pts": 0.24,
+  "proj_pts": 0.25,
   "proj": {
+   "rec_yd": 1.36,
    "rec": 0.11,
-   "rec_yd": 1.27,
    "rec_td": 0.01
   },
-  "last_wk_pts": 15.1
+  "last_wk_pts": 0.0
  },
  "7716": {
   "name": "John Bates",
@@ -8369,11 +8217,11 @@
   "team": "WAS",
   "status": "Active",
   "injury": null,
-  "proj_pts": 1.65,
+  "proj_pts": 1.59,
   "proj": {
-   "rec": 0.9,
-   "rec_yd": 8.41,
-   "rec_td": 0.06
+   "rec_yd": 8.64,
+   "rec": 0.98,
+   "rec_td": 0.04
   },
   "last_wk_pts": 0.0
  },
@@ -8383,13 +8231,9 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 3.0,
-  "proj": {
-   "rec": 1.39,
-   "rec_yd": 16.41,
-   "rec_td": 0.11
-  },
-  "last_wk_pts": 0.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 2.2
  },
  "13949": {
   "name": "Damon Bankston",
@@ -8417,20 +8261,6 @@
   "team": "IND",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.34,
-  "proj": {
-   "rec": 1.78,
-   "rec_yd": 32.07,
-   "rec_td": 0.2
-  },
-  "last_wk_pts": 4.0
- },
- "13312": {
-  "name": "Josh Kattus",
-  "pos": "TE",
-  "team": "CIN",
-  "status": "Active",
-  "injury": "Questionable",
   "proj_pts": 0.0,
   "proj": {},
   "last_wk_pts": 0.0
@@ -8440,15 +8270,10 @@
   "pos": "RB",
   "team": "CAR",
   "status": "Active",
-  "injury": "Out",
-  "proj_pts": 0.18,
-  "proj": {
-   "rush_td": 0.0,
-   "rec": 0.06,
-   "rec_yd": 0.39,
-   "rush_yd": 1.12
-  },
-  "last_wk_pts": null
+  "injury": null,
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 0.0
  },
  "11820": {
   "name": "Devin Culp",
@@ -8476,13 +8301,13 @@
   "team": "MIN",
   "status": null,
   "injury": null,
-  "proj_pts": 7.95,
+  "proj_pts": 7.92,
   "proj": {
-   "sack": 2.79,
-   "pts_allow": 17.75,
-   "int": 0.82
+   "sack": 2.76,
+   "int": 0.82,
+   "pts_allow": 18.25
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 12.0
  },
  "11599": {
   "name": "Cade Stover",
@@ -8492,8 +8317,8 @@
   "injury": null,
   "proj_pts": 0.11,
   "proj": {
+   "rec_yd": 0.44,
    "rec": 0.05,
-   "rec_yd": 0.48,
    "rec_td": 0.0
   },
   "last_wk_pts": 0.0
@@ -8534,13 +8359,13 @@
   "team": "LAR",
   "status": "Active",
   "injury": null,
-  "proj_pts": 5.49,
+  "proj_pts": 3.92,
   "proj": {
-   "rec": 3.36,
-   "rec_yd": 26.12,
-   "rec_td": 0.2
+   "rec_yd": 19.79,
+   "rec": 2.57,
+   "rec_td": 0.11
   },
-  "last_wk_pts": null
+  "last_wk_pts": 0.9
  },
  "13294": {
   "name": "Makai Lemon",
@@ -8548,13 +8373,13 @@
   "team": "PHI",
   "status": "Active",
   "injury": null,
-  "proj_pts": 6.41,
+  "proj_pts": 6.3,
   "proj": {
-   "rec": 3.5,
-   "rec_yd": 37.25,
-   "rec_td": 0.15
+   "rec_yd": 35.37,
+   "rec": 3.18,
+   "rec_td": 0.19
   },
-  "last_wk_pts": 0.8
+  "last_wk_pts": 13.6
  },
  "7922": {
   "name": "Riley Patterson",
@@ -8562,27 +8387,23 @@
   "team": "BAL",
   "status": "Active",
   "injury": null,
-  "proj_pts": 7.23,
-  "proj": {
-   "fgm": 1.58,
-   "fga": 1.89,
-   "xpm": 1.83
-  },
-  "last_wk_pts": 7.0
+  "proj_pts": 0.0,
+  "proj": {},
+  "last_wk_pts": 10.0
  },
  "12505": {
   "name": "Jalen Royals",
   "pos": "WR",
   "team": "KC",
   "status": "Active",
-  "injury": null,
+  "injury": "Out",
   "proj_pts": 0.06,
   "proj": {
-   "rec": 0.04,
    "rec_yd": 0.38,
+   "rec": 0.04,
    "rec_td": 0.0
   },
-  "last_wk_pts": 0.0
+  "last_wk_pts": 1.0
  },
  "3309": {
   "name": "Wendell Smallwood",

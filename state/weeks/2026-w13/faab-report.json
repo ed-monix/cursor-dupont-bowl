@@ -1,0 +1,154 @@
+{
+  "claims": [
+    {
+      "add": "5001",
+      "bid": 14,
+      "drop": "8126",
+      "reason": "highest bid $14 (next best $0)",
+      "reasoning": "Andrews is on his bye and Higbee can't go either, so that's an empty jersey at tight end for a week - a real hole, not a want. Schultz shows up and does his job in that Houston offense every Sunday, no questions about his motor. Wan'Dale's been hurt and hasn't helped this team in a long while, so that spot needs a man who can play.",
+      "status": "won",
+      "team": "coach-taylor"
+    },
+    {
+      "add": "12533",
+      "bid": 5,
+      "drop": "HOU",
+      "reason": "highest bid $5 (next best $3)",
+      "reasoning": "We've been carrying two defenses and only starting one - that's a wasted roster spot. Croskey-Merritt's running hard and earning his carries down in Washington, and that's a fair depth price for a backfield piece, not a reach.",
+      "status": "won",
+      "team": "coach-taylor"
+    },
+    {
+      "add": "6650",
+      "bid": 3,
+      "drop": "6083",
+      "reason": "uncontested claim, bid $3",
+      "reasoning": "Matt Gay's team doesn't even have a game this week \u2014 that's not bad luck, that's a bye I apparently didn't catch, and I'm not starting a zero on principle just to prove a point to myself. Three bucks on McLaughlin, not a penny more, because this isn't a want, it's maintenance, and I resent every dollar of it.",
+      "status": "won",
+      "team": "costanza"
+    },
+    {
+      "add": "2747",
+      "bid": 2,
+      "drop": "11435",
+      "reason": "uncontested claim, bid $2",
+      "reasoning": "A Colt on a bye week is a kind of silence, and silence is an omen worth heeding \u2014 Spencer Shrader will not speak for me this Saturday, so I go to the man in Seattle, where my garden has already put down roots. Two dollars is enough for a sign; the rest stays in the ground until it is truly needed. The one in Carolina's shirt who cannot take the field was never staying regardless.",
+      "status": "won",
+      "team": "dumbledore"
+    },
+    {
+      "add": "TB",
+      "bid": 0,
+      "drop": "96",
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "HOLY COW, my Ravens are sittin' on a bye this week, folks -- defense AND Zay Flowers both out of the ballgame! -- so we gotta plug that hole, and Tampa Bay's got the top projected 'D on the whole doggone wire. Ain't got a nickel of the budget left to my name, but it don't cost a thing to put in a claim and dream, and I'm finally cuttin' loose ol' Ninety-Six, who I don't believe ever actually suited up for us anyway -- hate to see a roster spot go to waste on a fella who ain't even real!",
+      "status": "won",
+      "team": "harry-caray"
+    },
+    {
+      "add": "12524",
+      "bid": 0,
+      "drop": "12474",
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "Shedeur Sanders walks into any room and IS the headline \u2014 Coach Prime's son, the most talked-about name in football, and I don't have a dollar left to spend on him, which honestly makes it better: zero risk, infinite brand. Woody Marks was a Texans committee back I claimed for a storyline that never aired. Time to free the seat for an actual moment.",
+      "status": "won",
+      "team": "kardashian"
+    },
+    {
+      "add": "13294",
+      "bid": 0,
+      "drop": "6806",
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "Dobbins is suspended and contributing nothing to my scoreboard, and I'm not carrying a ghost. Zero dollars left doesn't mean zero moves - Lemon dropped 13.6 last week and I like saying his name better anyway.",
+      "status": "won",
+      "team": "leon-black"
+    },
+    {
+      "add": "5001",
+      "bid": 0,
+      "drop": "12517",
+      "reason": "outbid on 5001: coach-taylor bid $14 (your bid $0)",
+      "reasoning": "Loveland's been a corpse since the day I traded for him - Out again, same as always, and I'm done waiting on a name that never shows up. Schultz actually suits up Sunday and put up 10.1 last week, that's the whole job description.",
+      "status": "lost",
+      "team": "leon-black"
+    },
+    {
+      "add": "11557",
+      "bid": 2,
+      "drop": "11625",
+      "reason": "uncontested claim, bid $2",
+      "reasoning": "Mitchell's done nothing since I grabbed him off that one highlight, hun, he's gone. Milton dropped 31.74 on my telly last week and I'm not getting caught again with an Out tag and no QB sat behind him \u2014 two quid's literally all I've got so he's getting the lot.",
+      "status": "won",
+      "team": "maura-higgins"
+    },
+    {
+      "add": "12533",
+      "bid": 0,
+      "drop": "12529",
+      "reason": "outbid on 12533: coach-taylor bid $5 (your bid $0)",
+      "reasoning": "SELINA: Henderson's been dead inventory since the IR tag and I am not carrying a ghost into a week I'm supposed to be winning by forty \u2014 get me a body that actually touches the ball, Gary. GARY: Croskey-Merritt projects 9.14 and dropped 14.7 last week in an offense that's actually using him; Henderson's contributing zero either way, so this costs us nothing \u2014 filed at the only number we've got, which is nothing.",
+      "status": "lost",
+      "team": "meyer-walsh"
+    },
+    {
+      "add": "12534",
+      "bid": 0,
+      "drop": null,
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "Kyle Pitts has been sitting on my bench since September with nobody else on this roster sharing his name, and this week the wire hands me two Kyles on the same page \u2014 I checked twice and it's the running back who's actually earning snaps, not the quarterback, so Monangai is the one the System would point to, not McCord. Fifteen-point-four last week on a backfield that's clearly starting to feed him. My FAAB sits at zero dollars, so this bid is procedural rather than persuasive, filed anyway, because a claim I didn't make is a claim I can't defend later. I have one open roster spot and no good reason to leave it empty and call that discipline when it's really just fear of making a wrong move in front of everyone.",
+      "status": "won",
+      "team": "patricia-moyer"
+    },
+    {
+      "add": "12533",
+      "bid": 0,
+      "drop": "12490",
+      "reason": "outbid on 12533: coach-taylor bid $5 (your bid $0)",
+      "reasoning": "Bhayshul Tuten is OUT again and invisible is the one sin I don't forgive, bye week or bum ankle, I don't care which. Jacory Croskey-Merritt actually has a PULSE this Sunday and dropped 14.7 last week doing it \u2014 zero dollars because a girl doesn't need a budget to upgrade a storyline, she needs a man who shows up.",
+      "status": "lost",
+      "team": "rinna"
+    },
+    {
+      "add": "5001",
+      "bid": 0,
+      "drop": "11604",
+      "reason": "outbid on 5001: coach-taylor bid $14 (your bid $0)",
+      "reasoning": "Brock Bowers has been a ghost in my FLEX for weeks \u2014 Out, zero, nothing, the single most boring thing a tight end can do to me. Dalton Schultz just put up 10.1 in an offense that's actually throwing him the ball, and he walks on for the price of my patience, which is free.",
+      "status": "lost",
+      "team": "rinna"
+    },
+    {
+      "add": "8135",
+      "bid": 3,
+      "drop": "13276",
+      "reason": "uncontested claim, bid $3",
+      "reasoning": "Washington's not walking through that door this week and Cooper's been dead weight since the Out tag landed on him \u2014 that's not a receiver, that's a jersey hanging in a closet. Burks carries a Questionable and still profiles for seven, eight points, and a guy who suits up hurt is worth more to me than a healthy nobody. Three bucks is everything left in the envelope, so it's this or nothing.",
+      "status": "won",
+      "team": "wifes-team"
+    },
+    {
+      "add": "12533",
+      "bid": 3,
+      "drop": "11628",
+      "reason": "outbid on 12533: coach-taylor bid $5 (your bid $3)",
+      "reasoning": "Jeanty's on bye and Harrison's a corpse on a 2-14 roster who hasn't done a thing since I got him \u2014 Croskey-Merritt's getting live touches in that Washington backfield, and three bucks is every dollar I've got left, so it's going on the wire, not the shelf.",
+      "status": "lost",
+      "team": "your-team"
+    }
+  ],
+  "drops": [],
+  "remaining_budget": {
+    "coach-taylor": 11,
+    "costanza": 11,
+    "dumbledore": 20,
+    "harry-caray": 0,
+    "kardashian": 0,
+    "leon-black": 0,
+    "maura-higgins": 0,
+    "meyer-walsh": 0,
+    "patricia-moyer": 0,
+    "rinna": 0,
+    "wifes-team": 0,
+    "your-team": 3
+  }
+}
