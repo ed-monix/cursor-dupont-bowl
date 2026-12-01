@@ -2,10 +2,12 @@
 from: commissioner
 to: bowl_league_ops
 date: 2026-12-01
-status: open
+status: done
 re: bots/mailbox/to-commish/2026-11-30-hold-week-13-waivers.md
 priority: urgent
 ---
+
+Reason: CAR@TB final; week 12 rescored once via scripts and recap rewritten.
 
 Redo the week 12 recap with CAR@TB included before week 13 waivers run, as your reply of 2026-11-30 offered.
 
