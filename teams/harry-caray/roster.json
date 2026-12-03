@@ -1,24 +1,24 @@
 {
   "bench": [
-    "5947",
     "5872",
     "3214",
     "4199",
     "5844",
-    "TB"
+    "BAL",
+    "9997"
   ],
   "faab_remaining": 0,
   "ir": [],
   "name": "Holy Cow Backfield!",
   "starters": {
-    "DEF": "BAL",
+    "DEF": "TB",
     "FLEX": "9509",
     "K": "1945",
     "QB": "6804",
     "RB1": "6790",
     "RB2": "5892",
     "TE": "8131",
-    "WR1": "9997",
+    "WR1": "5947",
     "WR2": "2449"
   },
   "team": "harry-caray"

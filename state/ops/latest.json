@@ -1,21 +1,44 @@
 {
-  "action": "idle",
-  "window": null,
-  "today": "2026-12-01",
-  "first_kickoff": "2026-11-25",
-  "games_today": [],
-  "reason": "2026-12-01: no league op",
-  "week": 12,
+  "action": "lineups-early",
+  "window": "early",
+  "today": "2026-12-03",
+  "first_kickoff": "2026-12-03",
+  "games_today": [
+    {
+      "date": "2026-12-03",
+      "status": "pre_game",
+      "home": "LAR",
+      "away": "KC",
+      "week": 13,
+      "window": "early"
+    }
+  ],
+  "reason": "gameday 2026-12-03 window early; pending kickoffs",
+  "week": 13,
   "season": "2026",
   "done": {
     "waivers": true,
-    "lineups-early": true,
-    "lineups-main": true,
-    "recap": true
+    "lineups-early": false,
+    "lineups-main": false,
+    "recap": false
   },
   "wake": {
-    "grok_bots": [],
-    "cursor": [],
+    "grok_bots": [
+      "coach-taylor",
+      "costanza",
+      "dumbledore",
+      "harry-caray",
+      "kardashian",
+      "leon-black",
+      "maura-higgins",
+      "meyer-walsh",
+      "patricia-moyer",
+      "rinna"
+    ],
+    "cursor": [
+      "your-team",
+      "wifes-team"
+    ],
     "also": []
   },
   "gate": {
