@@ -1432,7 +1432,7 @@
   "game_id": "202611233"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-06",
   "home": "ARI",
   "away": "PHI",
@@ -1440,7 +1440,7 @@
   "game_id": "202611301"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-06",
   "home": "ATL",
   "away": "DET",
@@ -1448,7 +1448,7 @@
   "game_id": "202611302"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-06",
   "home": "CHI",
   "away": "JAX",
@@ -1456,7 +1456,7 @@
   "game_id": "202611306"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-06",
   "home": "CLE",
   "away": "CIN",
@@ -1464,7 +1464,7 @@
   "game_id": "202611308"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-06",
   "home": "DEN",
   "away": "MIA",
@@ -1472,7 +1472,7 @@
   "game_id": "202611310"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-06",
   "home": "MIN",
   "away": "CAR",
@@ -1480,7 +1480,7 @@
   "game_id": "202611320"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-06",
   "home": "NE",
   "away": "BUF",
@@ -1488,7 +1488,7 @@
   "game_id": "202611321"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-06",
   "home": "NO",
   "away": "GB",
@@ -1496,7 +1496,7 @@
   "game_id": "202611322"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-06",
   "home": "NYG",
   "away": "SF",
@@ -1528,7 +1528,7 @@
   "game_id": "202611332"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-06",
   "home": "TB",
   "away": "LAC",
@@ -1536,7 +1536,7 @@
   "game_id": "202611333"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-06",
   "home": "TEN",
   "away": "WAS",
