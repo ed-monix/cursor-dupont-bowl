@@ -1,112 +1,15 @@
 {
-  "action": "lineups-main",
-  "window": "main",
-  "today": "2026-12-06",
-  "first_kickoff": "2026-12-03",
-  "games_today": [
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "ARI",
-      "away": "PHI",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "ATL",
-      "away": "DET",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "CHI",
-      "away": "JAX",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "CLE",
-      "away": "CIN",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "DEN",
-      "away": "MIA",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "MIN",
-      "away": "CAR",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "NE",
-      "away": "BUF",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "NO",
-      "away": "GB",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "NYG",
-      "away": "SF",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "PIT",
-      "away": "HOU",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "TB",
-      "away": "LAC",
-      "week": 13,
-      "window": "main"
-    },
-    {
-      "date": "2026-12-06",
-      "status": "pre_game",
-      "home": "TEN",
-      "away": "WAS",
-      "week": 13,
-      "window": "main"
-    }
-  ],
-  "reason": "gameday 2026-12-06 window main; pending kickoffs",
-  "week": 13,
+  "action": "waivers",
+  "window": null,
+  "today": "2026-12-08",
+  "first_kickoff": "2026-12-10",
+  "games_today": [],
+  "reason": "before first kickoff 2026-12-10; waivers still open",
+  "week": 14,
   "season": "2026",
   "done": {
-    "waivers": true,
-    "lineups-early": true,
+    "waivers": false,
+    "lineups-early": false,
     "lineups-main": false,
     "recap": false
   },
@@ -127,7 +30,10 @@
       "your-team",
       "wifes-team"
     ],
-    "also": []
+    "also": [
+      "scout",
+      "media"
+    ]
   },
   "gate": {
     "received": {},
