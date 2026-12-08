@@ -1,0 +1,122 @@
+[
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "BAL",
+  "away": "TB",
+  "week": 14,
+  "game_id": "202611403"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "CAR",
+  "away": "NO",
+  "week": 14,
+  "game_id": "202611405"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "CIN",
+  "away": "KC",
+  "week": 14,
+  "game_id": "202611407"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "CLE",
+  "away": "ATL",
+  "week": 14,
+  "game_id": "202611408"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "DET",
+  "away": "TEN",
+  "week": 14,
+  "game_id": "202611411"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "GB",
+  "away": "BUF",
+  "week": 14,
+  "game_id": "202611412"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-14",
+  "home": "JAX",
+  "away": "PIT",
+  "week": 14,
+  "game_id": "202611415"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "MIA",
+  "away": "CHI",
+  "week": 14,
+  "game_id": "202611419"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-10",
+  "home": "NE",
+  "away": "MIN",
+  "week": 14,
+  "game_id": "202611421"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "NYJ",
+  "away": "DEN",
+  "week": 14,
+  "game_id": "202611424"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "LV",
+  "away": "LAC",
+  "week": 14,
+  "game_id": "202611425"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "PHI",
+  "away": "IND",
+  "week": 14,
+  "game_id": "202611426"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "SEA",
+  "away": "NYG",
+  "week": 14,
+  "game_id": "202611430"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "SF",
+  "away": "LAR",
+  "week": 14,
+  "game_id": "202611431"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-13",
+  "home": "WAS",
+  "away": "HOU",
+  "week": 14,
+  "game_id": "202611435"
+ }
+]
