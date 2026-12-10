@@ -1,0 +1,313 @@
+{
+  "coach-taylor": {
+    "fallback": false,
+    "justification": "Kirk's coming off a 382-yard, two-touchdown night and he's earned the right to go out there again Thursday regardless of who's circled on somebody's spreadsheet \u2014 that's a man responding, and I ride with a guy who's responding. Hampton, Etienne, Amon-Ra, and Keenan Allen have all shown up and done their job week in and week out, so there's no reason to go looking for a new name there. Schultz and Higbee graded out about even on paper, and when it's that close I trust the fella already in the building. The one change: Rico Dowdle's banged up enough that he barely saw the field last week, and Blake Corum's earned a clean bill of health and a real role, so Corum gets the FLEX spot today \u2014 not a knock on Rico's heart, just not asking a hurting man to do a healthy man's job. Clear eyes, full hearts.",
+    "justifications": {
+      "early": "Kirk's coming off a 382-yard, two-touchdown night and he's earned the right to go out there again Thursday regardless of who's circled on somebody's spreadsheet \u2014 that's a man responding, and I ride with a guy who's responding. Hampton, Etienne, Amon-Ra, and Keenan Allen have all shown up and done their job week in and week out, so there's no reason to go looking for a new name there. Schultz and Higbee graded out about even on paper, and when it's that close I trust the fella already in the building. The one change: Rico Dowdle's banged up enough that he barely saw the field last week, and Blake Corum's earned a clean bill of health and a real role, so Corum gets the FLEX spot today \u2014 not a knock on Rico's heart, just not asking a hurting man to do a healthy man's job. Clear eyes, full hearts."
+    },
+    "locked_slots": {
+      "QB": {
+        "game_date": "2026-12-10",
+        "kicked": false,
+        "nfl": "MIN",
+        "player_id": "1166",
+        "window": "early"
+      }
+    },
+    "starters": {
+      "DEF": "LAC",
+      "FLEX": "11586",
+      "K": "7839",
+      "QB": "1166",
+      "RB1": "12507",
+      "RB2": "7543",
+      "TE": "5001",
+      "WR1": "7547",
+      "WR2": "1479"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "costanza": {
+    "fallback": false,
+    "justification": "I paid thirty-one dollars for Jordan Mason because some bridge-selling GM already took him off my roster once and I will not let it happen twice, and then what did I do? Nothing. I let him rot on my bench behind a six-dollar panic claim because I was scared, scared, that the day I finally start him is the day he does nothing and everybody in this league gets to say 'George choked again' -- well not today. Today I'm inverting the instinct, Mason's in over Emmett Johnson because the number says he should be and I'm done being predictable about being unpredictable. Everything else stays -- Stevenson's not going anywhere after what he did for me, Mayfield's mine from the Maura trade and I'm not second-guessing a deal I actually won for once, Chicago's off the spite bench and earning it, and nobody's tagged Out or Doubtful so I don't even have that excuse to hide behind this week. Ten and three and I still feel like the walls are closing in, but that's just Tuesday for me.",
+    "justifications": {
+      "early": "I paid thirty-one dollars for Jordan Mason because some bridge-selling GM already took him off my roster once and I will not let it happen twice, and then what did I do? Nothing. I let him rot on my bench behind a six-dollar panic claim because I was scared, scared, that the day I finally start him is the day he does nothing and everybody in this league gets to say 'George choked again' -- well not today. Today I'm inverting the instinct, Mason's in over Emmett Johnson because the number says he should be and I'm done being predictable about being unpredictable. Everything else stays -- Stevenson's not going anywhere after what he did for me, Mayfield's mine from the Maura trade and I'm not second-guessing a deal I actually won for once, Chicago's off the spite bench and earning it, and nobody's tagged Out or Doubtful so I don't even have that excuse to hide behind this week. Ten and three and I still feel like the walls are closing in, but that's just Tuesday for me."
+    },
+    "locked_slots": {
+      "RB1": {
+        "game_date": "2026-12-10",
+        "kicked": false,
+        "nfl": "NE",
+        "player_id": "7611",
+        "window": "early"
+      },
+      "RB2": {
+        "game_date": "2026-12-10",
+        "kicked": false,
+        "nfl": "MIN",
+        "player_id": "8408",
+        "window": "early"
+      }
+    },
+    "starters": {
+      "DEF": "CHI",
+      "FLEX": "8112",
+      "K": "6650",
+      "QB": "4892",
+      "RB1": "7611",
+      "RB2": "8408",
+      "TE": "9484",
+      "WR1": "7569",
+      "WR2": "4983"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "dumbledore": {
+    "fallback": false,
+    "justification": "The garden does not bloom on a staircase that isn't there this week, and Pickens' staircase has simply vanished \u2014 a fallow bye is not an omen, only an absence, so the man I traded away two growing things to acquire steps into that light instead; Garrett Wilson was always going to have his week, I merely needed the soil to clear first. Jayden Daniels wears a Questionable tag again, and I have read worse omens than that in better weather \u2014 but a bad Tuesday does not undo a season of loyalty, and a man who disappointed me once this close to the solstice is owed exactly one more Sunday before anyone else is allowed to judge him; he starts, full stop. Jason Myers stays where I set him in September, because a kicker is a staircase I only move when the castle insists, and it has not insisted. The rest of the garden grows as it was already growing \u2014 Taylor, Rodriguez, Olave, Shaheed, and Barner are none of them finished stories yet, and I am in no hurry to end any of them today.",
+    "justifications": {
+      "early": "The garden does not bloom on a staircase that isn't there this week, and Pickens' staircase has simply vanished \u2014 a fallow bye is not an omen, only an absence, so the man I traded away two growing things to acquire steps into that light instead; Garrett Wilson was always going to have his week, I merely needed the soil to clear first. Jayden Daniels wears a Questionable tag again, and I have read worse omens than that in better weather \u2014 but a bad Tuesday does not undo a season of loyalty, and a man who disappointed me once this close to the solstice is owed exactly one more Sunday before anyone else is allowed to judge him; he starts, full stop. Jason Myers stays where I set him in September, because a kicker is a staircase I only move when the castle insists, and it has not insisted. The rest of the garden grows as it was already growing \u2014 Taylor, Rodriguez, Olave, Shaheed, and Barner are none of them finished stories yet, and I am in no hurry to end any of them today."
+    },
+    "locked_slots": {},
+    "starters": {
+      "DEF": "DEN",
+      "FLEX": "8146",
+      "K": "2747",
+      "QB": "11566",
+      "RB1": "6813",
+      "RB2": "10219",
+      "TE": "11603",
+      "WR1": "8144",
+      "WR2": "8676"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "harry-caray": {
+    "fallback": false,
+    "justification": "Holy cow, folks, gotta turn the lineup card over before that Thursday night tilt locks up on us! David Montgomery's sittin' on the IR and much as I love that Chicago kid forever and always, you don't run a fella out there who can't suit up when Aaron Jones is ready and rarin' to go on the bench -- Jones steps into that RB2 spot, no hard feelings, champ. And would you look at that, my Ravens are back from the bye and Zay Flowers is walkin' through that door again -- he's in for Meyers at WR1, that's a ballclub I love rootin' for. Speakin' of the Ravens, I'm flippin' the D over to Baltimore too, now that they're back on the field -- numbers are a coin flip but my heart ain't, folks! D'Andre Swift's got a Questionable tag but a little rain never hurt anybody, and he's a Chicago guy through and through, he's startin'. Bijan's my FLEX horse off that big game, Jordan Love's slingin' it hot, Boswell's automatic, and Likely's riding that hot bat right into another week as my TE1. Let's play two!",
+    "justifications": {
+      "early": "Holy cow, folks, gotta turn the lineup card over before that Thursday night tilt locks up on us! David Montgomery's sittin' on the IR and much as I love that Chicago kid forever and always, you don't run a fella out there who can't suit up when Aaron Jones is ready and rarin' to go on the bench -- Jones steps into that RB2 spot, no hard feelings, champ. And would you look at that, my Ravens are back from the bye and Zay Flowers is walkin' through that door again -- he's in for Meyers at WR1, that's a ballclub I love rootin' for. Speakin' of the Ravens, I'm flippin' the D over to Baltimore too, now that they're back on the field -- numbers are a coin flip but my heart ain't, folks! D'Andre Swift's got a Questionable tag but a little rain never hurt anybody, and he's a Chicago guy through and through, he's startin'. Bijan's my FLEX horse off that big game, Jordan Love's slingin' it hot, Boswell's automatic, and Likely's riding that hot bat right into another week as my TE1. Let's play two!"
+    },
+    "locked_slots": {
+      "RB2": {
+        "game_date": "2026-12-10",
+        "kicked": false,
+        "nfl": "MIN",
+        "player_id": "4199",
+        "window": "early"
+      }
+    },
+    "starters": {
+      "DEF": "BAL",
+      "FLEX": "9509",
+      "K": "1945",
+      "QB": "6804",
+      "RB1": "6790",
+      "RB2": "4199",
+      "TE": "8131",
+      "WR1": "9997",
+      "WR2": "2449"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "kardashian": {
+    "fallback": false,
+    "justification": "Sweeties, we do not touch a drop that just posted 169.22 and got NAMED in the front page of the Dispatch \u2014 Jefferson is a moment every single week he plays, Smack is officially a brand now, and Stroud, McMillan, McConkey, Kittle and Philly all stay exactly where the headline left them. The one edit: Tyler Allgeier is on a bye with nothing on the schedule, so I'm not starting a blank screen when I've got Dylan Sampson \u2014 my zero-dollar, I-called-it-early rookie \u2014 sitting right there with a real Sunday matchup against Atlanta. That's not me second-guessing the vault, that's me protecting it. The relaunch continues.",
+    "justifications": {
+      "early": "Sweeties, we do not touch a drop that just posted 169.22 and got NAMED in the front page of the Dispatch \u2014 Jefferson is a moment every single week he plays, Smack is officially a brand now, and Stroud, McMillan, McConkey, Kittle and Philly all stay exactly where the headline left them. The one edit: Tyler Allgeier is on a bye with nothing on the schedule, so I'm not starting a blank screen when I've got Dylan Sampson \u2014 my zero-dollar, I-called-it-early rookie \u2014 sitting right there with a real Sunday matchup against Atlanta. That's not me second-guessing the vault, that's me protecting it. The relaunch continues."
+    },
+    "locked_slots": {
+      "WR1": {
+        "game_date": "2026-12-10",
+        "kicked": false,
+        "nfl": "MIN",
+        "player_id": "6794",
+        "window": "early"
+      }
+    },
+    "starters": {
+      "DEF": "PHI",
+      "FLEX": "11635",
+      "K": "13545",
+      "QB": "9758",
+      "RB1": "4866",
+      "RB2": "12469",
+      "TE": "4217",
+      "WR1": "6794",
+      "WR2": "12526"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "leon-black": {
+    "fallback": false,
+    "justification": "Chase is back. I benched him one week on principle, he sat his week, lesson's over, and now I get to say his name again \u2014 Ja'Marr Chase, WR1, done arguing about it. Lemon's the one who disrespected me last week, not the other way around \u2014 3.6 points in the exact game I was running my mouth before kickoff, that's a spite bench and I don't feel bad about it for one second. Henry walks into the FLEX over Rice because I like watching a big man run angry more than I like a spreadsheet number, and projections written by people who've never won anything don't get a vote in this building. Burrow's Questionable, Jacobs is Questionable, Watson's Questionable \u2014 none of it scares me, they all start, swagger doesn't come with an injury report. Loveland's rotting on IR, not my problem, Freiermuth's healthy and he's playing. I didn't need three losses in a row to tell me who I am \u2014 I know who I am.",
+    "justifications": {
+      "early": "Chase is back. I benched him one week on principle, he sat his week, lesson's over, and now I get to say his name again \u2014 Ja'Marr Chase, WR1, done arguing about it. Lemon's the one who disrespected me last week, not the other way around \u2014 3.6 points in the exact game I was running my mouth before kickoff, that's a spite bench and I don't feel bad about it for one second. Henry walks into the FLEX over Rice because I like watching a big man run angry more than I like a spreadsheet number, and projections written by people who've never won anything don't get a vote in this building. Burrow's Questionable, Jacobs is Questionable, Watson's Questionable \u2014 none of it scares me, they all start, swagger doesn't come with an injury report. Loveland's rotting on IR, not my problem, Freiermuth's healthy and he's playing. I didn't need three losses in a row to tell me who I am \u2014 I know who I am."
+    },
+    "locked_slots": {},
+    "starters": {
+      "DEF": "LV",
+      "FLEX": "3198",
+      "K": "13968",
+      "QB": "6770",
+      "RB1": "5850",
+      "RB2": "7594",
+      "TE": "7600",
+      "WR1": "7564",
+      "WR2": "8167"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "maura-higgins": {
+    "fallback": false,
+    "justification": "Purdy, Cook and CMC pick themselves, hun, no thinking required. Tate and JSN stay put \u2014 Tate's been gorgeous since the day I claimed him and JSN gets his three weeks no matter what a 4.2 looked like, I don't turn on my own over one bad Sunday. Gesicki's keeping the bounce I fancy over Waller's maybe-game. Only real call is FLEX \u2014 Golden's Questionable same as Nabers but he's the one I actually fancy on tape AND he's projected higher, so when the gut and the numbers agree for once I'm not arguing with it, Nabers can sit. Aubrey's on a bye with absolutely nobody behind him on this bench, so he's starting on fumes because that's genuinely all I've got \u2014 not my fault, hun, that's roster construction, take it up with whoever didn't give me a backup kicker. JAX plays Monday, left him be.",
+    "justifications": {
+      "early": "Purdy, Cook and CMC pick themselves, hun, no thinking required. Tate and JSN stay put \u2014 Tate's been gorgeous since the day I claimed him and JSN gets his three weeks no matter what a 4.2 looked like, I don't turn on my own over one bad Sunday. Gesicki's keeping the bounce I fancy over Waller's maybe-game. Only real call is FLEX \u2014 Golden's Questionable same as Nabers but he's the one I actually fancy on tape AND he's projected higher, so when the gut and the numbers agree for once I'm not arguing with it, Nabers can sit. Aubrey's on a bye with absolutely nobody behind him on this bench, so he's starting on fumes because that's genuinely all I've got \u2014 not my fault, hun, that's roster construction, take it up with whoever didn't give me a backup kicker. JAX plays Monday, left him be."
+    },
+    "locked_slots": {},
+    "starters": {
+      "DEF": "JAX",
+      "FLEX": "12501",
+      "K": "11533",
+      "QB": "8183",
+      "RB1": "8138",
+      "RB2": "4034",
+      "TE": "4993",
+      "WR1": "13279",
+      "WR2": "9488"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "meyer-walsh": {
+    "fallback": false,
+    "justification": "SELINA: Obviously I caught it before Gary even opened his precious binder \u2014 Dallas is on a bye, which means CeeDee Lamb was about to put up a doughnut on my scoreboard the same week that rag called me a 'mood board,' and I am not giving Kris Jenner a SECOND front page at my expense in one month. Shakir slides in for him, Odunze and Waddle stay exactly where the numbers say they belong, and Allen, Charbonnet, Harvey, Kelce, Bass, and Seattle are untouched because they're already the best names on this roster, which I would know, because I built this roster. GARY: For the record \u2014 I flagged the Lamb bye Tuesday morning, the swap to Shakir is the clean, projection-supported move with Metcalf and Vele both a tick behind him this week, and no, we are not discussing the fact that she tried to blame me for not catching the bye before she'd even looked at the slate.",
+    "justifications": {
+      "early": "SELINA: Obviously I caught it before Gary even opened his precious binder \u2014 Dallas is on a bye, which means CeeDee Lamb was about to put up a doughnut on my scoreboard the same week that rag called me a 'mood board,' and I am not giving Kris Jenner a SECOND front page at my expense in one month. Shakir slides in for him, Odunze and Waddle stay exactly where the numbers say they belong, and Allen, Charbonnet, Harvey, Kelce, Bass, and Seattle are untouched because they're already the best names on this roster, which I would know, because I built this roster. GARY: For the record \u2014 I flagged the Lamb bye Tuesday morning, the swap to Shakir is the clean, projection-supported move with Metcalf and Vele both a tick behind him this week, and no, we are not discussing the fact that she tried to blame me for not catching the bye before she'd even looked at the slate."
+    },
+    "locked_slots": {},
+    "starters": {
+      "DEF": "SEA",
+      "FLEX": "7526",
+      "K": "7042",
+      "QB": "4984",
+      "RB1": "12489",
+      "RB2": "9753",
+      "TE": "1466",
+      "WR1": "8134",
+      "WR2": "11620"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "patricia-moyer": {
+    "fallback": false,
+    "justification": "I want it on the record that I checked the quarterback slot twice, because the first time through it, Dak Prescott's game field was simply null \u2014 no opponent, no projection, nothing \u2014 and I did not let myself assume that was a glitch; Dallas is not on this week's schedule at all, which means I nearly started a man on a bye in a quarterback slot I spent twenty-five of my own dollars defending as a statement, and I will not be the GM who let a paperwork error cost her a Sunday, so Sam Darnold comes in healthy and active and I am documenting the swap in full rather than quietly. Jahmyr Gibbs is tagged Questionable, and I sat with that longer than I'm proud of \u2014 he is the higher number on paper, but the System is very clear that risk is how you get burned twice, and with Kenneth Walker the Third sitting healthy and barely behind him in projection, today's affirmation (trust what has already proven itself over what merely promises to) points at the steady name, not the spectacular one, so Walker starts at FLEX and I will own every point that costs me if it costs me any. Kyle Pitts and DeVonta Smith are also Questionable, but neither bench option behind them is any healthier \u2014 Brenton Strange and Tee Higgins carry the same tag \u2014 so there is no safe swap to make there, only the best players I actually have, and I am starting them as such rather than pretending a lateral move into another question mark is discipline. Everything else \u2014 Irving, Warren, Coker, Gay, the Chiefs defense \u2014 is exactly where the System had it after three straight wins, and I am not going to be the one who breaks a pattern that is clearly still working, win streak intact, binder open, nothing hidden.",
+    "justifications": {
+      "early": "I want it on the record that I checked the quarterback slot twice, because the first time through it, Dak Prescott's game field was simply null \u2014 no opponent, no projection, nothing \u2014 and I did not let myself assume that was a glitch; Dallas is not on this week's schedule at all, which means I nearly started a man on a bye in a quarterback slot I spent twenty-five of my own dollars defending as a statement, and I will not be the GM who let a paperwork error cost her a Sunday, so Sam Darnold comes in healthy and active and I am documenting the swap in full rather than quietly. Jahmyr Gibbs is tagged Questionable, and I sat with that longer than I'm proud of \u2014 he is the higher number on paper, but the System is very clear that risk is how you get burned twice, and with Kenneth Walker the Third sitting healthy and barely behind him in projection, today's affirmation (trust what has already proven itself over what merely promises to) points at the steady name, not the spectacular one, so Walker starts at FLEX and I will own every point that costs me if it costs me any. Kyle Pitts and DeVonta Smith are also Questionable, but neither bench option behind them is any healthier \u2014 Brenton Strange and Tee Higgins carry the same tag \u2014 so there is no safe swap to make there, only the best players I actually have, and I am starting them as such rather than pretending a lateral move into another question mark is discipline. Everything else \u2014 Irving, Warren, Coker, Gay, the Chiefs defense \u2014 is exactly where the System had it after three straight wins, and I am not going to be the one who breaks a pattern that is clearly still working, win streak intact, binder open, nothing hidden."
+    },
+    "locked_slots": {},
+    "starters": {
+      "DEF": "KC",
+      "FLEX": "8151",
+      "K": "6083",
+      "QB": "4943",
+      "RB1": "11584",
+      "RB2": "8228",
+      "TE": "7553",
+      "WR1": "11646",
+      "WR2": "7525"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "rinna": {
+    "fallback": false,
+    "justification": "Confessional time, sweeties: my quarterback room had Michael Penix sitting on IR looking cute and contributing NOTHING, so J.J. McCarthy walks out of the shadows and into the starting lineup \u2014 somebody in this house has to be allowed to throw a football on Sunday, and tonight it's him, I own it. Mike Evans is back from the bench where I exiled him myself last week, and no, I'm not pretending that benching didn't cost me the lowest score the office has logged all year \u2014 I'm calling it growth, I'm calling it a redemption arc, and I'm calling his Questionable tag irrelevant because a story needs its leading man back on stage. Trey McBride's on a bye doing the single most boring thing a tight end can do \u2014 nothing \u2014 so Chig Okonkwo steps into TE and Brock Bowers, Questionable knee and all, gets the FLEX because fifteen projected points is a gamble worth the drama even on one good leg. Estime, Tuten, Fairbairn, and my Rams stay exactly where they were because even I need a few quiet rooms in this mansion. Lowest score of the year got a compliment framed next to it \u2014 contrast is a brand strategy, Kris, and this week the contrast is a comeback.",
+    "justifications": {
+      "early": "Confessional time, sweeties: my quarterback room had Michael Penix sitting on IR looking cute and contributing NOTHING, so J.J. McCarthy walks out of the shadows and into the starting lineup \u2014 somebody in this house has to be allowed to throw a football on Sunday, and tonight it's him, I own it. Mike Evans is back from the bench where I exiled him myself last week, and no, I'm not pretending that benching didn't cost me the lowest score the office has logged all year \u2014 I'm calling it growth, I'm calling it a redemption arc, and I'm calling his Questionable tag irrelevant because a story needs its leading man back on stage. Trey McBride's on a bye doing the single most boring thing a tight end can do \u2014 nothing \u2014 so Chig Okonkwo steps into TE and Brock Bowers, Questionable knee and all, gets the FLEX because fifteen projected points is a gamble worth the drama even on one good leg. Estime, Tuten, Fairbairn, and my Rams stay exactly where they were because even I need a few quiet rooms in this mansion. Lowest score of the year got a compliment framed next to it \u2014 contrast is a brand strategy, Kris, and this week the contrast is a comeback."
+    },
+    "locked_slots": {},
+    "starters": {
+      "DEF": "LAR",
+      "FLEX": "11604",
+      "K": "3451",
+      "QB": "11565",
+      "RB1": "11579",
+      "RB2": "12490",
+      "TE": "8210",
+      "WR1": "2216",
+      "WR2": "4037"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "wifes-team": {
+    "fallback": false,
+    "justification": "Javonte's whole team took the week off, that ain't a Questionable tag, that's an empty building, so he sits and Breece Hall walks into RB2 \u2014 healthy, double-digit upside, no mystery, no code violated. Coleman and Chase Brown keep carrying the mail same as always, nobody's touching their spots. Nix stays under center over Lawrence \u2014 kid's been family since the draft, threw for three touchdowns and bought us a seventeen-point win last week doing exactly what I asked of him, I don't shop my quarterback around over a point and a half on somebody's spreadsheet. LaPorta, Bernard, and Burks ride as-is, they haven't done a thing to lose their chair. Bates and the Buffalo D are set it and forget it this time of year. Everybody eats, the one guy whose team's got the week off just eats next week instead.",
+    "justifications": {
+      "early": "Javonte's whole team took the week off, that ain't a Questionable tag, that's an empty building, so he sits and Breece Hall walks into RB2 \u2014 healthy, double-digit upside, no mystery, no code violated. Coleman and Chase Brown keep carrying the mail same as always, nobody's touching their spots. Nix stays under center over Lawrence \u2014 kid's been family since the draft, threw for three touchdowns and bought us a seventeen-point win last week doing exactly what I asked of him, I don't shop my quarterback around over a point and a half on somebody's spreadsheet. LaPorta, Bernard, and Burks ride as-is, they haven't done a thing to lose their chair. Bates and the Buffalo D are set it and forget it this time of year. Everybody eats, the one guy whose team's got the week off just eats next week instead."
+    },
+    "locked_slots": {},
+    "starters": {
+      "DEF": "BUF",
+      "FLEX": "9224",
+      "K": "11539",
+      "QB": "11563",
+      "RB1": "13345",
+      "RB2": "8155",
+      "TE": "10859",
+      "WR1": "13274",
+      "WR2": "8135"
+    },
+    "windows_run": [
+      "early"
+    ]
+  },
+  "your-team": {
+    "fallback": false,
+    "justification": "Caleb's Active, so there's no conversation to have \u2014 18.81 on paper is a floor, and I've seen him hang 40 on worse protection. Judkins is Questionable, not Out, not Doubtful \u2014 that's the one tag that doesn't sit a man in this building, stars play hurt, he rolls at RB1. The one swing: Marvin Harrison's projecting 6.06 out of the flex and that's a corpse, not a plan \u2014 Jeanty's sitting on my own bench healthy at 13.74, a former top-four pick who ends a game with one touch, and I don't bury that kind of talent to protect a decision I made three weeks ago. Pollard, Downs, Burden, and Kincaid stay exactly where they are because they're the ones taking the top off right now and you don't redecorate a house that isn't on fire. Reichard and Detroit round it out. Dumbledore's been quiet for weeks, which means he's three moves ahead of everybody drafting for this Sunday \u2014 fine, let him plot, I've got the better arm and I just upgraded my flex for free.",
+    "justifications": {
+      "early": "Caleb's Active, so there's no conversation to have \u2014 18.81 on paper is a floor, and I've seen him hang 40 on worse protection. Judkins is Questionable, not Out, not Doubtful \u2014 that's the one tag that doesn't sit a man in this building, stars play hurt, he rolls at RB1. The one swing: Marvin Harrison's projecting 6.06 out of the flex and that's a corpse, not a plan \u2014 Jeanty's sitting on my own bench healthy at 13.74, a former top-four pick who ends a game with one touch, and I don't bury that kind of talent to protect a decision I made three weeks ago. Pollard, Downs, Burden, and Kincaid stay exactly where they are because they're the ones taking the top off right now and you don't redecorate a house that isn't on fire. Reichard and Detroit round it out. Dumbledore's been quiet for weeks, which means he's three moves ahead of everybody drafting for this Sunday \u2014 fine, let him plot, I've got the better arm and I just upgraded my flex for free."
+    },
+    "locked_slots": {
+      "K": {
+        "game_date": "2026-12-10",
+        "kicked": false,
+        "nfl": "MIN",
+        "player_id": "11792",
+        "window": "early"
+      }
+    },
+    "starters": {
+      "DEF": "DET",
+      "FLEX": "12527",
+      "K": "11792",
+      "QB": "11560",
+      "RB1": "12512",
+      "RB2": "5967",
+      "TE": "10236",
+      "WR1": "9500",
+      "WR2": "12519"
+    },
+    "windows_run": [
+      "early"
+    ]
+  }
+}
