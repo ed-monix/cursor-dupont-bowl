@@ -1,10 +1,115 @@
 {
-  "action": "idle",
-  "window": null,
-  "today": "2026-12-12",
+  "action": "lineups-main",
+  "window": "main",
+  "today": "2026-12-13",
   "first_kickoff": "2026-12-10",
-  "games_today": [],
-  "reason": "2026-12-12: no league op",
+  "games_today": [
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "BAL",
+      "away": "TB",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "CAR",
+      "away": "NO",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "CIN",
+      "away": "KC",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "CLE",
+      "away": "ATL",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "DET",
+      "away": "TEN",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "GB",
+      "away": "BUF",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "LV",
+      "away": "LAC",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "MIA",
+      "away": "CHI",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "NYJ",
+      "away": "DEN",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "PHI",
+      "away": "IND",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "SEA",
+      "away": "NYG",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "SF",
+      "away": "LAR",
+      "week": 14,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "pre_game",
+      "home": "WAS",
+      "away": "HOU",
+      "week": 14,
+      "window": "main"
+    }
+  ],
+  "reason": "gameday 2026-12-13 window main; pending kickoffs",
   "week": 14,
   "season": "2026",
   "done": {
@@ -14,8 +119,22 @@
     "recap": false
   },
   "wake": {
-    "grok_bots": [],
-    "cursor": [],
+    "grok_bots": [
+      "coach-taylor",
+      "costanza",
+      "dumbledore",
+      "harry-caray",
+      "kardashian",
+      "leon-black",
+      "maura-higgins",
+      "meyer-walsh",
+      "patricia-moyer",
+      "rinna"
+    ],
+    "cursor": [
+      "your-team",
+      "wifes-team"
+    ],
     "also": []
   },
   "gate": {
