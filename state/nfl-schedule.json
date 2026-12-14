@@ -1544,7 +1544,7 @@
   "game_id": "202611334"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "BAL",
   "away": "TB",
@@ -1552,7 +1552,7 @@
   "game_id": "202611403"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "CAR",
   "away": "NO",
@@ -1560,7 +1560,7 @@
   "game_id": "202611405"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "CIN",
   "away": "KC",
@@ -1568,7 +1568,7 @@
   "game_id": "202611407"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "CLE",
   "away": "ATL",
@@ -1576,7 +1576,7 @@
   "game_id": "202611408"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "DET",
   "away": "TEN",
@@ -1584,7 +1584,7 @@
   "game_id": "202611411"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "GB",
   "away": "BUF",
@@ -1600,7 +1600,7 @@
   "game_id": "202611415"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "MIA",
   "away": "CHI",
@@ -1616,7 +1616,7 @@
   "game_id": "202611421"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "NYJ",
   "away": "DEN",
@@ -1624,7 +1624,7 @@
   "game_id": "202611424"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "LV",
   "away": "LAC",
@@ -1632,7 +1632,7 @@
   "game_id": "202611425"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "PHI",
   "away": "IND",
@@ -1640,7 +1640,7 @@
   "game_id": "202611426"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "SEA",
   "away": "NYG",
@@ -1648,7 +1648,7 @@
   "game_id": "202611430"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "SF",
   "away": "LAR",
@@ -1656,7 +1656,7 @@
   "game_id": "202611431"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": "WAS",
   "away": "HOU",
