@@ -1592,7 +1592,7 @@
   "game_id": "202611412"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-14",
   "home": "JAX",
   "away": "PIT",
@@ -1841,7 +1841,7 @@
  },
  {
   "status": "pre_game",
-  "date": "2026-12-27",
+  "date": "2026-12-26",
   "home": "IND",
   "away": "CIN",
   "week": 16,
@@ -1865,7 +1865,7 @@
  },
  {
   "status": "pre_game",
-  "date": "2026-12-27",
+  "date": "2026-12-26",
   "home": "MIN",
   "away": "WAS",
   "week": 16,
