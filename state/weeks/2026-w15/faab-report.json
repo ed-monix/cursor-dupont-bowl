@@ -1,0 +1,125 @@
+{
+  "claims": [
+    {
+      "add": "8111",
+      "bid": 5,
+      "drop": "9484",
+      "reason": "highest bid $5 (next best $0)",
+      "reasoning": "Kraft's been 'Out' so long I forget he's on my roster, and a zero at tight end in the playoffs is how you get your heist story turned into a eulogy. Otton dropped seventeen on the Bucs last week and nobody else seems to have noticed, which is exactly how I like it -- five bucks, not a penny more, because God forbid I look like I'm paying up for a position I've been ignoring all year.",
+      "status": "won",
+      "team": "costanza"
+    },
+    {
+      "add": "9229",
+      "bid": 0,
+      "drop": "11631",
+      "reason": "highest bid $0 (next best $0)",
+      "reasoning": "Anthony Richardson Sr. is a former top-five pick with a body built for a sizzle reel and this is a zero-dollar acquisition cost for a redemption arc nobody else in this league is pricing in right now \u2014 I don't have a dollar left after a season of chasing headlines, so free is exactly my number. Brian Thomas Jr. hasn't been a story in months, just a seat, and this mood board doesn't do empty beats.",
+      "status": "won",
+      "team": "kardashian"
+    },
+    {
+      "add": "8111",
+      "bid": 0,
+      "drop": "12517",
+      "reason": "outbid on 8111: costanza bid $5 (your bid $0)",
+      "reasoning": "Loveland's been a corpse on my bench for weeks now - Out, zero, dead weight - and I'm not running a graveyard. Otton dropped 17 points last week and costs me nothing, so I'm taking him, zero dollars, because the move matters more than the money ever did.",
+      "status": "lost",
+      "team": "leon-black"
+    },
+    {
+      "add": "13317",
+      "bid": 0,
+      "drop": "13294",
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "Lemon's name stopped doing it for me after one dud week - that's the rule, no grace period. Ted Hurst just put up 22.5 and I don't need a projection to tell me he's hot, I can feel it from here, so he's mine for free.",
+      "status": "won",
+      "team": "leon-black"
+    },
+    {
+      "add": "4147",
+      "bid": 0,
+      "drop": "12529",
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "SELINA: Henderson hasn't touched a football in a month and I am not carrying dead weight into a playoff game because Gary got sentimental about a handcuff. GARY: Perine's projected 9.97 with Cincinnati's backfield wide open \u2014 almost two points clear of what's rotting on IR \u2014 filing at zero because that's the whole budget, same as it's been since October.",
+      "status": "won",
+      "team": "meyer-walsh"
+    },
+    {
+      "add": "5119",
+      "bid": 0,
+      "drop": "7042",
+      "reason": "highest bid $0 (next best $0)",
+      "reasoning": "SELINA: If Kris wants to print 'clinging' I want the highest number at every single slot so there's nothing left to write about, Gary, no excuses. GARY: Sanders projects 8.63 off an 18-point week in Jersey, a clean edge over Bass on my sheet; costs nothing to take it, checked the lucky binder tab first, same as always.",
+      "status": "won",
+      "team": "meyer-walsh"
+    },
+    {
+      "add": "5119",
+      "bid": 0,
+      "drop": "6083",
+      "reason": "tied bid $0 for 5119; lost tiebreak to meyer-walsh (worse standing wins)",
+      "reasoning": "I re-run the kicker research from zero every single week, because trusting last week's answer is exactly the complacency the book warns against, and I checked it twice before writing this down: Jason Sanders grades out a few tenths ahead of Matt Gay on my sheet this week. My FAAB sits at zero dollars, which makes this procedural rather than persuasive, but a claim I didn't file is a claim I can't defend later, and I don't intend to arrive at the playoffs undefended over a kicker.",
+      "status": "lost",
+      "team": "patricia-moyer"
+    },
+    {
+      "add": "13276",
+      "bid": 0,
+      "drop": "12545",
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "Tyler Shough has been tagged Out and contributing nothing to this roster since before I finished documenting why I added him, and the affirmation I'm carrying into this week is the same one I've carried before \u2014 release what isn't serving you \u2014 so he goes. Omar Cooper Jr. is the name the wire handed me in his place, a receiver who projects ahead of anyone else sitting at my third wideout spot, and I checked it twice. My FAAB is at zero, so I know this bid changes nothing by itself, but I am filing it on the record anyway, because a 10-3 team that stops doing the paperwork is exactly the team Kris Jenner gets to write a different kind of story about, and I am not giving her the material.",
+      "status": "won",
+      "team": "patricia-moyer"
+    },
+    {
+      "add": "9229",
+      "bid": 0,
+      "drop": "11559",
+      "reason": "tied bid $0 for 9229; lost tiebreak to kardashian (worse standing wins)",
+      "reasoning": "Michael Penix Jr. has been dead weight on IR since his storyline wrapped, so he's cancelled. Anthony Richardson Sr. walks on for free because a live, breathing arm that might actually throw a football Sunday beats a corpse every single time.",
+      "status": "lost",
+      "team": "rinna"
+    },
+    {
+      "add": "4972",
+      "bid": 0,
+      "drop": "11564",
+      "reason": "uncontested claim, bid $0",
+      "reasoning": "Drake Maye's been tagged 'Out' so long he's basically a prop on this roster, so he's off the show. Mason Rudolph comes in for zero dollars because my quarterback room went quiet once this season already and I refuse to let it happen twice.",
+      "status": "won",
+      "team": "rinna"
+    },
+    {
+      "add": "12474",
+      "bid": 2,
+      "drop": "5859",
+      "reason": "uncontested claim, bid $2",
+      "reasoning": "AJ Brown's been dead weight on IR since October and I don't run a hospice. Woody Marks is getting live touches in a real backfield right now \u2014 that's worth $2 of a $3 bankroll I was never going to save for a trophy I'm not winning.",
+      "status": "won",
+      "team": "your-team"
+    }
+  ],
+  "drops": [
+    {
+      "player": "3257",
+      "reason": "standalone drop",
+      "status": "applied",
+      "team": "your-team"
+    }
+  ],
+  "remaining_budget": {
+    "coach-taylor": 7,
+    "costanza": 6,
+    "dumbledore": 2,
+    "harry-caray": 0,
+    "kardashian": 0,
+    "leon-black": 0,
+    "maura-higgins": 0,
+    "meyer-walsh": 0,
+    "patricia-moyer": 0,
+    "rinna": 0,
+    "wifes-team": 0,
+    "your-team": 1
+  }
+}

@@ -11,7 +11,7 @@
   "pos": "WR",
   "team": "JAX",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "6918": {
   "name": "Salvon Ahmed",
@@ -32,7 +32,7 @@
   "pos": "RB",
   "team": "TB",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "11649": {
   "name": "Kendall Milton",
@@ -67,7 +67,7 @@
   "pos": "WR",
   "team": "HOU",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "12507": {
   "name": "Omarion Hampton",
@@ -95,7 +95,7 @@
   "pos": "WR",
   "team": "BAL",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "13295": {
   "name": "Behren Morton",
@@ -123,7 +123,7 @@
   "pos": "TE",
   "team": "ATL",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "11304": {
   "name": "E.J. Jenkins",
@@ -242,7 +242,7 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "421": {
   "name": "Matthew Stafford",
@@ -398,6 +398,13 @@
   "status": "Inactive",
   "injury": "IR"
  },
+ "11311": {
+  "name": "Jason Brownlee",
+  "pos": "WR",
+  "team": "LV",
+  "status": "Active",
+  "injury": null
+ },
  "11370": {
   "name": "Chris Brooks",
   "pos": "RB",
@@ -473,7 +480,7 @@
   "pos": "RB",
   "team": "LAC",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Doubtful"
  },
  "13273": {
   "name": "Josh Cuevas",
@@ -683,7 +690,7 @@
   "pos": "RB",
   "team": "CHI",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "1373": {
   "name": "Geno Smith",
@@ -1012,7 +1019,7 @@
   "pos": "TE",
   "team": "IND",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "13249": {
   "name": "Thomas Gordon",
@@ -1026,7 +1033,7 @@
   "pos": "RB",
   "team": "DET",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "1166": {
   "name": "Kirk Cousins",
@@ -1040,7 +1047,7 @@
   "pos": "TE",
   "team": "DAL",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "7842": {
   "name": "Luke Farrell",
@@ -1110,7 +1117,7 @@
   "pos": "QB",
   "team": "KC",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "ARI": {
   "name": "Arizona Cardinals",
@@ -1187,7 +1194,7 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury": null
+  "injury": "Out"
  },
  "13422": {
   "name": "Jaren Kanak",
@@ -1383,7 +1390,7 @@
   "pos": "QB",
   "team": "ARI",
   "status": "Active",
-  "injury": "Out"
+  "injury": null
  },
  "13349": {
   "name": "Eli Stowers",
@@ -1600,14 +1607,14 @@
   "pos": "QB",
   "team": "ARI",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "12700": {
   "name": "Gavin Bartholomew",
   "pos": "TE",
   "team": "MIN",
-  "status": "Active",
-  "injury": "Out"
+  "status": "Inactive",
+  "injury": "IR"
  },
  "3271": {
   "name": "Tyler Higbee",
@@ -1724,7 +1731,7 @@
  "13603": {
   "name": "Gregory Desrosiers Jr.",
   "pos": "RB",
-  "team": "NYG",
+  "team": "LAC",
   "status": "Active",
   "injury": null
  },
@@ -1747,14 +1754,14 @@
   "pos": "WR",
   "team": "MIA",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "7021": {
   "name": "Rico Dowdle",
   "pos": "RB",
   "team": "PIT",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "11895": {
   "name": "Mason Tipton",
@@ -1810,7 +1817,7 @@
   "pos": "TE",
   "team": "GB",
   "status": "Active",
-  "injury": null
+  "injury": "Out"
  },
  "10215": {
   "name": "Jake Haener",
@@ -2146,7 +2153,7 @@
   "pos": "RB",
   "team": "IND",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "8253": {
   "name": "Deven Thompkins",
@@ -2167,7 +2174,7 @@
   "pos": "WR",
   "team": "SEA",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "4351": {
   "name": "Tim Patrick",
@@ -2272,7 +2279,7 @@
   "pos": "TE",
   "team": "LAR",
   "status": "Active",
-  "injury": null
+  "injury": "Out"
  },
  "13968": {
   "name": "Drew Stevens",
@@ -2300,7 +2307,7 @@
   "pos": "TE",
   "team": "BUF",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "11617": {
   "name": "Malachi Corley",
@@ -2384,7 +2391,7 @@
   "pos": "TE",
   "team": "HOU",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "5859": {
   "name": "A.J. Brown",
@@ -2432,6 +2439,13 @@
   "name": "James Mitchell",
   "pos": "TE",
   "team": "DAL",
+  "status": "Active",
+  "injury": null
+ },
+ "13110": {
+  "name": "Zach Horton",
+  "pos": "TE",
+  "team": "LAR",
   "status": "Active",
   "injury": null
  },
@@ -2601,7 +2615,7 @@
   "pos": "QB",
   "team": "JAX",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "12508": {
   "name": "Jaxson Dart",
@@ -2671,7 +2685,7 @@
   "pos": "WR",
   "team": "SEA",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "13285": {
   "name": "Malachi Fields",
@@ -2727,7 +2741,7 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "12470": {
   "name": "Riley Leonard",
@@ -2790,7 +2804,7 @@
   "pos": "TE",
   "team": "PHI",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "CAR": {
   "name": "Carolina Panthers",
@@ -2867,21 +2881,21 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "11655": {
   "name": "Tyrone Tracy Jr.",
   "pos": "RB",
   "team": "NYG",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "12775": {
   "name": "Max Brosmer",
   "pos": "QB",
   "team": "MIN",
   "status": "Active",
-  "injury": "Out"
+  "injury": null
  },
  "12901": {
   "name": "Patrick Herbert",
@@ -3049,7 +3063,7 @@
   "pos": "QB",
   "team": "NE",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "12476": {
   "name": "Devin Neal",
@@ -3084,7 +3098,7 @@
   "pos": "RB",
   "team": "JAX",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "1945": {
   "name": "Chris Boswell",
@@ -3294,7 +3308,7 @@
   "pos": "WR",
   "team": "LV",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "NO": {
   "name": "New Orleans Saints",
@@ -3357,7 +3371,7 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "11786": {
   "name": "Cam Little",
@@ -3385,7 +3399,7 @@
   "pos": "WR",
   "team": "NYG",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "7612": {
   "name": "Dee Eskridge",
@@ -3560,7 +3574,7 @@
   "pos": "K",
   "team": "NO",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "8183": {
   "name": "Brock Purdy",
@@ -3623,7 +3637,7 @@
   "pos": "RB",
   "team": "CLE",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "12634": {
   "name": "Jordan Watkins",
@@ -4038,6 +4052,13 @@
   "status": "Active",
   "injury": "Out"
  },
+ "12154": {
+  "name": "Messiah Swinson",
+  "pos": "TE",
+  "team": "CAR",
+  "status": "Active",
+  "injury": null
+ },
  "1642": {
   "name": "Levine Toilolo",
   "pos": "TE",
@@ -4120,7 +4141,7 @@
   "pos": "WR",
   "team": "PHI",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "11186": {
   "name": "Carlos Washington Jr.",
@@ -4232,7 +4253,7 @@
   "pos": "WR",
   "team": "BAL",
   "status": "Active",
-  "injury": "Doubtful"
+  "injury": "Questionable"
  },
  "13577": {
   "name": "Dallen Bentley",
@@ -4365,7 +4386,7 @@
   "pos": "RB",
   "team": "PHI",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "DET": {
   "name": "Detroit Lions",
@@ -4442,7 +4463,7 @@
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury": "Out"
+  "injury": null
  },
  "3333": {
   "name": "Temarrick Hemingway",
@@ -4484,7 +4505,7 @@
   "pos": "QB",
   "team": "MIN",
   "status": "Active",
-  "injury": "Out"
+  "injury": null
  },
  "12705": {
   "name": "Graham Mertz",
@@ -4519,7 +4540,7 @@
   "pos": "WR",
   "team": "LAC",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "12688": {
   "name": "Cam Miller",
@@ -4568,7 +4589,7 @@
   "pos": "RB",
   "team": "DET",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "8228": {
   "name": "Jaylen Warren",
@@ -4665,6 +4686,13 @@
   "name": "Noah Fant",
   "pos": "TE",
   "team": "NO",
+  "status": "Active",
+  "injury": null
+ },
+ "13066": {
+  "name": "Ben Sauls",
+  "pos": "K",
+  "team": "NYG",
   "status": "Active",
   "injury": null
  },
@@ -5093,7 +5121,7 @@
   "pos": "WR",
   "team": "CLE",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "8126": {
   "name": "Wan'Dale Robinson",
@@ -5149,7 +5177,7 @@
   "pos": "TE",
   "team": "IND",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "11851": {
   "name": "Carter Bradley",
@@ -5184,7 +5212,7 @@
   "pos": "WR",
   "team": "GB",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "5045": {
   "name": "Courtland Sutton",
@@ -5212,7 +5240,7 @@
   "pos": "RB",
   "team": "ARI",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "7594": {
   "name": "Chuba Hubbard",
@@ -5295,13 +5323,6 @@
   "name": "Dare Ogunbowale",
   "pos": "RB",
   "team": "HOU",
-  "status": "Active",
-  "injury": null
- },
- "7559": {
-  "name": "Ihmir Smith-Marsette",
-  "pos": "WR",
-  "team": "BAL",
   "status": "Active",
   "injury": null
  },
@@ -5443,14 +5464,14 @@
   "pos": "TE",
   "team": "MIA",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "6012": {
   "name": "Travis Homer",
   "pos": "RB",
   "team": "PIT",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "9490": {
   "name": "Tyler Scott",
@@ -5515,17 +5536,17 @@
   "status": "Active",
   "injury": null
  },
+ "5113": {
+  "name": "Cedrick Wilson Jr.",
+  "pos": "WR",
+  "team": "DET",
+  "status": "Active",
+  "injury": null
+ },
  "11783": {
   "name": "Ryan Flournoy",
   "pos": "WR",
   "team": "DAL",
-  "status": "Active",
-  "injury": null
- },
- "4683": {
-  "name": "Aaron Bailey",
-  "pos": "QB",
-  "team": "BAL",
   "status": "Active",
   "injury": null
  },
@@ -5611,7 +5632,7 @@
   "pos": "WR",
   "team": "MIN",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "DEN": {
   "name": "Denver Broncos",
@@ -5632,7 +5653,7 @@
   "pos": "WR",
   "team": "HOU",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "2307": {
   "name": "Marcus Mariota",
@@ -5653,7 +5674,7 @@
   "pos": "WR",
   "team": "MIA",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "1466": {
   "name": "Travis Kelce",
@@ -5757,8 +5778,8 @@
   "name": "Stephen Carlson",
   "pos": "TE",
   "team": "CHI",
-  "status": "Active",
-  "injury": null
+  "status": "Inactive",
+  "injury": "IR"
  },
  "8210": {
   "name": "Chig Okonkwo",
@@ -5806,6 +5827,13 @@
   "name": "Marquez Valdes-Scantling",
   "pos": "WR",
   "team": "DAL",
+  "status": "Active",
+  "injury": null
+ },
+ "12851": {
+  "name": "Rivaldo Fairweather",
+  "pos": "TE",
+  "team": "CHI",
   "status": "Active",
   "injury": null
  },
@@ -5863,7 +5891,7 @@
   "pos": "RB",
   "team": "GB",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "9753": {
   "name": "Zach Charbonnet",
@@ -5891,7 +5919,7 @@
   "pos": "QB",
   "team": "SF",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "13350": {
   "name": "Joe Fagnano",
@@ -5919,7 +5947,7 @@
   "pos": "TE",
   "team": "LV",
   "status": "Active",
-  "injury": "Questionable"
+  "injury": null
  },
  "12826": {
   "name": "Ulysses Bentley IV",
@@ -6017,7 +6045,7 @@
   "pos": "WR",
   "team": "NO",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "12797": {
   "name": "Ahmani Marshall",
@@ -6045,7 +6073,7 @@
   "pos": "TE",
   "team": "LAC",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "13621": {
   "name": "Dillon Bell",
@@ -6101,7 +6129,7 @@
   "pos": "WR",
   "team": "ATL",
   "status": "Active",
-  "injury": "Out"
+  "injury": "Questionable"
  },
  "11068": {
   "name": "Mitch Tinsley",
@@ -6255,7 +6283,7 @@
   "pos": "WR",
   "team": "IND",
   "status": "Active",
-  "injury": null
+  "injury": "Questionable"
  },
  "6806": {
   "name": "J.K. Dobbins",

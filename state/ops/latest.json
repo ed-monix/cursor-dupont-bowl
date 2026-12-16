@@ -1,22 +1,39 @@
 {
-  "action": "idle",
+  "action": "waivers",
   "window": null,
-  "today": "2026-12-15",
-  "first_kickoff": "2026-12-10",
+  "today": "2026-12-16",
+  "first_kickoff": "2026-12-17",
   "games_today": [],
-  "reason": "2026-12-15: no league op",
-  "week": 14,
+  "reason": "before first kickoff 2026-12-17; waivers still open",
+  "week": 15,
   "season": "2026",
   "done": {
-    "waivers": true,
-    "lineups-early": true,
-    "lineups-main": true,
+    "waivers": false,
+    "lineups-early": false,
+    "lineups-main": false,
     "recap": false
   },
   "wake": {
-    "grok_bots": [],
-    "cursor": [],
-    "also": []
+    "grok_bots": [
+      "coach-taylor",
+      "costanza",
+      "dumbledore",
+      "harry-caray",
+      "kardashian",
+      "leon-black",
+      "maura-higgins",
+      "meyer-walsh",
+      "patricia-moyer",
+      "rinna"
+    ],
+    "cursor": [
+      "your-team",
+      "wifes-team"
+    ],
+    "also": [
+      "scout",
+      "media"
+    ]
   },
   "gate": {
     "received": {},

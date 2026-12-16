@@ -1,12 +1,11 @@
 {
   "bench": [
-    "3257",
-    "5859",
     "5022",
     "11628",
-    "12512"
+    "12512",
+    "12474"
   ],
-  "faab_remaining": 3,
+  "faab_remaining": 1,
   "ir": [],
   "name": "Flint Tropics",
   "starters": {
