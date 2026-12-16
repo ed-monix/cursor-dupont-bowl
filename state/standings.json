@@ -2,88 +2,88 @@
   "season": 2026,
   "teams": {
     "costanza": {
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
-      "points_for": 1124.7,
-      "points_against": 1081.16
+      "points_for": 1226.04,
+      "points_against": 1178.3000000000002
     },
     "maura-higgins": {
-      "wins": 9,
+      "wins": 10,
       "losses": 4,
       "ties": 0,
-      "points_for": 1448.28,
-      "points_against": 1212.6000000000001
+      "points_for": 1601.16,
+      "points_against": 1294.8600000000001
     },
     "leon-black": {
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
-      "points_for": 1396.08,
-      "points_against": 1288.48
+      "points_for": 1516.96,
+      "points_against": 1382.3400000000001
     },
     "dumbledore": {
-      "wins": 5,
+      "wins": 6,
       "losses": 8,
       "ties": 0,
-      "points_for": 1266.6999999999998,
-      "points_against": 1313.36
+      "points_for": 1360.4599999999998,
+      "points_against": 1401.34
     },
     "rinna": {
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1165.02,
-      "points_against": 1200.62
+      "points_for": 1230.96,
+      "points_against": 1268.6799999999998
     },
     "coach-taylor": {
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "points_for": 1000.6399999999999,
-      "points_against": 1180.66
+      "points_for": 1097.78,
+      "points_against": 1282.0
     },
     "meyer-walsh": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
-      "points_for": 1244.8600000000001,
-      "points_against": 1206.46
+      "points_for": 1394.8000000000002,
+      "points_against": 1315.54
     },
     "your-team": {
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "points_for": 1126.46,
-      "points_against": 1358.1399999999999
+      "points_for": 1214.44,
+      "points_against": 1451.8999999999999
     },
     "harry-caray": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "points_for": 1312.6000000000001,
-      "points_against": 1258.46
+      "points_for": 1421.68,
+      "points_against": 1408.4
     },
     "patricia-moyer": {
       "wins": 10,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "points_for": 1569.1200000000003,
-      "points_against": 1167.92
+      "points_for": 1651.3800000000003,
+      "points_against": 1320.8000000000002
     },
     "wifes-team": {
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0,
-      "points_for": 1022.4599999999998,
-      "points_against": 1230.88
+      "points_for": 1090.5199999999998,
+      "points_against": 1296.8200000000002
     },
     "kardashian": {
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "points_for": 1185.74,
-      "points_against": 1363.92
+      "points_for": 1279.6,
+      "points_against": 1484.8000000000002
     }
   },
   "official_weeks": [
@@ -99,6 +99,7 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ]
 }
