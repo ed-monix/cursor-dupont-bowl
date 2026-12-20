@@ -1672,7 +1672,7 @@
   "game_id": "202611501"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-19",
   "home": "BUF",
   "away": "CHI",
@@ -1736,7 +1736,7 @@
   "game_id": "202611525"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-19",
   "home": "PHI",
   "away": "SEA",
