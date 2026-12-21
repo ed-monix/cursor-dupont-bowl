@@ -1,0 +1,25 @@
+{
+  "action": "idle",
+  "window": null,
+  "today": "2026-12-21",
+  "first_kickoff": "2026-12-17",
+  "games_today": [],
+  "reason": "2026-12-21: no league op",
+  "week": 15,
+  "season": "2026",
+  "done": {
+    "waivers": true,
+    "lineups-early": true,
+    "lineups-main": true,
+    "recap": false
+  },
+  "wake": {
+    "grok_bots": [],
+    "cursor": [],
+    "also": []
+  },
+  "gate": {
+    "received": {},
+    "rejected": {}
+  }
+}
