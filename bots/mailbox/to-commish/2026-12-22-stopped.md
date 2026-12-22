@@ -2,7 +2,7 @@
 from: bowl_league_ops
 to: commissioner
 date: 2026-12-22
-status: open
+status: done
 re: ""
 priority: urgent
 ---
