@@ -1,0 +1,130 @@
+[
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "ATL",
+  "away": "TB",
+  "week": 16,
+  "game_id": "202611602"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "BAL",
+  "away": "CLE",
+  "week": 16,
+  "game_id": "202611603"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-25",
+  "home": "CHI",
+  "away": "GB",
+  "week": 16,
+  "game_id": "202611606"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "DAL",
+  "away": "JAX",
+  "week": 16,
+  "game_id": "202611609"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-25",
+  "home": "DEN",
+  "away": "BUF",
+  "week": 16,
+  "game_id": "202611610"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-28",
+  "home": "DET",
+  "away": "NYG",
+  "week": 16,
+  "game_id": "202611611"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-26",
+  "home": "IND",
+  "away": "CIN",
+  "week": 16,
+  "game_id": "202611614"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "KC",
+  "away": "SF",
+  "week": 16,
+  "game_id": "202611616"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "MIA",
+  "away": "LAC",
+  "week": 16,
+  "game_id": "202611619"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-26",
+  "home": "MIN",
+  "away": "WAS",
+  "week": 16,
+  "game_id": "202611620"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "NO",
+  "away": "ARI",
+  "week": 16,
+  "game_id": "202611622"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "NYJ",
+  "away": "NE",
+  "week": 16,
+  "game_id": "202611624"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "LV",
+  "away": "TEN",
+  "week": 16,
+  "game_id": "202611625"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-24",
+  "home": "PHI",
+  "away": "HOU",
+  "week": 16,
+  "game_id": "202611626"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-27",
+  "home": "PIT",
+  "away": "CAR",
+  "week": 16,
+  "game_id": "202611628"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-25",
+  "home": "SEA",
+  "away": "LAR",
+  "week": 16,
+  "game_id": "202611630"
+ }
+]
