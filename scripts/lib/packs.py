@@ -28,6 +28,11 @@ _SCRIPTS = Path(__file__).resolve().parent.parent
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 from gm_dossier import build_dossier  # noqa: E402
+from playoff_bracket import (  # noqa: E402
+    is_placeholder,
+    load_matchups_by_week,
+    resolve_week,
+)
 import free_agents  # noqa: E402
 
 # Waiver-wire diet: 693 raw FAs is ~132K; GMs pick from the head of each pos.
@@ -92,12 +97,41 @@ def trim_free_agents(free_agents: dict, per_pos: int = FA_PER_POS) -> dict:
     return trimmed
 
 
-def _next_opponent(schedule: dict, slug: str, week: int) -> Optional[str]:
+def _week_pairs(root: Path, schedule: dict, week: int, season: str = "2026") -> list:
+    """Schedule pairs for `week`, with playoff placeholders resolved to slugs."""
     week_key = str(week)
-    pairs = []
     regular = (schedule or {}).get("regular_season") or {}
     playoffs = (schedule or {}).get("playoffs") or {}
     pairs = regular.get(week_key) or playoffs.get(week_key) or []
+    if week < 15:
+        return pairs
+    needs_resolve = any(
+        isinstance(pair, (list, tuple))
+        and len(pair) >= 2
+        and (is_placeholder(str(pair[0])) or is_placeholder(str(pair[1])))
+        for pair in pairs
+    )
+    if not needs_resolve:
+        return pairs
+    standings = _read_json(root / "state" / "standings.json", {})
+    matchups_by_week = load_matchups_by_week(root, int(season) if str(season).isdigit() else 2026)
+    return resolve_week(schedule, standings, week, matchups_by_week)
+
+
+def _next_opponent(
+    schedule: dict,
+    slug: str,
+    week: int,
+    root: Optional[Path] = None,
+    season: str = "2026",
+) -> Optional[str]:
+    if root is not None:
+        pairs = _week_pairs(root, schedule, week, season)
+    else:
+        week_key = str(week)
+        regular = (schedule or {}).get("regular_season") or {}
+        playoffs = (schedule or {}).get("playoffs") or {}
+        pairs = regular.get(week_key) or playoffs.get(week_key) or []
     for pair in pairs:
         if not isinstance(pair, (list, tuple)) or len(pair) < 2:
             continue
@@ -266,11 +300,7 @@ def build_public_pack(root: Union[str, Path], week: int, season: str = "2026") -
                 for slug, rec in ((standings.get("teams") or {}).items())
             },
         },
-        "fantasy_matchups": (
-            ((schedule.get("regular_season") or {}).get(str(week)))
-            or ((schedule.get("playoffs") or {}).get(str(week)))
-            or []
-        ),
+        "fantasy_matchups": _week_pairs(root, schedule, week, season),
         "rules": {
             "do_not_read": [
                 "state/players.json",
@@ -328,7 +358,13 @@ def build_private_pack(
     # Re-load full board for annotation (compact board dropped ir; annotate from file)
     full_board = _read_json(root / "state" / "league-board.json", {})
     mine = _annotate_side(full_board.get(slug) or board.get(slug) or {}, by_team)
-    opponent = _next_opponent(_read_json(root / "state" / "schedule.json", {}), slug, week)
+    opponent = _next_opponent(
+        _read_json(root / "state" / "schedule.json", {}),
+        slug,
+        week,
+        root=root,
+        season=season,
+    )
     opp_side = None
     if opponent:
         opp_side = _annotate_side(full_board.get(opponent) or board.get(opponent) or {}, by_team)

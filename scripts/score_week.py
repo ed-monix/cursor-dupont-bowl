@@ -16,6 +16,12 @@ from pathlib import Path
 from typing import Optional
 
 from lib.scoring import score_lineup
+from playoff_bracket import (
+    UnresolvedPlayoffError,
+    is_placeholder,
+    resolve_week,
+    write_playoffs_json,
+)
 
 
 def score_matchup(
@@ -153,7 +159,10 @@ def fold_if_not_official(standings: dict, matchups: list[dict], week: int, seaso
         standings["official_weeks"] = []
 
     if week not in standings["official_weeks"]:
-        standings = fold_week_into_standings(standings, matchups, week)
+        # Playoff weeks 15-17 do not change regular-season W-L-T / PF / PA.
+        # Only mark the week official; bracket advancement lives in playoffs.json.
+        if week < 15:
+            standings = fold_week_into_standings(standings, matchups, week)
 
     standings = mark_week_official(standings, week, season)
     return standings
@@ -167,15 +176,14 @@ def load_schedule(schedule_path: Path, week: int) -> list:
      "playoffs": {"15": [...], "16": [...], "17": [...]}}
 
     For regular season weeks (1-14), returns matchups from regular_season.
-    For playoff weeks (15-17), returns matchups from playoffs, filtering out
-    any unresolved placeholders (e.g., "seed_3", "winner_15_1") that reference
-    games not yet played. Returns only pairs where both entries are real team
-    slugs with rosters.
+    For playoff weeks (15-17), resolves seed_* / winner_* placeholders to
+    team slugs via playoff_bracket.py. Raises if a placeholder cannot be
+    resolved yet (never silently returns 0 matchups).
 
     Also handles old flat shape (back-compat): {"weeks": {"1": [...], ...}}
 
     Raises FileNotFoundError if schedule not found; ValueError if week not
-    found or has no resolvable matchups.
+    found or a playoff placeholder cannot be resolved.
     """
     with open(schedule_path) as f:
         schedule = json.load(f)
@@ -197,15 +205,29 @@ def load_schedule(schedule_path: Path, week: int) -> list:
 
     matchups = source[week_key]
 
-    # For playoffs, filter out unresolved placeholders (they'll be filled
-    # after standings finalize, but during live scoring they can be skipped).
     if week >= 15:
-        matchups = [
-            pair
-            for pair in matchups
-            if not (pair[0].startswith("seed_") or pair[0].startswith("winner_"))
-            and not (pair[1].startswith("seed_") or pair[1].startswith("winner_"))
-        ]
+        state_dir = schedule_path.parent
+        standings_path = state_dir / "standings.json"
+        standings = load_standings(standings_path)
+        matchups_by_week = {}
+        weeks_dir = state_dir / "weeks"
+        season = standings.get("season") or 2026
+        for playoff_week in (15, 16, 17):
+            matchups_file = weeks_dir / f"{season}-w{playoff_week:02d}" / "matchups.json"
+            if matchups_file.exists():
+                with open(matchups_file) as mf:
+                    payload = json.load(mf)
+                matchups_by_week[playoff_week] = payload.get("matchups") or []
+        matchups = resolve_week(schedule, standings, week, matchups_by_week)
+        if not matchups:
+            raise UnresolvedPlayoffError(
+                f"week {week} resolved to 0 matchups; refusing to score"
+            )
+        for home, away in matchups:
+            if is_placeholder(home) or is_placeholder(away):
+                raise UnresolvedPlayoffError(
+                    f"week {week} still unresolved: {home} vs {away}"
+                )
 
     return matchups
 
@@ -342,12 +364,23 @@ def main():
                 standings["season"] = season
             standings = fold_if_not_official(standings, scored_matchups, week, season)
             save_standings(standings_path, standings)
+            if week >= 15:
+                write_playoffs_json(repo_root, season)
 
         print(f"Scored week {week} ({len(scored_matchups)} matchups)")
         if args.final:
-            print(f"Updated standings and marked week {week} official")
+            if week >= 15:
+                print(
+                    f"Marked playoff week {week} official; "
+                    "regular-season standings unchanged"
+                )
+            else:
+                print(f"Updated standings and marked week {week} official")
 
     except FileNotFoundError as e:
+        print(f"error: {e}", file=sys.stderr)
+        sys.exit(1)
+    except UnresolvedPlayoffError as e:
         print(f"error: {e}", file=sys.stderr)
         sys.exit(1)
     except ValueError as e:

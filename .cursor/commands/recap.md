@@ -17,9 +17,12 @@ python scripts/score_week.py --week <WW> --final
 ```
 
 `score_week --final` scores every matchup from the frozen lineups + official
-stats, writes `state/weeks/2026-w<WW>/matchups.json`, updates
-`state/standings.json` (record, PF, PA), and marks the week official
-(idempotent — safe to re-run). Never hand-compute a score.
+stats, writes `state/weeks/2026-w<WW>/matchups.json`, and marks the week
+official (idempotent — safe to re-run). Regular-season weeks also update
+`state/standings.json` (record, PF, PA). Playoff weeks 15-17 resolve
+`seed_*` / `winner_*` placeholders, write `state/playoffs.json`, add the
+week to `official_weeks`, and leave regular-season W-L-T / PF / PA
+unchanged. Never hand-compute a score.
 
 ## 2. Reconcile live-vs-final drift
 
@@ -71,9 +74,9 @@ week's owner notes — it closes the loop.
 ## 4. Commit (exactly one)
 
 Stage `state/standings.json`, the week's `matchups.json`, `recap.md` and
-`stats.json`; ONE commit: `week <WW>: recap`. The stats belong in it: step 1
-re-syncs them and step 2 scores the week from them, so they are the evidence
-for the official result.
+`stats.json`; on playoff weeks also stage `state/playoffs.json`. ONE commit:
+`week <WW>: recap`. The stats belong in it: step 1 re-syncs them and step 2
+scores the week from them, so they are the evidence for the official result.
 
 ## 5. Refresh the shared board (after the commit)
 
