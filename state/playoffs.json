@@ -1,0 +1,121 @@
+{
+  "season": 2026,
+  "seeds": [
+    {
+      "seed": 1,
+      "slug": "costanza",
+      "wins": 11,
+      "losses": 3,
+      "ties": 0,
+      "points_for": 1226.04
+    },
+    {
+      "seed": 2,
+      "slug": "patricia-moyer",
+      "wins": 10,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1651.3800000000003
+    },
+    {
+      "seed": 3,
+      "slug": "maura-higgins",
+      "wins": 10,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1601.16
+    },
+    {
+      "seed": 4,
+      "slug": "leon-black",
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1516.96
+    },
+    {
+      "seed": 5,
+      "slug": "harry-caray",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1421.68
+    },
+    {
+      "seed": 6,
+      "slug": "meyer-walsh",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1394.8000000000002
+    }
+  ],
+  "seed_slugs": [
+    "costanza",
+    "patricia-moyer",
+    "maura-higgins",
+    "leon-black",
+    "harry-caray",
+    "meyer-walsh"
+  ],
+  "weeks": {
+    "15": {
+      "resolved": [
+        [
+          "maura-higgins",
+          "meyer-walsh"
+        ],
+        [
+          "leon-black",
+          "harry-caray"
+        ]
+      ],
+      "placeholders": [
+        [
+          "seed_3",
+          "seed_6"
+        ],
+        [
+          "seed_4",
+          "seed_5"
+        ]
+      ]
+    },
+    "16": {
+      "resolved": [
+        [
+          "costanza",
+          "leon-black"
+        ],
+        [
+          "patricia-moyer",
+          "meyer-walsh"
+        ]
+      ],
+      "placeholders": [
+        [
+          "seed_1",
+          "winner_15_2"
+        ],
+        [
+          "seed_2",
+          "winner_15_1"
+        ]
+      ]
+    },
+    "17": {
+      "resolved": null,
+      "placeholders": [
+        [
+          "winner_16_1",
+          "winner_16_2"
+        ]
+      ]
+    }
+  },
+  "winners": {
+    "winner_15_1": "meyer-walsh",
+    "winner_15_2": "leon-black"
+  },
+  "tiebreak": "exact playoff ties advance the higher (numerically lower) seed"
+}
