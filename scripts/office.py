@@ -616,6 +616,7 @@ def commit_paths(stage: str, root: pathlib.Path, season: str, week: int,
             # uncommitted means the evidence for the official result is not in
             # the repo, and the dirty tree blocks the rebase the push needs.
             f"{wdir}/stats.json",
+            "state/playoffs.json",
         ]
     raise OfficeError(f"unknown stage {stage!r}")
 

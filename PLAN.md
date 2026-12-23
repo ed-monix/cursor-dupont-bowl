@@ -61,7 +61,8 @@ Sleeper's standard format:
   (`state/schedule.json`); each team plays divisional-style round robin, then
   repeats — build agent implements any standard 12-team/14-week generator.
 - **Tiebreakers:** standings by record → total points for. Weekly matchup ties
-  stand as ties.
+  stand as ties. Playoff advancement on an exact score tie: the higher
+  (numerically lower) seed advances (owner ruling 2026-12-23).
 
 ## 3. Teams and the GM file contract
 
@@ -237,7 +238,16 @@ validate agent output.
   "14": ...}, playoffs: {"15": [...], "16": ..., "17": ...}}` (playoff pairings by
   seed placeholder). Generated at draft.
 - `state/standings.json` — `{season, official_weeks: [int,...], teams: {slug:
-  {wins, losses, ties, points_for, points_against}}}`.
+  {wins, losses, ties, points_for, points_against}}}`. Regular-season record
+  only (weeks 1-14). Playoff weeks 15-17 may be added to `official_weeks` but
+  do not change wins, losses, ties, points_for, or points_against.
+- `state/playoffs.json` — resolved bracket snapshot written by
+  `scripts/playoff_bracket.py` / `score_week.py --final` on playoff weeks:
+  `{season, seeds: [{seed, slug, wins, losses, ties, points_for},...],
+  seed_slugs: [slug,...], weeks: {"15"|"16"|"17": {resolved: [[home,away],...]
+  | null, placeholders: [...]}}, winners: {winner_W_N: slug, ...}, tiebreak}`.
+  Seeds from official weeks 1-14 standings (record, then points for).
+  `schedule.json` keeps its `seed_*` / `winner_*` placeholders.
 - `state/transactions.jsonl` — append-only; one object per applied action,
   conforming to `docs/schemas/transaction-entry.json`: `{timestamp, team, action
   ∈ [add,drop,waiver_claim,trade], players: [id,...], bid: int|null, reasoning,

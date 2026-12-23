@@ -403,10 +403,9 @@ def test_render_html_playoff_bracket_guards_seed_placeholders(scoring, players):
     }
 
     week = 15
-    board = scoreboard.build_scoreboard_data(schedule, rosters, stats, players, scoring, week)
-
-    # Both matchups should be skipped (contain seed placeholders).
-    assert len(board["matchups"]) == 0
+    from playoff_bracket import UnresolvedPlayoffError
+    with pytest.raises(UnresolvedPlayoffError):
+        scoreboard.build_scoreboard_data(schedule, rosters, stats, players, scoring, week)
 
 
 def test_player_line_html_with_name_pos_team(schedule, rosters, stats, players, scoring):

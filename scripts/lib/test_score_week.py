@@ -557,14 +557,12 @@ def test_load_schedule_with_schedule_gen():
                 assert home in team_slugs, f"Week {week}: {home} not a real team slug"
                 assert away in team_slugs, f"Week {week}: {away} not a real team slug"
 
-        # Test playoff weeks (should filter out unresolved placeholders)
-        # Weeks 15-17 have placeholders like "seed_3", "winner_15_1" which should be skipped
+        # Playoff weeks have placeholders; without standings they must fail
+        # loudly rather than silently scoring 0 matchups.
+        from playoff_bracket import UnresolvedPlayoffError
         for week in range(15, 18):
-            matchups = load_schedule(temp_path, week)
-            # Playoff template has 2, 2, 1 matchups respectively, but with placeholders
-            # Our filter should return empty list or only resolved pairs
-            # Since no games have been played, all are placeholders -> empty
-            assert len(matchups) == 0, f"Week {week} should have 0 resolvable matchups (all placeholders)"
+            with pytest.raises((UnresolvedPlayoffError, ValueError, FileNotFoundError)):
+                load_schedule(temp_path, week)
 
     finally:
         temp_path.unlink()

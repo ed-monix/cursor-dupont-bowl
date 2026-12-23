@@ -24,6 +24,11 @@ sys.path.insert(0, str(ROOT / "scripts" / "lib"))
 
 import scoreboard  # noqa: E402  (reused: build_scoreboard_data, _stat_summary)
 import forum  # noqa: E402  (reused: read_thread)
+from playoff_bracket import (  # noqa: E402
+    load_matchups_by_week,
+    resolved_schedule,
+    try_resolve_week,
+)
 
 TEMPLATE = ROOT / "web" / "viewer.template.html"
 OUT = ROOT / "web" / "viewer.html"
@@ -640,7 +645,8 @@ def _playoff_label(token: str, names: Optional[dict] = None) -> str:
 def viewer_schedule(schedule_json: dict, names: Optional[dict] = None) -> dict:
     """Map state/schedule.json into the viewer's schedule shape: every
     regular-season week's matchups with resolved franchise names, and every
-    playoffs week with its (placeholder, pre-seeding) labels. Pure."""
+    playoffs week with franchise names once placeholders resolve, otherwise
+    the pretty seed/winner labels. Pure."""
     def week_list(section: dict, label_fn) -> list:
         out = []
         for wk in sorted(section.keys(), key=lambda k: int(k)):
@@ -716,6 +722,9 @@ def build_league_data(season: str) -> dict:
     schedule = _load(ROOT / "state" / "schedule.json", {"regular_season": {}, "playoffs": {}})
     standings_json = _load(ROOT / "state" / "standings.json", {"teams": {}, "official_weeks": []})
     official = set(standings_json.get("official_weeks", []))
+    season_int = int(season) if str(season).isdigit() else 2026
+    matchups_by_week = load_matchups_by_week(ROOT, season_int)
+    display_schedule = resolved_schedule(ROOT, season_int)
 
     # A week belongs in the viewer as soon as there's anything to show for
     # it — stats (scores), or Feed content (tabloid/forum/recap) that exists
@@ -763,22 +772,34 @@ def build_league_data(season: str) -> dict:
         is_final = w in official
         stats = _load(ROOT / "state" / "weeks" / f"{season}-w{w:02d}" / "stats.json", {})
         rosters = _rosters_for_week(season, w)
-        board = scoreboard.build_scoreboard_data(schedule, rosters, stats, players, scoring, w)
+        week_schedule = schedule
+        if w >= 15:
+            resolved = try_resolve_week(schedule, standings_json, w, matchups_by_week)
+            if resolved is None:
+                week_schedule = None
+            else:
+                week_schedule = json.loads(json.dumps(schedule))
+                week_schedule.setdefault("playoffs", {})[str(w)] = resolved
         matchups = []
-        for m in board["matchups"]:
-            h, a = m["home_team"]["slug"], m["away_team"]["slug"]
-            if is_final:  # fold BEFORE reading record so finals show through-week
-                ht, at = m["home_team"]["total"], m["away_team"]["total"]
-                if ht > at:
-                    rec.setdefault(h, {"w": 0, "l": 0, "t": 0})["w"] += 1
-                    rec.setdefault(a, {"w": 0, "l": 0, "t": 0})["l"] += 1
-                elif at > ht:
-                    rec.setdefault(a, {"w": 0, "l": 0, "t": 0})["w"] += 1
-                    rec.setdefault(h, {"w": 0, "l": 0, "t": 0})["l"] += 1
-                else:
-                    rec.setdefault(h, {"w": 0, "l": 0, "t": 0})["t"] += 1
-                    rec.setdefault(a, {"w": 0, "l": 0, "t": 0})["t"] += 1
-            matchups.append(viewer_matchup(m, players, {h: recstr(h), a: recstr(a)}, names, gms))
+        if week_schedule is not None:
+            board = scoreboard.build_scoreboard_data(
+                week_schedule, rosters, stats, players, scoring, w
+            )
+            for m in board["matchups"]:
+                h, a = m["home_team"]["slug"], m["away_team"]["slug"]
+                # Playoff weeks do not change regular-season W-L-T.
+                if is_final and w < 15:
+                    ht, at = m["home_team"]["total"], m["away_team"]["total"]
+                    if ht > at:
+                        rec.setdefault(h, {"w": 0, "l": 0, "t": 0})["w"] += 1
+                        rec.setdefault(a, {"w": 0, "l": 0, "t": 0})["l"] += 1
+                    elif at > ht:
+                        rec.setdefault(a, {"w": 0, "l": 0, "t": 0})["w"] += 1
+                        rec.setdefault(h, {"w": 0, "l": 0, "t": 0})["l"] += 1
+                    else:
+                        rec.setdefault(h, {"w": 0, "l": 0, "t": 0})["t"] += 1
+                        rec.setdefault(a, {"w": 0, "l": 0, "t": 0})["t"] += 1
+                matchups.append(viewer_matchup(m, players, {h: recstr(h), a: recstr(a)}, names, gms))
 
         # Load feed (tabloid, forum, recap)
         feed = _load_feed(season, w, names, players)
@@ -794,7 +815,7 @@ def build_league_data(season: str) -> dict:
     guide = _load_guide(season, names, gms)
     draft = _load_draft(season, names, gms)
     rosters = _load_rosters(players, names, gms)
-    schedule_view = viewer_schedule(schedule, names)
+    schedule_view = viewer_schedule(display_schedule, names)
 
     office = _load_office()
     return {

@@ -39,6 +39,12 @@ from urllib.request import urlopen
 import sys
 sys.path.insert(0, str(Path(__file__).parent))
 from lib.scoring import score_lineup
+from playoff_bracket import (
+    UnresolvedPlayoffError,
+    is_placeholder,
+    load_matchups_by_week,
+    schedule_with_resolved_week,
+)
 
 # Configuration.
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -185,9 +191,12 @@ def build_scoreboard_data(
     week_matchups = schedule.get(schedule_key, {}).get(str(week), [])
 
     for matchup_id, (home_slug, away_slug) in enumerate(week_matchups, start=1):
-        # Guard: if a playoff seed hasn't been set yet (e.g. "seed_3"), skip it.
-        if home_slug.startswith("seed_") or away_slug.startswith("seed_"):
-            continue
+        # Placeholders must be resolved before scoring. Skipping them used to
+        # produce a silent 0-matchup board.
+        if is_placeholder(home_slug) or is_placeholder(away_slug):
+            raise UnresolvedPlayoffError(
+                f"week {week} playoff pair is unresolved: {home_slug} vs {away_slug}"
+            )
 
         home_roster = rosters_dict.get(home_slug, {})
         away_roster = rosters_dict.get(away_slug, {})
@@ -558,6 +567,12 @@ def poll_loop(season: int, week: int) -> None:
     """
     # Load schedule and rosters once at startup.
     schedule = load_json(REPO_ROOT / "state" / "schedule.json", {"regular_season": {}})
+    if week >= 15:
+        standings = load_json(REPO_ROOT / "state" / "standings.json", {})
+        matchups_by_week = load_matchups_by_week(REPO_ROOT)
+        schedule = schedule_with_resolved_week(
+            schedule, standings, week, matchups_by_week
+        )
     schedule_key = "playoffs" if week >= 15 else "regular_season"
     week_matchups = schedule.get(schedule_key, {}).get(str(week), [])
 
