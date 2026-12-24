@@ -1,13 +1,13 @@
 {
   "bench": [
-    "3271",
     "5045",
     "5012",
     "13269",
     "7021",
-    "7543"
+    "7543",
+    "13670"
   ],
-  "faab_remaining": 7,
+  "faab_remaining": 2,
   "ir": [],
   "name": "Clear Eyes Full Hearts",
   "starters": {
