@@ -1,10 +1,83 @@
 {
-  "action": "idle",
-  "window": null,
-  "today": "2026-12-26",
+  "action": "lineups-main",
+  "window": "main",
+  "today": "2026-12-27",
   "first_kickoff": "2026-12-24",
-  "games_today": [],
-  "reason": "2026-12-26: no league op",
+  "games_today": [
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "ATL",
+      "away": "TB",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "BAL",
+      "away": "CLE",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "DAL",
+      "away": "JAX",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "KC",
+      "away": "SF",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "LV",
+      "away": "TEN",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "MIA",
+      "away": "LAC",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "NO",
+      "away": "ARI",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "NYJ",
+      "away": "NE",
+      "week": 16,
+      "window": "main"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "pre_game",
+      "home": "PIT",
+      "away": "CAR",
+      "week": 16,
+      "window": "main"
+    }
+  ],
+  "reason": "gameday 2026-12-27 window main; pending kickoffs",
   "week": 16,
   "season": "2026",
   "done": {
@@ -14,8 +87,22 @@
     "recap": false
   },
   "wake": {
-    "grok_bots": [],
-    "cursor": [],
+    "grok_bots": [
+      "coach-taylor",
+      "costanza",
+      "dumbledore",
+      "harry-caray",
+      "kardashian",
+      "leon-black",
+      "maura-higgins",
+      "meyer-walsh",
+      "patricia-moyer",
+      "rinna"
+    ],
+    "cursor": [
+      "your-team",
+      "wifes-team"
+    ],
     "also": []
   },
   "gate": {

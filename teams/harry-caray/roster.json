@@ -2,17 +2,17 @@
   "bench": [
     "5872",
     "3214",
-    "5844",
     "TB",
     "5892",
-    "5947"
+    "5947",
+    "9509"
   ],
   "faab_remaining": 0,
   "ir": [],
   "name": "Holy Cow Backfield!",
   "starters": {
     "DEF": "BAL",
-    "FLEX": "9509",
+    "FLEX": "5844",
     "K": "1945",
     "QB": "6804",
     "RB1": "6790",

@@ -6,7 +6,7 @@
     "name": "Los Angeles Chargers",
     "pos": "DEF",
     "nfl": "LAC",
-    "proj_pts": 7.23,
+    "proj_pts": 7.26,
     "status": null,
     "injury": null
    },
@@ -15,7 +15,7 @@
     "name": "Blake Corum",
     "pos": "RB",
     "nfl": "LAR",
-    "proj_pts": 13.0,
+    "proj_pts": 12.96,
     "status": "Active",
     "injury": null
    },
@@ -24,7 +24,7 @@
     "name": "Evan McPherson",
     "pos": "K",
     "nfl": "CIN",
-    "proj_pts": 10.59,
+    "proj_pts": 10.79,
     "status": "Active",
     "injury": null
    },
@@ -33,7 +33,7 @@
     "name": "Kirk Cousins",
     "pos": "QB",
     "nfl": "MIN",
-    "proj_pts": 18.11,
+    "proj_pts": 17.91,
     "status": "Active",
     "injury": null
    },
@@ -42,16 +42,16 @@
     "name": "Omarion Hampton",
     "pos": "RB",
     "nfl": "LAC",
-    "proj_pts": 12.21,
+    "proj_pts": 12.03,
     "status": "Active",
     "injury": null
    },
    "RB2": {
-    "id": "12533",
-    "name": "Jacory Croskey-Merritt",
+    "id": "7543",
+    "name": "Travis Etienne Jr.",
     "pos": "RB",
-    "nfl": "WAS",
-    "proj_pts": 8.09,
+    "nfl": "NO",
+    "proj_pts": 11.67,
     "status": "Active",
     "injury": null
    },
@@ -60,7 +60,7 @@
     "name": "Dalton Schultz",
     "pos": "TE",
     "nfl": "HOU",
-    "proj_pts": 5.01,
+    "proj_pts": 5.12,
     "status": "Active",
     "injury": null
    },
@@ -69,7 +69,7 @@
     "name": "Amon-Ra St. Brown",
     "pos": "WR",
     "nfl": "DET",
-    "proj_pts": 15.35,
+    "proj_pts": 15.13,
     "status": "Active",
     "injury": "Questionable"
    },
@@ -78,7 +78,7 @@
     "name": "Keenan Allen",
     "pos": "WR",
     "nfl": "SF",
-    "proj_pts": 7.45,
+    "proj_pts": 9.37,
     "status": "Active",
     "injury": null
    }
@@ -89,7 +89,7 @@
     "name": "Courtland Sutton",
     "pos": "WR",
     "nfl": "DEN",
-    "proj_pts": 3.38,
+    "proj_pts": 3.41,
     "status": "Active",
     "injury": null
    },
@@ -98,7 +98,7 @@
     "name": "Mark Andrews",
     "pos": "TE",
     "nfl": "BAL",
-    "proj_pts": 5.33,
+    "proj_pts": 5.38,
     "status": "Active",
     "injury": null
    },
@@ -107,7 +107,7 @@
     "name": "Fernando Mendoza",
     "pos": "QB",
     "nfl": "LV",
-    "proj_pts": 19.33,
+    "proj_pts": 19.15,
     "status": "Active",
     "injury": null
    },
@@ -116,16 +116,7 @@
     "name": "Rico Dowdle",
     "pos": "RB",
     "nfl": "PIT",
-    "proj_pts": 10.01,
-    "status": "Active",
-    "injury": null
-   },
-   {
-    "id": "7543",
-    "name": "Travis Etienne Jr.",
-    "pos": "RB",
-    "nfl": "NO",
-    "proj_pts": 11.61,
+    "proj_pts": 10.17,
     "status": "Active",
     "injury": null
    },
@@ -134,7 +125,16 @@
     "name": "Harrison Wallace III",
     "pos": "WR",
     "nfl": "ARI",
-    "proj_pts": 9.55,
+    "proj_pts": 9.53,
+    "status": "Active",
+    "injury": null
+   },
+   {
+    "id": "12533",
+    "name": "Jacory Croskey-Merritt",
+    "pos": "RB",
+    "nfl": "WAS",
+    "proj_pts": 8.04,
     "status": "Active",
     "injury": null
    }
@@ -149,25 +149,25 @@
     "name": "Chicago Bears",
     "pos": "DEF",
     "nfl": "CHI",
-    "proj_pts": 5.89,
+    "proj_pts": 5.83,
     "status": null,
     "injury": null
    },
    "FLEX": {
-    "id": "8112",
-    "name": "Drake London",
-    "pos": "WR",
-    "nfl": "ATL",
-    "proj_pts": 12.14,
+    "id": "8150",
+    "name": "Kyren Williams",
+    "pos": "RB",
+    "nfl": "LAR",
+    "proj_pts": 7.71,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "K": {
     "id": "6650",
     "name": "Chase McLaughlin",
     "pos": "K",
     "nfl": "TB",
-    "proj_pts": 9.01,
+    "proj_pts": 8.94,
     "status": "Active",
     "injury": null
    },
@@ -181,20 +181,20 @@
     "injury": null
    },
    "RB1": {
-    "id": "7611",
-    "name": "Rhamondre Stevenson",
+    "id": "9506",
+    "name": "Sean Tucker",
     "pos": "RB",
-    "nfl": "NE",
-    "proj_pts": 13.47,
+    "nfl": "TB",
+    "proj_pts": 16.29,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "RB2": {
     "id": "8408",
     "name": "Jordan Mason",
     "pos": "RB",
     "nfl": "MIN",
-    "proj_pts": 8.47,
+    "proj_pts": 8.49,
     "status": "Active",
     "injury": null
    },
@@ -203,7 +203,7 @@
     "name": "Cade Otton",
     "pos": "TE",
     "nfl": "TB",
-    "proj_pts": 5.29,
+    "proj_pts": 5.19,
     "status": "Active",
     "injury": null
    },
@@ -212,7 +212,7 @@
     "name": "Nico Collins",
     "pos": "WR",
     "nfl": "HOU",
-    "proj_pts": 10.38,
+    "proj_pts": 10.85,
     "status": "Active",
     "injury": null
    },
@@ -221,27 +221,18 @@
     "name": "DJ Moore",
     "pos": "WR",
     "nfl": "BUF",
-    "proj_pts": 11.85,
+    "proj_pts": 11.99,
     "status": "Active",
-    "injury": null
+    "injury": "Questionable"
    }
   },
   "bench": [
-   {
-    "id": "8150",
-    "name": "Kyren Williams",
-    "pos": "RB",
-    "nfl": "LAR",
-    "proj_pts": 7.85,
-    "status": "Active",
-    "injury": null
-   },
    {
     "id": "6797",
     "name": "Justin Herbert",
     "pos": "QB",
     "nfl": "LAC",
-    "proj_pts": 18.41,
+    "proj_pts": 18.37,
     "status": "Active",
     "injury": null
    },
@@ -259,7 +250,7 @@
     "name": "Emmett Johnson",
     "pos": "RB",
     "nfl": "KC",
-    "proj_pts": 5.21,
+    "proj_pts": 5.29,
     "status": "Active",
     "injury": null
    },
@@ -268,18 +259,27 @@
     "name": "Baker Mayfield",
     "pos": "QB",
     "nfl": "TB",
-    "proj_pts": 15.63,
+    "proj_pts": 15.28,
     "status": "Active",
     "injury": null
    },
    {
-    "id": "9506",
-    "name": "Sean Tucker",
-    "pos": "RB",
-    "nfl": "TB",
-    "proj_pts": 16.41,
+    "id": "8112",
+    "name": "Drake London",
+    "pos": "WR",
+    "nfl": "ATL",
+    "proj_pts": 0.0,
     "status": "Active",
-    "injury": null
+    "injury": "Out"
+   },
+   {
+    "id": "7611",
+    "name": "Rhamondre Stevenson",
+    "pos": "RB",
+    "nfl": "NE",
+    "proj_pts": 13.47,
+    "status": "Active",
+    "injury": "Questionable"
    }
   ],
   "ir": [],
@@ -292,7 +292,7 @@
     "name": "Denver Broncos",
     "pos": "DEF",
     "nfl": "DEN",
-    "proj_pts": 4.42,
+    "proj_pts": 4.43,
     "status": null,
     "injury": null
    },
@@ -310,7 +310,7 @@
     "name": "Jason Myers",
     "pos": "K",
     "nfl": "SEA",
-    "proj_pts": 8.18,
+    "proj_pts": 8.16,
     "status": "Active",
     "injury": null
    },
@@ -319,7 +319,7 @@
     "name": "Jayden Daniels",
     "pos": "QB",
     "nfl": "WAS",
-    "proj_pts": 16.19,
+    "proj_pts": 15.99,
     "status": "Active",
     "injury": null
    },
@@ -328,7 +328,7 @@
     "name": "Jonathan Taylor",
     "pos": "RB",
     "nfl": "IND",
-    "proj_pts": 15.19,
+    "proj_pts": 14.83,
     "status": "Active",
     "injury": null
    },
@@ -337,9 +337,9 @@
     "name": "Chris Rodriguez Jr.",
     "pos": "RB",
     "nfl": "JAX",
-    "proj_pts": 2.56,
+    "proj_pts": 3.36,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "TE": {
     "id": "11603",
@@ -355,7 +355,7 @@
     "name": "Chris Olave",
     "pos": "WR",
     "nfl": "NO",
-    "proj_pts": 12.39,
+    "proj_pts": 12.46,
     "status": "Active",
     "injury": null
    },
@@ -364,7 +364,7 @@
     "name": "Pat Bryant",
     "pos": "WR",
     "nfl": "DEN",
-    "proj_pts": 11.98,
+    "proj_pts": 12.17,
     "status": "Active",
     "injury": null
    }
@@ -375,7 +375,7 @@
     "name": "Jared Goff",
     "pos": "QB",
     "nfl": "DET",
-    "proj_pts": 18.18,
+    "proj_pts": 18.22,
     "status": "Active",
     "injury": null
    },
@@ -393,7 +393,7 @@
     "name": "Spencer Shrader",
     "pos": "K",
     "nfl": "IND",
-    "proj_pts": 9.72,
+    "proj_pts": 9.53,
     "status": "Active",
     "injury": null
    },
@@ -402,7 +402,7 @@
     "name": "Tyler Warren",
     "pos": "TE",
     "nfl": "IND",
-    "proj_pts": 9.23,
+    "proj_pts": 9.27,
     "status": "Active",
     "injury": null
    },
@@ -420,7 +420,7 @@
     "name": "Rashid Shaheed",
     "pos": "WR",
     "nfl": "SEA",
-    "proj_pts": 4.12,
+    "proj_pts": 4.18,
     "status": "Active",
     "injury": null
    }
@@ -435,7 +435,7 @@
     "name": "Baltimore Ravens",
     "pos": "DEF",
     "nfl": "BAL",
-    "proj_pts": 7.17,
+    "proj_pts": 7.26,
     "status": null,
     "injury": null
    },
@@ -444,25 +444,25 @@
     "name": "Bijan Robinson",
     "pos": "RB",
     "nfl": "ATL",
-    "proj_pts": 14.86,
+    "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": "Out"
    },
    "K": {
     "id": "1945",
     "name": "Chris Boswell",
     "pos": "K",
     "nfl": "PIT",
-    "proj_pts": 8.0,
+    "proj_pts": 8.04,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "QB": {
     "id": "6804",
     "name": "Jordan Love",
     "pos": "QB",
     "nfl": "GB",
-    "proj_pts": 19.11,
+    "proj_pts": 19.09,
     "status": "Active",
     "injury": null
    },
@@ -471,7 +471,7 @@
     "name": "D'Andre Swift",
     "pos": "RB",
     "nfl": "CHI",
-    "proj_pts": 12.1,
+    "proj_pts": 12.43,
     "status": "Active",
     "injury": null
    },
@@ -482,14 +482,14 @@
     "nfl": "MIN",
     "proj_pts": 9.79,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "TE": {
     "id": "8131",
     "name": "Isaiah Likely",
     "pos": "TE",
     "nfl": "NYG",
-    "proj_pts": 11.72,
+    "proj_pts": 11.78,
     "status": "Active",
     "injury": null
    },
@@ -498,7 +498,7 @@
     "name": "Zay Flowers",
     "pos": "WR",
     "nfl": "BAL",
-    "proj_pts": 13.17,
+    "proj_pts": 13.36,
     "status": "Active",
     "injury": null
    },
@@ -507,9 +507,9 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "nfl": "WAS",
-    "proj_pts": 9.11,
+    "proj_pts": 9.02,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    }
   },
   "bench": [
@@ -518,16 +518,16 @@
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "nfl": "SF",
-    "proj_pts": 6.48,
+    "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": "Out"
    },
    {
     "id": "3214",
     "name": "Hunter Henry",
     "pos": "TE",
     "nfl": "NE",
-    "proj_pts": 6.82,
+    "proj_pts": 6.81,
     "status": "Active",
     "injury": null
    },
@@ -536,7 +536,7 @@
     "name": "T.J. Hockenson",
     "pos": "TE",
     "nfl": "MIN",
-    "proj_pts": 9.53,
+    "proj_pts": 9.43,
     "status": "Active",
     "injury": null
    },
@@ -545,7 +545,7 @@
     "name": "Tampa Bay Buccaneers",
     "pos": "DEF",
     "nfl": "TB",
-    "proj_pts": 7.31,
+    "proj_pts": 7.23,
     "status": null,
     "injury": null
    },
@@ -587,7 +587,7 @@
     "name": "Ladd McConkey",
     "pos": "WR",
     "nfl": "LAC",
-    "proj_pts": 12.22,
+    "proj_pts": 12.31,
     "status": "Active",
     "injury": null
    },
@@ -605,25 +605,25 @@
     "name": "C.J. Stroud",
     "pos": "QB",
     "nfl": "HOU",
-    "proj_pts": 15.83,
+    "proj_pts": 17.11,
     "status": "Active",
     "injury": null
    },
    "RB1": {
-    "id": "4866",
-    "name": "Saquon Barkley",
+    "id": "12469",
+    "name": "Dylan Sampson",
     "pos": "RB",
-    "nfl": "PHI",
-    "proj_pts": 0.0,
-    "status": "Inactive",
-    "injury": "IR"
+    "nfl": "CLE",
+    "proj_pts": 6.01,
+    "status": "Active",
+    "injury": null
    },
    "RB2": {
     "id": "8132",
     "name": "Tyler Allgeier",
     "pos": "RB",
     "nfl": "ARI",
-    "proj_pts": 8.96,
+    "proj_pts": 8.94,
     "status": "Active",
     "injury": null
    },
@@ -632,7 +632,7 @@
     "name": "George Kittle",
     "pos": "TE",
     "nfl": "SF",
-    "proj_pts": 11.07,
+    "proj_pts": 11.44,
     "status": "Active",
     "injury": null
    },
@@ -641,7 +641,7 @@
     "name": "Justin Jefferson",
     "pos": "WR",
     "nfl": "MIN",
-    "proj_pts": 14.94,
+    "proj_pts": 14.83,
     "status": "Active",
     "injury": null
    },
@@ -650,7 +650,7 @@
     "name": "Tetairoa McMillan",
     "pos": "WR",
     "nfl": "CAR",
-    "proj_pts": 12.55,
+    "proj_pts": 12.45,
     "status": "Active",
     "injury": null
    }
@@ -661,7 +661,7 @@
     "name": "Emeka Egbuka",
     "pos": "WR",
     "nfl": "TB",
-    "proj_pts": 7.66,
+    "proj_pts": 7.49,
     "status": "Active",
     "injury": null
    },
@@ -670,7 +670,7 @@
     "name": "Cooper Kupp",
     "pos": "WR",
     "nfl": "SEA",
-    "proj_pts": 4.95,
+    "proj_pts": 5.46,
     "status": "Active",
     "injury": null
    },
@@ -688,7 +688,7 @@
     "name": "Shedeur Sanders",
     "pos": "QB",
     "nfl": "CLE",
-    "proj_pts": 16.21,
+    "proj_pts": 16.42,
     "status": "Active",
     "injury": null
    },
@@ -697,18 +697,18 @@
     "name": "Anthony Richardson Sr.",
     "pos": "QB",
     "nfl": "IND",
-    "proj_pts": 17.47,
+    "proj_pts": 17.04,
     "status": "Active",
-    "injury": null
+    "injury": "Questionable"
    },
    {
-    "id": "12469",
-    "name": "Dylan Sampson",
+    "id": "4866",
+    "name": "Saquon Barkley",
     "pos": "RB",
-    "nfl": "CLE",
-    "proj_pts": 5.94,
-    "status": "Active",
-    "injury": null
+    "nfl": "PHI",
+    "proj_pts": 0.0,
+    "status": "Inactive",
+    "injury": "IR"
    }
   ],
   "ir": [],
@@ -730,7 +730,7 @@
     "name": "Derrick Henry",
     "pos": "RB",
     "nfl": "BAL",
-    "proj_pts": 13.49,
+    "proj_pts": 13.41,
     "status": "Active",
     "injury": null
    },
@@ -748,25 +748,25 @@
     "name": "Joe Burrow",
     "pos": "QB",
     "nfl": "CIN",
-    "proj_pts": 23.65,
+    "proj_pts": 23.87,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "RB1": {
     "id": "5850",
     "name": "Josh Jacobs",
     "pos": "RB",
     "nfl": "GB",
-    "proj_pts": 13.96,
+    "proj_pts": 13.98,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "RB2": {
     "id": "7594",
     "name": "Chuba Hubbard",
     "pos": "RB",
     "nfl": "CAR",
-    "proj_pts": 17.8,
+    "proj_pts": 17.83,
     "status": "Active",
     "injury": null
    },
@@ -775,16 +775,16 @@
     "name": "Pat Freiermuth",
     "pos": "TE",
     "nfl": "PIT",
-    "proj_pts": 6.49,
+    "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": "Out"
    },
    "WR1": {
     "id": "7564",
     "name": "Ja'Marr Chase",
     "pos": "WR",
     "nfl": "CIN",
-    "proj_pts": 16.34,
+    "proj_pts": 16.69,
     "status": "Active",
     "injury": null
    },
@@ -793,9 +793,9 @@
     "name": "Christian Watson",
     "pos": "WR",
     "nfl": "GB",
-    "proj_pts": 14.5,
+    "proj_pts": 14.43,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    }
   },
   "bench": [
@@ -804,7 +804,7 @@
     "name": "Cam Ward",
     "pos": "QB",
     "nfl": "TEN",
-    "proj_pts": 18.56,
+    "proj_pts": 18.6,
     "status": "Active",
     "injury": null
    },
@@ -813,7 +813,7 @@
     "name": "Denzel Boston",
     "pos": "WR",
     "nfl": "CLE",
-    "proj_pts": 9.09,
+    "proj_pts": 9.23,
     "status": "Active",
     "injury": null
    },
@@ -822,7 +822,7 @@
     "name": "Patrick Mahomes",
     "pos": "QB",
     "nfl": "KC",
-    "proj_pts": 17.56,
+    "proj_pts": 17.85,
     "status": "Active",
     "injury": null
    },
@@ -831,7 +831,7 @@
     "name": "Colston Loveland",
     "pos": "TE",
     "nfl": "CHI",
-    "proj_pts": 8.03,
+    "proj_pts": 7.97,
     "status": "Active",
     "injury": null
    },
@@ -840,7 +840,7 @@
     "name": "Rashee Rice",
     "pos": "WR",
     "nfl": "KC",
-    "proj_pts": 8.01,
+    "proj_pts": 8.16,
     "status": "Active",
     "injury": null
    },
@@ -849,7 +849,7 @@
     "name": "Ted Hurst III",
     "pos": "WR",
     "nfl": "TB",
-    "proj_pts": 6.92,
+    "proj_pts": 6.82,
     "status": "Active",
     "injury": null
    }
@@ -873,7 +873,7 @@
     "name": "Matthew Golden",
     "pos": "WR",
     "nfl": "GB",
-    "proj_pts": 15.04,
+    "proj_pts": 15.02,
     "status": "Active",
     "injury": null
    },
@@ -891,7 +891,7 @@
     "name": "Brock Purdy",
     "pos": "QB",
     "nfl": "SF",
-    "proj_pts": 19.77,
+    "proj_pts": 20.46,
     "status": "Active",
     "injury": null
    },
@@ -900,7 +900,7 @@
     "name": "James Cook III",
     "pos": "RB",
     "nfl": "BUF",
-    "proj_pts": 15.84,
+    "proj_pts": 15.91,
     "status": "Active",
     "injury": null
    },
@@ -909,7 +909,7 @@
     "name": "Christian McCaffrey",
     "pos": "RB",
     "nfl": "SF",
-    "proj_pts": 16.91,
+    "proj_pts": 17.53,
     "status": "Active",
     "injury": null
    },
@@ -918,7 +918,7 @@
     "name": "Mike Gesicki",
     "pos": "TE",
     "nfl": "CIN",
-    "proj_pts": 6.84,
+    "proj_pts": 6.88,
     "status": "Active",
     "injury": null
    },
@@ -927,16 +927,16 @@
     "name": "Carnell Tate",
     "pos": "WR",
     "nfl": "TEN",
-    "proj_pts": 12.17,
+    "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": "Out"
    },
    "WR2": {
     "id": "9488",
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
     "nfl": "SEA",
-    "proj_pts": 19.4,
+    "proj_pts": 19.45,
     "status": "Active",
     "injury": null
    }
@@ -947,7 +947,7 @@
     "name": "Jameson Williams",
     "pos": "WR",
     "nfl": "DET",
-    "proj_pts": 12.43,
+    "proj_pts": 12.19,
     "status": "Active",
     "injury": null
    },
@@ -956,34 +956,34 @@
     "name": "Darren Waller",
     "pos": "TE",
     "nfl": "CAR",
-    "proj_pts": 4.84,
+    "proj_pts": 4.83,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": "Doubtful"
    },
    {
     "id": "12495",
     "name": "Ollie Gordon II",
     "pos": "RB",
     "nfl": "MIA",
-    "proj_pts": 8.24,
+    "proj_pts": 8.11,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    {
     "id": "13298",
     "name": "KC Concepcion Jr.",
     "pos": "WR",
     "nfl": "CLE",
-    "proj_pts": 9.98,
+    "proj_pts": 10.13,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    {
     "id": "11632",
     "name": "Malik Nabers",
     "pos": "WR",
     "nfl": "NYG",
-    "proj_pts": 13.33,
+    "proj_pts": 13.39,
     "status": "Active",
     "injury": null
    }
@@ -998,7 +998,7 @@
     "name": "Minnesota Vikings",
     "pos": "DEF",
     "nfl": "MIN",
-    "proj_pts": 7.79,
+    "proj_pts": 7.75,
     "status": null,
     "injury": null
    },
@@ -1007,7 +1007,7 @@
     "name": "CeeDee Lamb",
     "pos": "WR",
     "nfl": "DAL",
-    "proj_pts": 16.74,
+    "proj_pts": 16.8,
     "status": "Active",
     "injury": null
    },
@@ -1016,7 +1016,7 @@
     "name": "Charlie Smyth",
     "pos": "K",
     "nfl": "NO",
-    "proj_pts": 8.73,
+    "proj_pts": 8.74,
     "status": "Active",
     "injury": null
    },
@@ -1025,16 +1025,16 @@
     "name": "Josh Allen",
     "pos": "QB",
     "nfl": "BUF",
-    "proj_pts": 23.41,
+    "proj_pts": 23.66,
     "status": "Active",
     "injury": null
    },
    "RB1": {
-    "id": "12489",
-    "name": "RJ Harvey",
+    "id": "4147",
+    "name": "Samaje Perine",
     "pos": "RB",
-    "nfl": "DEN",
-    "proj_pts": 8.66,
+    "nfl": "CIN",
+    "proj_pts": 15.38,
     "status": "Active",
     "injury": null
    },
@@ -1043,16 +1043,16 @@
     "name": "Zach Charbonnet",
     "pos": "RB",
     "nfl": "SEA",
-    "proj_pts": 10.69,
+    "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": "Out"
    },
    "TE": {
     "id": "1466",
     "name": "Travis Kelce",
     "pos": "TE",
     "nfl": "KC",
-    "proj_pts": 9.84,
+    "proj_pts": 10.01,
     "status": "Active",
     "injury": null
    },
@@ -1061,7 +1061,7 @@
     "name": "Khalil Shakir",
     "pos": "WR",
     "nfl": "BUF",
-    "proj_pts": 9.06,
+    "proj_pts": 9.19,
     "status": "Active",
     "injury": null
    },
@@ -1070,7 +1070,7 @@
     "name": "Rome Odunze",
     "pos": "WR",
     "nfl": "CHI",
-    "proj_pts": 11.68,
+    "proj_pts": 11.62,
     "status": "Active",
     "injury": null
    }
@@ -1081,7 +1081,7 @@
     "name": "Matthew Stafford",
     "pos": "QB",
     "nfl": "LAR",
-    "proj_pts": 11.46,
+    "proj_pts": 11.34,
     "status": "Active",
     "injury": null
    },
@@ -1090,7 +1090,7 @@
     "name": "Devaughn Vele",
     "pos": "WR",
     "nfl": "NO",
-    "proj_pts": 6.86,
+    "proj_pts": 6.93,
     "status": "Active",
     "injury": null
    },
@@ -1099,7 +1099,7 @@
     "name": "Bryce Young",
     "pos": "QB",
     "nfl": "CAR",
-    "proj_pts": 16.97,
+    "proj_pts": 16.86,
     "status": "Active",
     "injury": null
    },
@@ -1108,25 +1108,25 @@
     "name": "DK Metcalf",
     "pos": "WR",
     "nfl": "PIT",
-    "proj_pts": 7.35,
+    "proj_pts": 7.37,
     "status": "Active",
     "injury": null
-   },
-   {
-    "id": "4147",
-    "name": "Samaje Perine",
-    "pos": "RB",
-    "nfl": "CIN",
-    "proj_pts": 9.73,
-    "status": "Active",
-    "injury": "Questionable"
    },
    {
     "id": "7526",
     "name": "Jaylen Waddle",
     "pos": "WR",
     "nfl": "DEN",
-    "proj_pts": 8.15,
+    "proj_pts": 8.31,
+    "status": "Active",
+    "injury": null
+   },
+   {
+    "id": "12489",
+    "name": "RJ Harvey",
+    "pos": "RB",
+    "nfl": "DEN",
+    "proj_pts": 8.8,
     "status": "Active",
     "injury": null
    }
@@ -1141,7 +1141,7 @@
     "name": "Kansas City Chiefs",
     "pos": "DEF",
     "nfl": "KC",
-    "proj_pts": 5.25,
+    "proj_pts": 5.27,
     "status": null,
     "injury": null
    },
@@ -1150,7 +1150,7 @@
     "name": "Jaylen Warren",
     "pos": "RB",
     "nfl": "PIT",
-    "proj_pts": 11.84,
+    "proj_pts": 12.06,
     "status": "Active",
     "injury": null
    },
@@ -1164,11 +1164,11 @@
     "injury": null
    },
    "QB": {
-    "id": "4943",
-    "name": "Sam Darnold",
+    "id": "3294",
+    "name": "Dak Prescott",
     "pos": "QB",
-    "nfl": "SEA",
-    "proj_pts": 14.41,
+    "nfl": "DAL",
+    "proj_pts": 19.98,
     "status": "Active",
     "injury": null
    },
@@ -1191,20 +1191,20 @@
     "injury": null
    },
    "TE": {
-    "id": "7553",
-    "name": "Kyle Pitts Sr.",
+    "id": "9480",
+    "name": "Brenton Strange",
     "pos": "TE",
-    "nfl": "ATL",
-    "proj_pts": 6.9,
+    "nfl": "JAX",
+    "proj_pts": 8.47,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "WR1": {
     "id": "6801",
     "name": "Tee Higgins",
     "pos": "WR",
     "nfl": "CIN",
-    "proj_pts": 14.81,
+    "proj_pts": 15.08,
     "status": "Active",
     "injury": null
    },
@@ -1213,7 +1213,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "nfl": "PHI",
-    "proj_pts": 10.42,
+    "proj_pts": 10.41,
     "status": "Active",
     "injury": null
    }
@@ -1224,25 +1224,16 @@
     "name": "Kyle Monangai",
     "pos": "RB",
     "nfl": "CHI",
-    "proj_pts": 7.71,
+    "proj_pts": 7.65,
     "status": "Active",
-    "injury": null
-   },
-   {
-    "id": "3294",
-    "name": "Dak Prescott",
-    "pos": "QB",
-    "nfl": "DAL",
-    "proj_pts": 19.86,
-    "status": "Active",
-    "injury": null
+    "injury": "Out"
    },
    {
     "id": "13276",
     "name": "Omar Cooper Jr.",
     "pos": "WR",
     "nfl": "NYJ",
-    "proj_pts": 7.62,
+    "proj_pts": 7.61,
     "status": "Active",
     "injury": null
    },
@@ -1253,23 +1244,32 @@
     "nfl": "TB",
     "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Doubtful"
+    "injury": "Out"
    },
    {
     "id": "11646",
     "name": "Jalen Coker",
     "pos": "WR",
     "nfl": "CAR",
-    "proj_pts": 9.6,
+    "proj_pts": 9.06,
+    "status": "Active",
+    "injury": "Questionable"
+   },
+   {
+    "id": "4943",
+    "name": "Sam Darnold",
+    "pos": "QB",
+    "nfl": "SEA",
+    "proj_pts": 14.53,
     "status": "Active",
     "injury": null
    },
    {
-    "id": "9480",
-    "name": "Brenton Strange",
+    "id": "7553",
+    "name": "Kyle Pitts Sr.",
     "pos": "TE",
-    "nfl": "JAX",
-    "proj_pts": 8.47,
+    "nfl": "ATL",
+    "proj_pts": 7.68,
     "status": "Active",
     "injury": null
    }
@@ -1284,7 +1284,7 @@
     "name": "Los Angeles Rams",
     "pos": "DEF",
     "nfl": "LAR",
-    "proj_pts": 5.3,
+    "proj_pts": 5.27,
     "status": null,
     "injury": null
    },
@@ -1293,16 +1293,16 @@
     "name": "Brock Bowers",
     "pos": "TE",
     "nfl": "LV",
-    "proj_pts": 15.48,
+    "proj_pts": 15.37,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "K": {
-    "id": "3451",
-    "name": "Ka'imi Fairbairn",
+    "id": "11786",
+    "name": "Cam Little",
     "pos": "K",
-    "nfl": "HOU",
-    "proj_pts": 8.39,
+    "nfl": "JAX",
+    "proj_pts": 10.64,
     "status": "Active",
     "injury": null
    },
@@ -1311,7 +1311,7 @@
     "name": "J.J. McCarthy",
     "pos": "QB",
     "nfl": "NYG",
-    "proj_pts": 16.91,
+    "proj_pts": 16.99,
     "status": "Active",
     "injury": null
    },
@@ -1331,25 +1331,25 @@
     "nfl": "JAX",
     "proj_pts": 15.2,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "TE": {
     "id": "8130",
     "name": "Trey McBride",
     "pos": "TE",
     "nfl": "ARI",
-    "proj_pts": 13.08,
+    "proj_pts": 13.0,
     "status": "Active",
     "injury": null
    },
    "WR1": {
-    "id": "2216",
-    "name": "Mike Evans",
+    "id": "4037",
+    "name": "Chris Godwin Jr.",
     "pos": "WR",
-    "nfl": "SF",
-    "proj_pts": 12.16,
+    "nfl": "TB",
+    "proj_pts": 3.24,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    },
    "WR2": {
     "id": "13281",
@@ -1358,7 +1358,7 @@
     "nfl": "NO",
     "proj_pts": 6.98,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    }
   },
   "bench": [
@@ -1372,15 +1372,6 @@
     "injury": "IR"
    },
    {
-    "id": "11786",
-    "name": "Cam Little",
-    "pos": "K",
-    "nfl": "JAX",
-    "proj_pts": 10.64,
-    "status": "Active",
-    "injury": null
-   },
-   {
     "id": "11559",
     "name": "Michael Penix Jr.",
     "pos": "QB",
@@ -1390,20 +1381,11 @@
     "injury": "IR"
    },
    {
-    "id": "4037",
-    "name": "Chris Godwin Jr.",
-    "pos": "WR",
-    "nfl": "TB",
-    "proj_pts": 3.26,
-    "status": "Active",
-    "injury": null
-   },
-   {
     "id": "8210",
     "name": "Chig Okonkwo",
     "pos": "TE",
     "nfl": "WAS",
-    "proj_pts": 5.51,
+    "proj_pts": 5.42,
     "status": "Active",
     "injury": null
    },
@@ -1412,9 +1394,27 @@
     "name": "Carson Beck",
     "pos": "QB",
     "nfl": "ARI",
-    "proj_pts": 14.01,
+    "proj_pts": 13.9,
     "status": "Active",
     "injury": null
+   },
+   {
+    "id": "3451",
+    "name": "Ka'imi Fairbairn",
+    "pos": "K",
+    "nfl": "HOU",
+    "proj_pts": 8.39,
+    "status": "Active",
+    "injury": null
+   },
+   {
+    "id": "2216",
+    "name": "Mike Evans",
+    "pos": "WR",
+    "nfl": "SF",
+    "proj_pts": 0.0,
+    "status": "Active",
+    "injury": "Out"
    }
   ],
   "ir": [],
@@ -1427,7 +1427,7 @@
     "name": "Buffalo Bills",
     "pos": "DEF",
     "nfl": "BUF",
-    "proj_pts": 5.83,
+    "proj_pts": 5.84,
     "status": null,
     "injury": null
    },
@@ -1436,9 +1436,9 @@
     "name": "Chase Brown",
     "pos": "RB",
     "nfl": "CIN",
-    "proj_pts": 12.41,
+    "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": "Out"
    },
    "K": {
     "id": "11539",
@@ -1450,11 +1450,11 @@
     "injury": null
    },
    "QB": {
-    "id": "11563",
-    "name": "Bo Nix",
+    "id": "7523",
+    "name": "Trevor Lawrence",
     "pos": "QB",
-    "nfl": "DEN",
-    "proj_pts": 16.05,
+    "nfl": "JAX",
+    "proj_pts": 21.0,
     "status": "Active",
     "injury": null
    },
@@ -1463,7 +1463,7 @@
     "name": "Jonah Coleman",
     "pos": "RB",
     "nfl": "DEN",
-    "proj_pts": 13.13,
+    "proj_pts": 13.29,
     "status": "Active",
     "injury": null
    },
@@ -1472,7 +1472,7 @@
     "name": "Javonte Williams",
     "pos": "RB",
     "nfl": "DAL",
-    "proj_pts": 13.89,
+    "proj_pts": 13.5,
     "status": "Active",
     "injury": null
    },
@@ -1481,7 +1481,7 @@
     "name": "Harold Fannin Jr.",
     "pos": "TE",
     "nfl": "CLE",
-    "proj_pts": 10.27,
+    "proj_pts": 10.42,
     "status": "Active",
     "injury": null
    },
@@ -1490,7 +1490,7 @@
     "name": "Germie Bernard",
     "pos": "WR",
     "nfl": "PIT",
-    "proj_pts": 5.25,
+    "proj_pts": 5.22,
     "status": "Active",
     "injury": null
    },
@@ -1501,7 +1501,7 @@
     "nfl": "WAS",
     "proj_pts": 0.0,
     "status": "Active",
-    "injury": "Doubtful"
+    "injury": "Out"
    }
   },
   "bench": [
@@ -1519,7 +1519,7 @@
     "name": "Alvin Kamara",
     "pos": "RB",
     "nfl": "NO",
-    "proj_pts": 3.0,
+    "proj_pts": 3.06,
     "status": "Active",
     "injury": null
    },
@@ -1551,13 +1551,13 @@
     "injury": null
    },
    {
-    "id": "7523",
-    "name": "Trevor Lawrence",
+    "id": "11563",
+    "name": "Bo Nix",
     "pos": "QB",
-    "nfl": "JAX",
-    "proj_pts": 21.08,
+    "nfl": "DEN",
+    "proj_pts": 16.32,
     "status": "Active",
-    "injury": "Questionable"
+    "injury": null
    }
   ],
   "ir": [],
@@ -1579,7 +1579,7 @@
     "name": "Ashton Jeanty",
     "pos": "RB",
     "nfl": "LV",
-    "proj_pts": 14.77,
+    "proj_pts": 14.71,
     "status": "Active",
     "injury": null
    },
@@ -1588,7 +1588,7 @@
     "name": "Will Reichard",
     "pos": "K",
     "nfl": "MIN",
-    "proj_pts": 10.13,
+    "proj_pts": 10.05,
     "status": "Active",
     "injury": null
    },
@@ -1597,16 +1597,16 @@
     "name": "Caleb Williams",
     "pos": "QB",
     "nfl": "CHI",
-    "proj_pts": 18.61,
+    "proj_pts": 18.5,
     "status": "Active",
     "injury": null
    },
    "RB1": {
-    "id": "12481",
-    "name": "Cam Skattebo",
+    "id": "11576",
+    "name": "Braelon Allen",
     "pos": "RB",
-    "nfl": "NYG",
-    "proj_pts": 10.06,
+    "nfl": "NYJ",
+    "proj_pts": 10.24,
     "status": "Active",
     "injury": null
    },
@@ -1624,16 +1624,16 @@
     "name": "Dalton Kincaid",
     "pos": "TE",
     "nfl": "BUF",
-    "proj_pts": 6.48,
+    "proj_pts": 6.58,
     "status": "Active",
-    "injury": null
+    "injury": "Questionable"
    },
    "WR1": {
     "id": "9500",
     "name": "Josh Downs",
     "pos": "WR",
     "nfl": "KC",
-    "proj_pts": 7.86,
+    "proj_pts": 8.01,
     "status": "Active",
     "injury": null
    },
@@ -1642,7 +1642,7 @@
     "name": "Luther Burden III",
     "pos": "WR",
     "nfl": "CHI",
-    "proj_pts": 11.53,
+    "proj_pts": 11.46,
     "status": "Active",
     "injury": null
    }
@@ -1653,7 +1653,7 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "nfl": "PHI",
-    "proj_pts": 5.1,
+    "proj_pts": 5.04,
     "status": "Active",
     "injury": null
    },
@@ -1662,7 +1662,7 @@
     "name": "Marvin Harrison Jr.",
     "pos": "WR",
     "nfl": "HOU",
-    "proj_pts": 4.87,
+    "proj_pts": 5.11,
     "status": "Active",
     "injury": null
    },
@@ -1671,16 +1671,16 @@
     "name": "Woody Marks",
     "pos": "RB",
     "nfl": "HOU",
-    "proj_pts": 8.26,
+    "proj_pts": 10.2,
     "status": "Active",
-    "injury": null
+    "injury": "Questionable"
    },
    {
-    "id": "11576",
-    "name": "Braelon Allen",
+    "id": "12481",
+    "name": "Cam Skattebo",
     "pos": "RB",
-    "nfl": "NYJ",
-    "proj_pts": 10.24,
+    "nfl": "NYG",
+    "proj_pts": 10.06,
     "status": "Active",
     "injury": null
    }

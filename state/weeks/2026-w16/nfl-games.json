@@ -16,7 +16,7 @@
   "game_id": "202611603"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-25",
   "home": "CHI",
   "away": "GB",
@@ -32,7 +32,7 @@
   "game_id": "202611609"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-25",
   "home": "DEN",
   "away": "BUF",
@@ -48,7 +48,7 @@
   "game_id": "202611611"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-26",
   "home": "IND",
   "away": "CIN",
@@ -72,7 +72,7 @@
   "game_id": "202611619"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-26",
   "home": "MIN",
   "away": "WAS",
@@ -120,7 +120,7 @@
   "game_id": "202611628"
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-25",
   "home": "SEA",
   "away": "LAR",
