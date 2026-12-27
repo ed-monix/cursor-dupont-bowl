@@ -1,6 +1,6 @@
 [
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "ATL",
   "away": "TB",
@@ -8,7 +8,7 @@
   "game_id": "202611602"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "BAL",
   "away": "CLE",
@@ -56,7 +56,7 @@
   "game_id": "202611614"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-27",
   "home": "KC",
   "away": "SF",
@@ -64,7 +64,7 @@
   "game_id": "202611616"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "MIA",
   "away": "LAC",
@@ -80,7 +80,7 @@
   "game_id": "202611620"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "NO",
   "away": "ARI",
@@ -88,7 +88,7 @@
   "game_id": "202611622"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "NYJ",
   "away": "NE",
@@ -96,7 +96,7 @@
   "game_id": "202611624"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-27",
   "home": "LV",
   "away": "TEN",
@@ -112,7 +112,7 @@
   "game_id": "202611626"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "PIT",
   "away": "CAR",
