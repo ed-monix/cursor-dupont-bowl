@@ -24,7 +24,7 @@
   "game_id": "202611606"
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-27",
   "home": "DAL",
   "away": "JAX",
@@ -56,7 +56,7 @@
   "game_id": "202611614"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "KC",
   "away": "SF",
@@ -96,7 +96,7 @@
   "game_id": "202611624"
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-27",
   "home": "LV",
   "away": "TEN",
