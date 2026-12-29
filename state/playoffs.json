@@ -104,7 +104,12 @@
       ]
     },
     "17": {
-      "resolved": null,
+      "resolved": [
+        [
+          "costanza",
+          "meyer-walsh"
+        ]
+      ],
       "placeholders": [
         [
           "winner_16_1",
@@ -115,7 +120,9 @@
   },
   "winners": {
     "winner_15_1": "meyer-walsh",
-    "winner_15_2": "leon-black"
+    "winner_15_2": "leon-black",
+    "winner_16_1": "costanza",
+    "winner_16_2": "meyer-walsh"
   },
   "tiebreak": "exact playoff ties advance the higher (numerically lower) seed"
 }
