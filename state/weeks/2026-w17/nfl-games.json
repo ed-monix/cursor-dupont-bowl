@@ -1,0 +1,130 @@
+[
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "ARI",
+  "away": "LV",
+  "week": 17,
+  "game_id": "202611701"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "ATL",
+  "away": "NO",
+  "week": 17,
+  "game_id": "202611702"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "CAR",
+  "away": "SEA",
+  "week": 17,
+  "game_id": "202611705"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "CHI",
+  "away": "DET",
+  "week": 17,
+  "game_id": "202611706"
+ },
+ {
+  "status": "pre_game",
+  "date": "2026-12-31",
+  "home": "CIN",
+  "away": "BAL",
+  "week": 17,
+  "game_id": "202611707"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "CLE",
+  "away": "IND",
+  "week": 17,
+  "game_id": "202611708"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "DAL",
+  "away": "NYG",
+  "week": 17,
+  "game_id": "202611709"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-04",
+  "home": "GB",
+  "away": "HOU",
+  "week": 17,
+  "game_id": "202611712"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-02",
+  "home": "JAX",
+  "away": "WAS",
+  "week": 17,
+  "game_id": "202611715"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "MIA",
+  "away": "BUF",
+  "week": 17,
+  "game_id": "202611719"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "NE",
+  "away": "DEN",
+  "week": 17,
+  "game_id": "202611721"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "NYJ",
+  "away": "MIN",
+  "week": 17,
+  "game_id": "202611724"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-02",
+  "home": "LAC",
+  "away": "KC",
+  "week": 17,
+  "game_id": "202611729"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "SF",
+  "away": "PHI",
+  "week": 17,
+  "game_id": "202611731"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "TB",
+  "away": "LAR",
+  "week": 17,
+  "game_id": "202611733"
+ },
+ {
+  "status": "pre_game",
+  "date": "2027-01-03",
+  "home": "TEN",
+  "away": "PIT",
+  "week": 17,
+  "game_id": "202611734"
+ }
+]
