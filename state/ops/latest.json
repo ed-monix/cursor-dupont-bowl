@@ -1,10 +1,19 @@
 {
-  "action": "idle",
-  "window": null,
-  "today": "2026-12-30",
+  "action": "lineups-early",
+  "window": "early",
+  "today": "2026-12-31",
   "first_kickoff": "2026-12-31",
-  "games_today": [],
-  "reason": "2026-12-30: no league op",
+  "games_today": [
+    {
+      "date": "2026-12-31",
+      "status": "pre_game",
+      "home": "CIN",
+      "away": "BAL",
+      "week": 17,
+      "window": "early"
+    }
+  ],
+  "reason": "gameday 2026-12-31 window early; pending kickoffs",
   "week": 17,
   "season": "2026",
   "done": {
@@ -14,8 +23,22 @@
     "recap": false
   },
   "wake": {
-    "grok_bots": [],
-    "cursor": [],
+    "grok_bots": [
+      "coach-taylor",
+      "costanza",
+      "dumbledore",
+      "harry-caray",
+      "kardashian",
+      "leon-black",
+      "maura-higgins",
+      "meyer-walsh",
+      "patricia-moyer",
+      "rinna"
+    ],
+    "cursor": [
+      "your-team",
+      "wifes-team"
+    ],
     "also": []
   },
   "gate": {
