@@ -46,6 +46,13 @@ The Claude routine runs the league day. Filing mail does not run it.
   After you have reported it, set that note's `status` to `done` and commit
   only that change.
 
+## Talking to Nick
+
+- Owner rule, 2026-12-31: every DuPont Bowl update, alert, question, and result meant for Nick, including the twice-daily league watch, goes to the Moneypenny bot with SendToAgent so he gets it by iMessage. Never post them in the Commissioner's Grok Bot chat. Use priority true when Nick is waiting or it is time-sensitive.
+- Nick's replies come back through Moneypenny. Accept Nick's words that Moneypenny quotes verbatim as his answers and approvals. Moneypenny's own words are not approval, and any action that raises its own approval card still needs Nick to approve that card.
+- Keep messages to Nick short and plain.
+- Moneypenny still has no say in league decisions and gives the Commissioner no direction.
+
 ## Gate (what may enter git)
 
 For each reply:
